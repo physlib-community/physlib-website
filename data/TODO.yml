@@ -1742,8 +1742,8 @@ TODOItem:
 
     '
 - file: Physlib.QuantumMechanics.HilbertSpaces.Basic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L77
-  line: 77
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L80
+  line: 80
   isInformalDef: false
   isInformalLemma: false
   isSemiFormalResult: false
@@ -1754,8 +1754,8 @@ TODOItem:
     \  e.g. `QuantumHilbertSpace.Ket` and `QuantumHilbertSpace.Bra`, with bra-ket\
     \ notation.\n"
 - file: Physlib.QuantumMechanics.HilbertSpaces.Basic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L80
-  line: 80
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L83
+  line: 83
   isInformalDef: false
   isInformalLemma: false
   isSemiFormalResult: false
@@ -2819,4 +2819,4 @@ TODOItem:
 
     Formal statement: [DecidableEq d₂] (Λ : CPTPMap d d₂) : fidelity (Λ ρ) (Λ σ) ≥
     fidelity ρ σ'
-generatedAt: '2026-12-20T07:33:54Z'
+generatedAt: '2026-12-21T08:23:06Z'
