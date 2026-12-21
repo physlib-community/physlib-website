@@ -1,7 +1,7 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "generatedAt": "2026-12-20T10:00:40.212Z",
+  "generatedAt": "2026-12-21T11:41:31.690Z",
   "references": [
     {
       "key": "abramowitz_stegun_1964",
@@ -162,9 +162,9 @@
         },
         {
           "file": "Physlib/ClassicalMechanics/Lagrangian/CriticalPoint.lean",
-          "line": 41,
+          "line": 59,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Lagrangian/CriticalPoint.lean#L41"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Lagrangian/CriticalPoint.lean#L59"
         },
         {
           "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Basic.lean",
@@ -1077,9 +1077,9 @@
       "citations": [
         {
           "file": "Physlib/Optics/Polarization/Basic.lean",
-          "line": 48,
+          "line": 51,
           "subfolder": "Physlib/Optics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Basic.lean#L48"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Basic.lean#L51"
         }
       ],
       "count": 1
@@ -2175,9 +2175,9 @@
       "citations": [
         {
           "file": "Physlib/Optics/Polarization/Basic.lean",
-          "line": 49,
+          "line": 52,
           "subfolder": "Physlib/Optics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Basic.lean#L49"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Basic.lean#L52"
         }
       ],
       "count": 1
@@ -2991,9 +2991,9 @@
         },
         {
           "file": "Physlib/ClassicalMechanics/Lagrangian/CriticalPoint.lean",
-          "line": 43,
+          "line": 61,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Lagrangian/CriticalPoint.lean#L43"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Lagrangian/CriticalPoint.lean#L61"
         },
         {
           "file": "Physlib/ClassicalMechanics/Lagrangian/FirstVariation.lean",
@@ -4612,10 +4612,22 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Complete.lean#L35"
         },
         {
+          "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Duality.lean",
+          "line": 35,
+          "subfolder": "Physlib/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Duality.lean#L35"
+        },
+        {
           "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Norm.lean",
           "line": 40,
           "subfolder": "Physlib/Mathematics",
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Norm.lean#L40"
+        },
+        {
+          "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/RankOne.lean",
+          "line": 37,
+          "subfolder": "Physlib/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/RankOne.lean#L37"
         },
         {
           "file": "Physlib/QuantumMechanics/HilbertSpaces/DensityOperator.lean",
@@ -4630,7 +4642,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/Basic.lean#L56"
         }
       ],
-      "count": 5
+      "count": 7
     },
     {
       "key": "robertson1929uncertainty",
@@ -5006,9 +5018,9 @@
       "citations": [
         {
           "file": "Physlib/ClassicalMechanics/ConfigurationSpace/Variation.lean",
-          "line": 35,
+          "line": 40,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/ConfigurationSpace/Variation.lean#L35"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/ConfigurationSpace/Variation.lean#L40"
         },
         {
           "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean",
@@ -5048,15 +5060,15 @@
         },
         {
           "file": "Physlib/ClassicalMechanics/Lagrangian/Chart.lean",
-          "line": 40,
+          "line": 44,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Lagrangian/Chart.lean#L40"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Lagrangian/Chart.lean#L44"
         },
         {
           "file": "Physlib/ClassicalMechanics/Lagrangian/CriticalPoint.lean",
-          "line": 42,
+          "line": 60,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Lagrangian/CriticalPoint.lean#L42"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Lagrangian/CriticalPoint.lean#L60"
         },
         {
           "file": "Physlib/ClassicalMechanics/Lagrangian/FirstVariation.lean",
