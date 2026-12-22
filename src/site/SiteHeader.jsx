@@ -157,6 +157,7 @@ export default function SiteHeader() {
       <header
         className="site-header"
         ref={header}
+        style={{ "--left": `${box.left}px`, "--width": `${box.width}px`, "--height": `${box.height}px` }}
         onKeyDown={onArrow}
         onBlur={(event) => event.relatedTarget && !event.currentTarget.contains(event.relatedTarget) && setOpen(null)}
       >
@@ -200,7 +201,6 @@ export default function SiteHeader() {
           className={`site-flyout${gliding ? " is-gliding" : ""}`}
           id="site-flyout"
           data-open={busy ? "true" : "false"}
-          style={{ "--left": `${box.left}px`, "--width": `${box.width}px`, "--height": `${box.height}px` }}
           onMouseEnter={() => clearTimeout(timer.current)}
           onMouseLeave={leave}
         >

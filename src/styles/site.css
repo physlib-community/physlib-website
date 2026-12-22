@@ -42,9 +42,9 @@ html, body { background: var(--paper); }
 .site-nav-label.is-open { color: var(--nav-strong); background: color-mix(in srgb, var(--nav-strong) 8%, transparent); }
 
 /* The panel floats clear of the bar's line. This unseen strip fills the space between the
-   labels and the panel, so the pointer can cross it without closing the menu. */
-.site-nav { position: relative; }
-.site-nav:has(.is-open)::after { content: ""; position: absolute; top: 100%; left: 0; right: 0; height: 1.6rem; }
+   open label and its panel, so the pointer can cross it without closing the menu. It is
+   placed in the bar, as the panel is, and is only as wide as the panel. */
+.site-nav:has(.is-open)::after { content: ""; position: absolute; top: calc(100% - 1rem); left: var(--left); width: var(--width); height: 1.5rem; }
 
 /* With the phone sheet open, the page behind it is slightly dimmed. */
 .site-scrim { position: fixed; inset: 0; z-index: -1; opacity: 0; pointer-events: none; background: color-mix(in srgb, var(--slate) 22%, transparent); transition: opacity 0.4s ease; }

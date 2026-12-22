@@ -85,3 +85,14 @@ test("the pointer can cross slowly from a label to its panel", async ({ page }) 
   await page.waitForTimeout(400);
   await expect(panel).toHaveAttribute("data-open", "true");
 });
+
+// Only the space between a label and its own panel holds the menu open, not the whole bar.
+test("the menu closes when the pointer drops below another label", async ({ page }) => {
+  await page.goto("/about");
+  const panel = page.locator("#site-flyout");
+  await page.getByRole("button", { name: "News" }).hover();
+  await expect(panel).toHaveCSS("opacity", "1");
+  const to = await panel.boundingBox();
+  await page.mouse.move(to.x + to.width + 40, to.y - 4);
+  await expect(panel).toHaveAttribute("data-open", "false");
+});
