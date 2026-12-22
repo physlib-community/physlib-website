@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { scrollToHash } from "../../site/scrollToHash.js";
 import NavBar from "../../site/NavBar.jsx";
 import SiteFooter from "../../site/SiteFooter.jsx";
@@ -20,11 +20,19 @@ const areas = featured.map((key) => allAreas.find((area) => area.name === key)).
 export default function HomePage() {
   // A link such as /#areas from another page.
   useEffect(scrollToHash, []);
+  // How far the opening has scrolled away, 0 to 1, for home.css to fade it by.
+  const hero = useRef(null);
+  useEffect(() => {
+    const update = () => hero.current.style.setProperty("--away", Math.min(1, window.scrollY / window.innerHeight).toFixed(3));
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    return () => window.removeEventListener("scroll", update);
+  }, []);
 
   return (
     <div className="bb">
       <NavBar />
-      <section className="bb-hero theme-dark" data-tone="dark">
+      <section className="bb-hero theme-dark" data-tone="dark" ref={hero}>
         <div className="bb-hero-graphic"><HeroGraphic panelSelector=".bb-hero-card" /></div>
         <div className="bb-hero-text">
           <div className="bb-hero-card">
@@ -48,6 +56,21 @@ export default function HomePage() {
       </section>
 
       <main>
+        <section className="theme-light bb-band" id="initiatives" data-tone="light">
+          <div className="wrap">
+            <h2>Physlib and PhyslibAlpha</h2>
+            <ul className="bb-libraries">
+              {initiatives.map((item) => (
+                <li key={item.name} className={`bb-library bb-library-${item.tone}`}>
+                  <h3>{item.name}</h3>
+                  <p className="bb-library-count"><strong>{item.count}</strong> declarations</p>
+                  <p className="bb-library-goal"><span>Your goal</span>{item.goal}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
         <section className="theme-light bb-band" id="areas" data-tone="light">
           <div className="wrap">
             <div className="bb-band-head">
@@ -68,22 +91,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="theme-white bb-band bb-band-flat" id="initiatives" data-tone="light">
-          <div className="wrap">
-            <h2>Physlib and PhyslibAlpha</h2>
-            <ul className="bb-libraries">
-              {initiatives.map((item) => (
-                <li key={item.name} className={`bb-library bb-library-${item.tone}`}>
-                  <h3>{item.name}</h3>
-                  <p className="bb-library-count"><strong>{item.count}</strong> declarations</p>
-                  <p className="bb-library-goal"><span>Your goal</span>{item.goal}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-
-        <section className="theme-light bb-band bb-band-flat bb-band-blue" id="contribute" data-tone="light">
+        <section className="theme-light bb-band bb-band-blue" id="contribute" data-tone="light">
           <div className="wrap">
             <div className="bb-band-head">
               <h2>Contribute</h2>

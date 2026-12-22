@@ -1,14 +1,13 @@
 /* The Team page, built as the home and About pages are: full-width bands (see
-   styles/bands.css). An opening band, then the maintainers, rising over it as a rounded
-   sheet, then the contributors and how to join them, which follow flat. */
+   styles/bands.css). An opening band, then the maintainers, the contributors
+   and how to join them. */
 
 /* --- Opening band ---------------------------------------------------------- */
 
 /* The first band sits under the fixed navigation bar. It holds only the title, so it is
    not stretched to fill the screen as the other bands are, and the maintainers follow it
    at once, without the pause the other bands rest for. */
-.team main > .team-opening { min-height: 0; padding-block: calc(4rem + clamp(4.5rem, 9vw, 7rem)) calc(clamp(4rem, 8vw, 6.5rem) + var(--sheet)); }
-.team main > .team-opening + section { margin-top: calc(-1 * var(--sheet)); }
+.team main > .team-opening { min-height: 0; padding-block: calc(4rem + clamp(4.5rem, 9vw, 7rem)) clamp(4rem, 8vw, 6.5rem); }
 .team main > .team-opening::after { content: none; }
 /* The last band has little in it, so it is not stretched either. */
 .team main > #get-involved { min-height: 0; }

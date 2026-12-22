@@ -322,6 +322,6 @@ pre, code { border-radius: var(--radius); }
 }
 
 /* As on the rest of the site, the footer starts below the first screen, so it is only
-   seen by scrolling, and it arrives as a sheet with rounded top corners. */
+   seen by scrolling. */
 body:has(> .docs-site-footer) main { min-height: calc(100vh - var(--header-height)); }
-.docs-site-footer { margin-top: 2rem; border-radius: clamp(1.5rem, 3vw, 2.75rem) clamp(1.5rem, 3vw, 2.75rem) 0 0; }
+.docs-site-footer { margin-top: 2rem; }

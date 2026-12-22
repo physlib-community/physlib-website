@@ -143,12 +143,9 @@ html, body { background: var(--paper); }
 }
 
 /* The frame of a content page. */
-/* The footer rises over the end of the page as a sheet with rounded top corners, as on
-   the home page, so the page ends that much lower. A short page is made that much taller
-   than the screen too, so the footer's edge stays out of sight until the reader scrolls. */
-.page { --sheet: var(--radius-sheet); }
-.page-main { padding-block: 8.5rem calc(clamp(4rem, 8vw, 7rem) + var(--sheet)); min-height: calc(100svh + var(--sheet)); }
-.page > .bb-foot { margin-top: calc(-1 * var(--sheet)); border-radius: var(--sheet) var(--sheet) 0 0; }
+/* A short page still fills the screen, so the footer stays out of sight until the reader
+   scrolls. */
+.page-main { padding-block: 8.5rem clamp(4rem, 8vw, 7rem); min-height: 100svh; }
 .page-narrow { max-width: 52rem; }
 .page-head h1 { font: var(--weight-regular) var(--title-xl)/1.04 var(--serif); letter-spacing: -0.022em; text-wrap: balance; }
 .page-intro { margin-top: 1.25rem; font-size: var(--text-lead); line-height: 1.5; color: var(--muted); max-width: 42rem; }

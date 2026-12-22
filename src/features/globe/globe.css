@@ -7,9 +7,7 @@ html, body { background: var(--paper); }
 .globe-page main { --ring-reviewed: var(--blue-deep); --ring-name: #16376f; --ring-alpha: var(--physlib-alpha); }
 /* The Globe fills exactly one window: the navigation, the title, the ring and the list,
    with the list scrolling on its own. The footer is below, one scroll away. */
-/* The footer's rounded top overlaps the end of the page by --sheet, so the page is that
-   much taller than the window: the footer then starts just out of sight. */
-.globe-page main { display: grid; height: calc(100svh + var(--sheet)); min-height: 0; padding-block: 7.25rem calc(2.5rem + var(--sheet)); --title-size: clamp(2rem, 3.4vw, 2.75rem); }
+.globe-page main { display: grid; height: 100svh; min-height: 0; padding-block: 7.25rem 2.5rem; --title-size: clamp(2rem, 3.4vw, 2.75rem); }
 .globe-page main > .wrap { display: grid; grid-template-rows: minmax(0, 1fr); align-content: start; min-height: 0; }
 .globe-page h1 { font: var(--weight-regular) var(--title-size)/1.05 var(--serif); letter-spacing: var(--tracking-tighter); }
 .globe-intro { margin-top: var(--space-4); font-size: var(--text-xl); color: var(--muted); max-width: 46rem; }

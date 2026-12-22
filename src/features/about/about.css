@@ -1,17 +1,14 @@
-/* The About page, built as the home page is: full-width bands, each rising over the
-   last as a rounded sheet (styles/bands.css draws the sheet; see .bb-band). Inside a
-   band, the same structure every time: a head with the heading, its sentence and its
+/* The About page, built as the home page is: full-width bands, one after
+   another (see .bb-band in styles/bands.css). Inside a band, the same structure every time: a head with the heading, its sentence and its
    picture, then the content. */
 
 /* --- Opening band ---------------------------------------------------------- */
 
-/* The first band sits under the fixed navigation bar, and the next band rises
-   over its foot, so it leaves room at both ends. */
+/* The first band sits under the fixed navigation bar, so it leaves room at its top. */
 .about main > .about-opening {
   min-height: 0;
-  padding-block: calc(4rem + clamp(4.5rem, 9vw, 7rem)) calc(clamp(4rem, 8vw, 6.5rem) + var(--sheet));
+  padding-block: calc(4rem + clamp(4.5rem, 9vw, 7rem)) clamp(4rem, 8vw, 6.5rem);
 }
-.about main > .about-opening + section { margin-top: calc(-1 * var(--sheet)); }
 .about main > .about-opening::after { content: none; }
 
 .about-opening-grid { max-width: 46rem; }
@@ -57,7 +54,7 @@
 .about-band { scroll-margin-top: var(--space-8); }
 
 /* Each part of the page in its own colour, so the change of band is plain even before
-   the sheet's edge is. The pale and deep bands' colours are in styles/bands.css
+   the band's edge is. The pale and deep bands' colours are in styles/bands.css
    (.about-band-pale, .about-band-deep), shared with the home and Team pages. */
 
 /* The head of a band: its heading on the left, its picture on the right. */

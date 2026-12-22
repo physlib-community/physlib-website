@@ -1,21 +1,13 @@
 /* Pages built of full-width bands (the home page, About, Team, Feedback, the Globe):
-   each band picks a theme, so the background changes between sections, and each is a
-   sheet with rounded top corners that overlaps the band before it. */
+   each band picks a theme, so the background changes between sections. */
 /* The page starts and ends dark, so the area revealed when a scroll bounces past either end is dark too. */
 html, body { background: var(--slate); }
 
-/* Bands below the first screen. Each one is a sheet with rounded top corners that
-   overlaps the band before it, so the colour change reads as one surface sliding over another.
-   The page scrolls plainly: no band is held in place while the next arrives. */
-.bb { --sheet: var(--radius-sheet); background: var(--slate); }
+/* Bands below the first screen. They follow one another plainly, with straight edges: the
+   change of colour marks where one ends and the next begins. */
+.bb { background: var(--slate); }
 .bb main { position: relative; z-index: 1; }
-.bb-band { position: relative; margin-top: calc(-1 * var(--sheet)); padding-block: clamp(4.5rem, 9vw, 8rem) calc(clamp(4.5rem, 9vw, 8rem) + var(--sheet)); border-radius: var(--sheet) var(--sheet) 0 0; }
-/* A band marked .bb-band-flat simply follows the one before it: square corners and no
-   overlap, so the band before it needs no extra room at its foot. */
-.bb-band.bb-band-flat { margin-top: 0; border-radius: 0; }
-.bb-band:has(+ .bb-band-flat) { padding-bottom: clamp(4.5rem, 9vw, 8rem); }
-/* The footer is the last sheet: dark, sliding over the light band above it. */
-.bb > .bb-foot { margin-top: calc(-1 * var(--sheet)); border-radius: var(--sheet) var(--sheet) 0 0; }
+.bb-band { position: relative; padding-block: clamp(4.5rem, 9vw, 8rem); }
 
 /* Leave room for the fixed navigation bar when a link jumps to a band. */
 .bb-band { scroll-margin-top: var(--space-6); }

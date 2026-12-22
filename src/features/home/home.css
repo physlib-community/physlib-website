@@ -1,8 +1,8 @@
 /* The home page. Its bands are laid out by styles/bands.css; this is what is in them. */
 /* First screen: one full viewport, title on the left. */
-.bb-hero { position: relative; min-height: calc(100svh + var(--sheet)); display: grid; isolation: isolate; }
+.bb-hero { position: relative; min-height: 100svh; display: grid; isolation: isolate; }
 .bb-hero-graphic { position: absolute; z-index: -1; overflow: hidden; }
-.bb-hero-text { width: 100%; max-width: var(--page); margin-inline: auto; padding: var(--space-6) var(--gutter) calc(clamp(2rem, 6vh, 4rem) + 10svh + var(--sheet)); }
+.bb-hero-text { width: 100%; max-width: var(--page); margin-inline: auto; padding: var(--space-6) var(--gutter) calc(clamp(2rem, 6vh, 4rem) + 10svh); }
 .bb-hero h1 { margin: 0; }
 .physlib-logo { display: block; width: 100%; height: auto; color: var(--white); font-family: var(--mono); }
 .physlib-logo-diagram { opacity: 0.8; }
@@ -33,13 +33,20 @@
    reads the panel's corner radius from here. */
 .bb-hero-card { width: min(100%, 32rem); max-width: 100%; padding: clamp(1.5rem, 3vw, 2.5rem); margin-left: auto; background: color-mix(in srgb, var(--slate) 64%, transparent); border: 1px solid var(--wash-dark-2); border-radius: clamp(1.25rem, 2.4vw, 2rem); }
 
-
-/* The first screen does not move at all while the first band slides up over it, so the
-   wave is covered rather than scrolled away. Only on wide screens, and only for readers who
-   have not asked for less motion. The bands after it scroll plainly. */
-@media (min-width: 901px) and (prefers-reduced-motion: no-preference) {
-  .bb-hero { position: sticky; top: 0; }
+/* The opening ends in a plain straight line, but goes quiet before it: the wave sinks into
+   the dark towards the foot of the screen, so the line does not cut through it, and the
+   wave and the title fade a little ahead of leaving the window (--away, set by HomePage). */
+.bb-hero-graphic { -webkit-mask-image: linear-gradient(#000 62%, transparent); mask-image: linear-gradient(#000 62%, transparent); }
+@media (prefers-reduced-motion: no-preference) {
+  .bb-hero-graphic { opacity: calc(1 - var(--away, 0) * 0.9); }
+  .bb-hero-card { opacity: calc(1.6 - var(--away, 0) * 2.2); }
 }
+
+/* The two libraries and the areas share one ground, with a hairline the width of the text
+   between them; the pale blue is kept for Contribute, the one part that asks for something. */
+#initiatives { padding-bottom: clamp(3.5rem, 6vw, 5.5rem); }
+#areas { padding-top: 0; }
+#areas > .wrap::before { content: ""; display: block; height: 1px; margin-bottom: clamp(3.5rem, 6vw, 5.5rem); background: var(--line); }
 
 /* Twelve areas in three rows of four, with a hairline between rows only. */
 .bb-areas { margin-top: 2.5rem; display: grid; grid-template-columns: repeat(4, 1fr); column-gap: var(--space-6); }
@@ -122,7 +129,7 @@
    middle of most of the screen with room above and below. */
 @media (max-width: 640px) {
   .hero-canvas { display: none; }
-  .bb .bb-hero { min-height: 88svh; }
-  .bb .bb-hero-text { align-self: center; padding: 7rem var(--gutter) calc(4rem + var(--sheet)); }
+  .bb .bb-hero { min-height: 85svh; }
+  .bb .bb-hero-text { align-self: center; padding: 7rem var(--gutter) 4rem; }
   .bb-hero-card { width: 100%; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
 }

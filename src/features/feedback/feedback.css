@@ -1,5 +1,4 @@
-/* Feedback is one plain surface: the title, then the form under it. Only the footer
-   arrives as a rounded sheet, as on every page. */
+/* Feedback is one plain surface: the title, then the form under it. */
 .feedback-opening {
   padding-block: 7rem var(--space-6);
 }
@@ -15,7 +14,7 @@
   color: var(--muted);
 }
 .feedback-band {
-  padding-block: var(--space-5) calc(var(--space-8) + var(--sheet));
+  padding-block: var(--space-5) var(--space-8);
 }
 
 .feedback-tabs {

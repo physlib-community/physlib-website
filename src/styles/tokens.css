@@ -88,14 +88,13 @@
 
   /* ---- Shape ----------------------------------------------------------------- */
   /* Corners: sm for tags and inline code, md for buttons, inputs and cards, lg and
-     xl for panels and dialogs, pill for round-ended buttons, sheet for the top
-     corners of a full-width band. A circle is border-radius: 50%. */
+     xl for panels and dialogs, pill for round-ended buttons. A circle is
+     border-radius: 50%. Full-width bands have square corners. */
   --radius-sm: 0.25rem;
   --radius-md: 0.5rem;
   --radius-lg: 0.75rem;
   --radius-xl: 1rem;
   --radius-pill: 999px;
-  --radius-sheet: clamp(1.5rem, 3vw, 2.75rem);
   /* Shadows: sm lifts a control, md a menu or popover, lg a dialog. */
   --shadow-sm: 0 1px 2px rgb(11 20 32 / 0.12);
   --shadow-md: 0 12px 32px rgb(11 20 32 / 0.16);
