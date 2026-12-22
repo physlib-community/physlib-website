@@ -27,7 +27,7 @@ html, body { background: var(--paper); }
 .bb-nav[data-tone="light"] .wordmark-lib { color: color-mix(in srgb, var(--brand-blue) 75%, transparent); }
 /* GitHub is the bar's one action, so it is set apart from the menus: its mark and its
    name in an outlined pill. */
-.bb-nav .header-action { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.35rem 0.85rem; border: 1px solid var(--nav-edge); border-radius: var(--radius-pill); font-size: var(--text-lg); color: var(--nav-text); text-decoration: none; transition: color var(--slow), border-color var(--slow); }
+.bb-nav .header-action { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.35rem 0.85rem; border: 1px solid var(--nav-edge); border-radius: var(--radius-pill); font: var(--weight-medium) var(--text-md)/1.3 var(--sans); color: var(--nav-text); text-decoration: none; transition: color var(--slow), border-color var(--slow); }
 /* On a light band the bar's own hairline is too faint for a button's outline, so the
    pill takes a firmer edge and the menu's strong colour. */
 .bb-nav[data-tone="light"] .header-action { border-color: color-mix(in srgb, var(--ink) 32%, transparent); color: var(--nav-strong); }
@@ -37,14 +37,14 @@ html, body { background: var(--paper); }
 /* The menus: the labels in the bar, and the single small panel they share, which floats
    under whichever label is open. */
 .bb-nav .site-header { position: relative; }
-.site-nav-label { padding: 0.4rem 0.7rem; border: 0; border-radius: var(--radius-pill); background: none; font: inherit; font-size: var(--text-lg); color: var(--nav-text); cursor: pointer; transition: color var(--fast), background-color var(--fast); }
+.site-nav-label { padding: 0.4rem 0.7rem; border: 0; border-radius: var(--radius-pill); background: none; font: var(--weight-medium) var(--text-md)/1.3 var(--sans); color: var(--nav-text); cursor: pointer; transition: color var(--fast), background-color var(--fast); }
 .site-nav-label:hover { color: var(--nav-strong); }
 .site-nav-label.is-open { color: var(--nav-strong); background: color-mix(in srgb, var(--nav-strong) 8%, transparent); }
 
 /* The panel floats clear of the bar's line. This unseen strip fills the space between the
    open label and its panel, so the pointer can cross it without closing the menu. It is
    placed in the bar, as the panel is, and is only as wide as the panel. */
-.site-nav:has(.is-open)::after { content: ""; position: absolute; top: calc(100% - 1rem); left: var(--left); width: var(--width); height: 1.5rem; }
+.site-nav:has(.is-open)::after { content: ""; position: absolute; top: calc(100% - 1rem); left: calc(var(--left) - 0.75rem); width: calc(var(--width) + 1.5rem); height: 1.75rem; }
 
 /* With the phone sheet open, the page behind it is slightly dimmed. */
 .site-scrim { position: fixed; inset: 0; z-index: -1; opacity: 0; pointer-events: none; background: color-mix(in srgb, var(--slate) 22%, transparent); transition: opacity 0.4s ease; }
@@ -54,6 +54,9 @@ html, body { background: var(--paper); }
    size. It fades in where it belongs; only while already open does it glide (.is-gliding)
    from one label to the next. */
 .site-flyout { position: absolute; top: calc(100% + 0.5rem); left: var(--left); z-index: 5; box-sizing: content-box; width: var(--width); height: var(--height); overflow: hidden; border: 1px solid var(--flyout-edge); border-radius: var(--radius-xl); background: var(--flyout-surface); box-shadow: 0 1px 2px rgb(11 20 32 / 0.06), 0 16px 40px -8px rgb(11 20 32 / 0.22); opacity: 0; visibility: hidden; transform: translateY(-0.375rem) scale(0.98); transform-origin: 2.5rem 0; transition: opacity var(--fast) ease, transform var(--fast) ease, visibility var(--fast); --flyout-surface: color-mix(in srgb, var(--slate) 92%, var(--white)); --flyout-edge: var(--wash-dark-2); --flyout-hover: var(--wash-dark-1); }
+/* Over a dark band the panel is a lifted navy with a clear edge, so it reads as a
+   surface above the page and not as a darker hole in it. */
+.bb-nav .site-flyout { --flyout-surface: color-mix(in srgb, var(--navy) 72%, var(--slate)); --flyout-edge: var(--wash-dark-3); --flyout-hover: var(--wash-dark-2); }
 .bb-nav[data-tone="light"] .site-flyout { --flyout-surface: var(--white); --flyout-edge: var(--wash-3); --flyout-hover: var(--wash-1); }
 /* Visible at once, not after a transition, so that the links can take the focus straight away. */
 .site-flyout[data-open="true"] { opacity: 1; visibility: visible; transform: none; transition: opacity 0.2s var(--ease-out), transform 0.2s var(--ease-out); }
@@ -62,10 +65,10 @@ html, body { background: var(--paper); }
 .is-gliding .site-flyout-body { animation: flyout-swap 0.2s ease both; }
 @keyframes flyout-swap { from { opacity: 0; } }
 /* A section's groups stand side by side, each a column under its own heading. */
-.site-flyout-groups { display: flex; align-items: flex-start; gap: var(--space-2); }
-.site-flyout-group { min-width: 11rem; }
-.site-flyout-eyebrow { padding: 0.5rem 0.65rem 0.3rem; font: var(--weight-regular) var(--text-sm)/1.3 var(--sans); color: var(--panel-quiet); }
-.site-flyout-links a { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); padding: 0.5rem 0.65rem; border-radius: 0.625rem; font: var(--weight-medium) var(--text-lg)/1.3 var(--sans); letter-spacing: var(--tracking-tight); white-space: nowrap; color: var(--panel-text); text-decoration: none; transition: color var(--fast), background-color var(--fast); }
+.site-flyout-groups { display: flex; align-items: flex-start; gap: var(--space-4); }
+.site-flyout-group { min-width: 8.5rem; }
+.site-flyout-eyebrow { padding: 0.5rem 0.7rem 0.3rem; font: var(--weight-regular) var(--text-sm)/1.3 var(--sans); color: var(--panel-quiet); }
+.site-flyout-links a { display: flex; align-items: center; gap: 0.4rem; padding: 0.45rem 0.7rem; border-radius: var(--radius-md); font: var(--weight-medium) var(--text-md)/1.35 var(--sans); white-space: nowrap; color: var(--panel-text); text-decoration: none; transition: color var(--fast), background-color var(--fast); }
 .site-flyout-links a:hover, .site-flyout-links a:focus-visible { color: var(--panel-strong); background: var(--flyout-hover); }
 .site-flyout-links a:focus-visible { outline-offset: -2px; }
 .site-flyout-links .button-icon { width: 0.75rem; height: 0.75rem; opacity: 0.5; }

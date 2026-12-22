@@ -12,15 +12,25 @@ import { navSections, newTab, site } from "./site.js";
 // column, under its own heading; a section without groups has no heading, since its
 // label is already in the bar.
 //
-// A pointer opens a menu by resting on a label, and clicking the label goes to the first
-// page of that section. Where there is no pointer to rest (a touch screen), a tap opens
-// the menu instead. With the keyboard, reaching a label opens it, Enter goes to the first
-// page, and the down arrow moves into the links. Escape, a click outside, or leaving the
-// label and its panel closes it.
+// A pointer opens a menu by resting on a label. Clicking or tapping a label opens its menu
+// and holds it open until it is clicked again, so nothing depends on keeping the pointer
+// still. With the keyboard, reaching a label opens it and the down arrow moves into the
+// links. Escape, a click outside, or leaving the label and its panel closes it.
+//
+// Three things keep a menu from changing under the pointer on its way to a link:
+// - a pointer heading down towards the open panel may cross a neighbouring label without
+//   switching to it (see `aiming`);
+// - a label must be rested on for a moment before its menu opens or takes over;
+// - leaving the label and panel closes the menu only after a pause, so a slip is forgiven.
 
 const INSET = 6; // How far the panel starts to the left of its label, so the words line up.
 const EDGE = 12; // The least space between the panel and the side of the window.
 const NARROW = "(max-width: 860px)"; // Where the sheet replaces the labels, as in site.css.
+// How long the pointer rests on a label before its menu opens, or replaces the open one;
+// how long a pointer aimed at the open panel may linger on another label on its way; and
+// how long the menu waits to close once the pointer has left it.
+const REST = 110, PASSING = 380, LINGER = 340;
+const REACH = 24; // How far to either side of the panel still counts as heading for it.
 
 const hovers = () => typeof window !== "undefined" && window.matchMedia("(hover: hover)").matches;
 // A section's links in groups: its own groups, or one group named for the section.
@@ -42,8 +52,12 @@ export default function SiteHeader() {
   const header = useRef(null);
   const content = useRef(null);
   const labels = useRef(new Map());
+  const flyout = useRef(null);
   const timer = useRef(0);
-  const openedAt = useRef(0);
+  // Whether the open menu was opened by a click, and so stays until dismissed.
+  const pinned = useRef(false);
+  // Where the pointer is in the bar and where it was a moment before, to tell its direction.
+  const trail = useRef({ from: null, at: null });
 
   const later = (fn, ms) => {
     clearTimeout(timer.current);
@@ -51,24 +65,47 @@ export default function SiteHeader() {
   };
   const show = (label) => {
     clearTimeout(timer.current);
-    if (label !== open) {
-      openedAt.current = Date.now();
-      setGliding(Boolean(open));
-    }
+    if (label !== open) setGliding(Boolean(open));
     setSheet(false);
     setOpen(label);
     setShown(label);
   };
-  // A pointer that rests on a label opens its menu just before it clicks, so a click
-  // that soon after the menu opened keeps it open rather than closing it again.
-  const toggle = (label) => (open === label && Date.now() - openedAt.current > 600 ? close() : show(label));
   const close = () => {
     clearTimeout(timer.current);
+    pinned.current = false;
     setOpen(null);
     setSheet(false);
   };
-  const leave = () => hovers() && open && later(() => setOpen(null), 180);
+  // A click holds the label's menu open. A second click on the same label lets it go, but
+  // a pointer has usually opened the menu by resting there first, so the first click only pins it.
+  const toggle = (label) => {
+    if (open === label && pinned.current) return close();
+    pinned.current = true;
+    show(label);
+  };
+  const leave = () => hovers() && open && !pinned.current && later(close, LINGER);
+  // The pointer's last two places in the bar, a few pixels apart.
+  const track = (event) => {
+    const at = { x: event.clientX, y: event.clientY }, last = trail.current.at;
+    if (!last || Math.hypot(at.x - last.x, at.y - last.y) > 4) trail.current = { from: last, at };
+  };
+  // Whether the pointer is moving down towards the open panel: carried on in a straight
+  // line, it would meet the panel's top edge (or just beside it).
+  const aiming = () => {
+    const { from, at } = trail.current;
+    if (!open || !from || !flyout.current || at.y - from.y < 1) return false;
+    const panel = flyout.current.getBoundingClientRect();
+    if (at.y >= panel.top) return false;
+    const x = from.x + ((at.x - from.x) * (panel.top - from.y)) / (at.y - from.y);
+    return x > panel.left - REACH && x < panel.right + REACH;
+  };
+  const enter = (label) => {
+    if (!hovers() || label === open) return clearTimeout(timer.current);
+    later(() => show(label), !open ? REST : aiming() ? PASSING : REST);
+  };
   useEffect(() => () => clearTimeout(timer.current), []);
+  // However a menu came to close, the next one starts unpinned.
+  useEffect(() => { if (!open) pinned.current = false; }, [open]);
 
   // The panel takes the size of the links it holds, and lines them up with their label
   // unless that would run it off the side of the window.
@@ -162,7 +199,7 @@ export default function SiteHeader() {
         onBlur={(event) => event.relatedTarget && !event.currentTarget.contains(event.relatedTarget) && setOpen(null)}
       >
         <a className="wordmark" href="/" onClick={close}><Wordmark /></a>
-        <nav className="site-nav" aria-label="Main" onMouseLeave={leave}>
+        <nav className="site-nav" aria-label="Main" onMouseMove={track} onMouseLeave={leave}>
           {navSections.map((item) => (
             <button
               key={item.label}
@@ -174,8 +211,9 @@ export default function SiteHeader() {
               }}
               aria-expanded={open === item.label}
               aria-controls="site-flyout"
-              onClick={() => (hovers() ? (window.parent.location.href = groupsOf(item)[0].items[0].href) : toggle(item.label))}
-              onMouseEnter={() => hovers() && later(() => show(item.label), open ? 0 : 80)}
+              onClick={() => toggle(item.label)}
+              onMouseEnter={() => enter(item.label)}
+              onMouseLeave={() => clearTimeout(timer.current)}
               onFocus={(event) => (open || event.currentTarget.matches(":focus-visible")) && show(item.label)}
             >
               {item.label}
@@ -200,6 +238,7 @@ export default function SiteHeader() {
         <div
           className={`site-flyout${gliding ? " is-gliding" : ""}`}
           id="site-flyout"
+          ref={flyout}
           data-open={busy ? "true" : "false"}
           onMouseEnter={() => clearTimeout(timer.current)}
           onMouseLeave={leave}

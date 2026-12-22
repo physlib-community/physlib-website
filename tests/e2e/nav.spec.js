@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test";
 
 // The menus share one panel under the bar: pointing at a label opens it, pointing at
 // another swaps the links inside it, and Escape closes it and hands focus back to the
-// label. (Clicking a label goes to the first page of its section.)
+// label. (Clicking a label holds its menu open; see the tests below.)
 test("menus open, swap and close in one panel", async ({ page }) => {
   await page.goto("/about");
   const panel = page.locator("#site-flyout");
@@ -94,5 +94,39 @@ test("the menu closes when the pointer drops below another label", async ({ page
   await expect(panel).toHaveCSS("opacity", "1");
   const to = await panel.boundingBox();
   await page.mouse.move(to.x + to.width + 40, to.y - 4);
+  await expect(panel).toHaveAttribute("data-open", "false");
+});
+
+// On its way down to a link, the pointer may pass over the next label without the menu
+// changing to that label's.
+test("a pointer heading for the panel does not switch menus", async ({ page }) => {
+  await page.goto("/about");
+  const panel = page.locator("#site-flyout");
+  const contribute = page.getByRole("button", { name: "Contribute", exact: true });
+  const news = page.getByRole("button", { name: "News", exact: true });
+  await contribute.hover();
+  await expect(panel).toHaveCSS("opacity", "1");
+  const from = await contribute.boundingBox(), over = await news.boundingBox(), to = await panel.boundingBox();
+  await page.mouse.move(from.x + from.width - 4, from.y + from.height / 2);
+  await page.mouse.move(over.x + 12, over.y + over.height - 3, { steps: 6 });
+  await page.waitForTimeout(200);
+  await expect(contribute).toHaveAttribute("aria-expanded", "true");
+  await page.mouse.move(over.x + 40, to.y + 40, { steps: 8 });
+  await page.waitForTimeout(500);
+  await expect(contribute).toHaveAttribute("aria-expanded", "true");
+  await expect(panel.getByRole("link", { name: "PR Queue" })).toBeVisible();
+});
+
+// A click holds the menu open after the pointer has gone, until the label is clicked again.
+test("clicking a label holds its menu open", async ({ page }) => {
+  await page.goto("/about");
+  const panel = page.locator("#site-flyout");
+  const learn = page.getByRole("button", { name: "Learn", exact: true });
+  await learn.click();
+  await expect(page).toHaveURL(/\/about$/);
+  await page.mouse.move(700, 800);
+  await page.waitForTimeout(700);
+  await expect(panel).toHaveAttribute("data-open", "true");
+  await learn.click();
   await expect(panel).toHaveAttribute("data-open", "false");
 });
