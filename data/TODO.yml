@@ -2141,8 +2141,8 @@ TODOItem:
     \ = ⊤`. Weaken this assumption\n  and/or find other sufficient conditions to ensure\
     \ the equality `\U0001D4DC μ (f • g) = \U0001D4DC μ f * \U0001D4DC μ g`.\n"
 - file: Physlib.QuantumMechanics.Operators.SpectralTheory.Basic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean#L88
-  line: 88
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean#L89
+  line: 89
   isInformalDef: false
   isInformalLemma: false
   isSemiFormalResult: false
@@ -2819,4 +2819,4 @@ TODOItem:
 
     Formal statement: [DecidableEq d₂] (Λ : CPTPMap d d₂) : fidelity (Λ ρ) (Λ σ) ≥
     fidelity ρ σ'
-generatedAt: '2026-12-22T02:16:48Z'
+generatedAt: '2026-12-22T08:26:52Z'
