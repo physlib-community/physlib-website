@@ -115,7 +115,14 @@ html, body { background: var(--paper); }
 }
 
 /* The footer. */
-.bb-foot { position: relative; z-index: 1; }
+/* It is a dark sheet with rounded top corners on every page. Nothing overlaps: the
+   corners are filled with the colour that ends the page above it (--foot-behind), so
+   the page reads as running under the sheet. */
+.bb-foot { position: relative; z-index: 1; isolation: isolate; background: var(--foot-behind, var(--paper)); }
+.bb-foot::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: var(--radius-sheet) var(--radius-sheet) 0 0; background: var(--slate); }
+main:has(> .bb-band-blue:last-child) + .bb-foot { --foot-behind: var(--blue-tint); }
+main:has(> .theme-white:last-child) + .bb-foot { --foot-behind: var(--white); }
+main:has(> .team-band-deep:last-child) + .bb-foot { --foot-behind: var(--navy); }
 .site-footer { display: block; max-width: var(--page); margin-inline: auto; padding: clamp(3rem, 6vw, 4.5rem) var(--gutter) var(--space-6); border: 0; color: var(--muted); font-size: var(--text-md); }
 .site-footer-map { display: grid; grid-template-columns: 1.6fr repeat(7, 1fr); gap: 2.5rem var(--space-5); }
 .site-footer-map p { margin-top: 0.9rem; max-width: 15rem; }
@@ -253,6 +260,7 @@ html, body { background: var(--paper); }
 /* A list of links, each with a line of explanation. */
 .link-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: var(--space-3); }
 .link-list a { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; height: 100%; padding: 1.1rem 1.3rem; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--white); text-decoration: none; transition: border-color var(--fast); }
+.link-list li { scroll-margin-top: 6rem; }
 .link-list a > span { display: grid; gap: var(--space-1); align-self: start; }
 .link-list strong { font-weight: var(--weight-medium); letter-spacing: var(--tracking-tight); }
 .link-list a > span > span { font-size: var(--text-md); color: var(--muted); }

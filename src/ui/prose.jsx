@@ -77,12 +77,12 @@ export function Note({ title, children }) {
 }
 
 // A list of links, each with a line of explanation: for "where to go next" lists.
-// `items` is [{ title, note, href, external }].
+// `items` is [{ title, note, href, external, id }]; an `id` lets a link land on that entry.
 export function LinkList({ items }) {
   return (
     <ul className="link-list">
       {items.map((item) => (
-        <li key={item.title}>
+        <li key={item.title} id={item.id}>
           <a href={item.href} {...(item.external ? newTab : {})}>
             <span>
               <strong>{item.title}</strong>

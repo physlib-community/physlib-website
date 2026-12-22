@@ -10,10 +10,14 @@ export const site = {
   semanticSearch: "https://physlibsearch.net",
   contributions: "https://contributions.physlib.io",
   docs: "/docs/index.html",
-  // The Lab's projects, PhyslibFrontier and the Physlib Arena: their repository, until
-  // they have sites of their own (frontier.physlib.io and arena.physlib.io).
-  frontier: "https://github.com/physlib-community/PhyslibFrontier-meta",
 };
+
+// The Lab's projects, each with a site of its own. This one list gives both the blocks on
+// the Lab page and the links under Lab in the menu and footer, so the two always agree.
+export const labProjects = [
+  { id: "frontier", label: "Frontier", href: "https://frontier.physlib.io" },
+  { id: "arena", label: "Arena", href: "https://arena.physlib.io" },
+];
 
 // The pages written here are listed in pages.js. Pages of physlib.io that have not been
 // brought over yet still link to physlib.io.
@@ -51,7 +55,7 @@ export const navSections = [
     // The names are short: the menu need not say Physlib each time.
     label: "Explore",
     items: [
-      { label: "Search", href: site.semanticSearch, external: true },
+      { label: "Search", href: to("/search") },
       { label: "Globe", href: to("/globe") },
       { label: "API Docs", href: site.docs },
       { label: "API Maps", href: to("/api-maps") },
@@ -91,11 +95,11 @@ export const navSections = [
   },
   {
     // Experimental community projects, kept apart from the library.
-    // They are listed on the Lab page (see site.frontier).
+    // One link for each block on the Lab page, going to the same place (see labProjects).
     label: "Lab",
     items: [
       { label: "Overview", href: to("/lab") },
-      { label: "Frontier", href: site.frontier, external: true },
+      ...labProjects.map(({ label, href }) => ({ label, href, external: true })),
     ],
   },
   {
