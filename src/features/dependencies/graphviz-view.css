@@ -118,3 +118,6 @@
 .dgv-canvas .dgv-directional g.edge:is(.dgv-incoming, .dgv-outgoing) polygon {
   transform: scale(var(--dgv-active-head-scale, 1));
 }
+
+/* Graphviz measures its labels in Helvetica; they are drawn in the site's sans. */
+.dgv-view svg text { font-family: var(--sans); }

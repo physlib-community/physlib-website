@@ -33,7 +33,7 @@
 .arena-dialog[open] { display: flex; flex-direction: column; }
 .arena-dialog::backdrop { background: color-mix(in srgb, var(--slate) 50%, transparent); }
 .arena-dialog-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); flex: none; padding: var(--space-5) var(--space-5) 0; }
-.arena-dialog-head h2 { font: var(--weight-regular) var(--title-sm)/1.2 var(--serif); letter-spacing: var(--tracking-tight); }
+.arena-dialog-head h2 { font: var(--font-title-group); letter-spacing: var(--tracking-tight); }
 .arena-dialog-head button { flex: none; display: inline-flex; padding: 0.4rem; border: 0; border-radius: var(--radius-md); background: none; color: var(--muted); cursor: pointer; }
 .arena-dialog-head button:hover { background: var(--paper); color: var(--ink); }
 .arena-dialog-body { min-height: 0; overflow-y: auto; padding: var(--space-4) var(--space-5) var(--space-5); font-size: var(--text-lg); line-height: 1.6; }
@@ -67,7 +67,7 @@
 .arena-tools + .arena-choices { margin-top: var(--space-4); }
 
 .arena-list-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-2) var(--space-5); margin-top: 2.5rem; }
-.arena-list-head h2, .arena-section h2 { font: var(--weight-regular) var(--title-sm)/1.2 var(--serif); letter-spacing: var(--tracking-tight); }
+.arena-list-head h2, .arena-section h2 { font: var(--font-title-group); letter-spacing: var(--tracking-tight); }
 .arena-list-head + .arena-status { margin-top: 0.4rem; }
 .arena-empty { margin-top: var(--space-5); max-width: 40rem; line-height: 1.6; color: var(--muted); }
 
@@ -184,7 +184,7 @@
 .dg-person.reviewer { fill: var(--blue-soft); stroke: var(--navy); }
 .dg-title, .dg-name { font-size: 14px; font-weight: var(--weight-medium); fill: var(--ink); }
 .dg-card-title { font-size: 15px; font-weight: var(--weight-semibold); fill: var(--ink); }
-.dg-heading { font: var(--weight-regular) 17px var(--serif); fill: var(--ink); }
+.dg-heading { font: var(--weight-semibold) 17px var(--sans); fill: var(--ink); }
 .dg-sub, .dg-label { font-size: 13px; fill: var(--muted); }
 .dg-label.agent { fill: var(--cherenkov); }
 .dg-label.human { fill: var(--navy); }

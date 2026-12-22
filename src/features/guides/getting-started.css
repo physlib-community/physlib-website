@@ -9,7 +9,7 @@
 .install-step { display: flex; gap: var(--space-4); padding-block: 1.15rem; }
 .install-number { flex: none; display: flex; align-items: center; justify-content: center; width: 1.75rem; height: 1.75rem; border: 1px solid color-mix(in srgb, var(--ink) 35%, transparent); border-radius: 50%; font: var(--weight-medium) var(--text-sm)/1 var(--sans); }
 .install-step-main { flex: 1; min-width: 0; }
-.install-step-main > h3 { margin-top: 0.15rem; font: var(--weight-semibold) var(--text-xl)/1.4 var(--sans); letter-spacing: var(--tracking-tight); transition: color var(--fast); }
+.install-step-main > h3 { margin-top: 0.15rem; font: var(--font-title-card); letter-spacing: var(--tracking-tight); transition: color var(--fast); }
 .install-step-body { margin-top: 0.4rem; font-size: var(--text-base); }
 .install-step-body > * + * { margin-top: var(--space-3); }
 
@@ -30,7 +30,7 @@
 .page-head + .resource-list { margin-top: 2.5rem; }
 .resource-list li:first-child a { border-top: 0; }
 .resource-list a { display: flex; align-items: center; gap: var(--space-4); padding-block: 0.9rem; border-top: 1px solid var(--line); text-decoration: none; }
-.resource-list a > span:first-child { width: 1.5rem; font: var(--weight-regular) var(--text-2xl)/1.2 var(--serif); color: var(--muted); }
+.resource-list a > span:first-child { width: 1.5rem; font: var(--weight-medium) var(--text-xl)/1.3 var(--sans); color: var(--muted); font-variant-numeric: tabular-nums; }
 .resource-list a > span:nth-child(2) { flex: 1; font-weight: var(--weight-medium); letter-spacing: var(--tracking-tight); }
 .resource-list .button-icon { color: var(--muted); }
 .resource-list a:hover > span:nth-child(2), .resource-list a:hover .button-icon { color: var(--accent); }

@@ -16,4 +16,4 @@
 .guide-body > #useful-prompts .prompts-numbered > li { grid-template-columns: 1.75rem minmax(0, 1fr); }
 .prompts-numbered .install-number { grid-column: 1; grid-row: 1; }
 .prompts-numbered .prompt-about, .prompts-numbered .prompt-copy { grid-column: 2; min-width: 0; }
-.prompts-numbered .prompt-about h3 { font: var(--weight-semibold) var(--text-xl)/1.4 var(--sans); }
+.prompts-numbered .prompt-about h3 { font: var(--font-title-card); letter-spacing: var(--tracking-tight); }

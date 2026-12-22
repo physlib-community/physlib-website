@@ -77,6 +77,9 @@ brought over yet, so links never break while pages are being moved across.
   washes (`--wash-1` to `--wash-3`)
 - type: the three faces, text sizes `--text-2xs` to `--text-2xl`, heading sizes
   `--title-xs` to `--title-xl`, weights and letter spacing
+  Headings that name something (a page, section, sub-heading, card, person) use the
+  serif through the `--font-title-*` tokens, at regular weight; smaller labels and rows
+  use the sans.
 - shape: corners `--radius-sm` to `--radius-xl`, `--radius-pill`; shadows `--shadow-sm`
   to `--shadow-lg`
 - motion (`--fast`, `--slow`, `--ease-out`) and spacing (`--space-1` to `--space-9`)

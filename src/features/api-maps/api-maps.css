@@ -67,7 +67,7 @@ a.apimap-missing:hover { color: var(--accent); }
 .apimap-folder.has-map { font-weight: var(--weight-semibold); color: var(--ink); }
 .apimap-folder a { color: inherit; text-decoration: none; }
 .apimap-folder a:hover, .apimap-folder a[aria-current], .apimap-disclosure:hover, .apimap-folder-toggle:hover { color: var(--accent); }
-.apimap-folder a[aria-current] { font-weight: 700; }
+.apimap-folder a[aria-current] { font-weight: var(--weight-semibold); }
 .apimap-folder .apimap-dot { margin-left: 0.35rem; vertical-align: 0.1em; }
 .apimap-disclosure { display: flex; align-items: center; justify-content: flex-end; min-width: 1.5rem; align-self: stretch; padding: 0; border: 0; background: none; color: var(--muted); }
 .apimap-folder.is-empty { position: relative; display: flex; gap: var(--space-1); padding-right: 1.25rem; }
@@ -116,7 +116,7 @@ a.apimap-missing:hover { color: var(--accent); }
 .apimap-home .apimap-search { max-width: 44rem; }
 .apimap-areas { margin-top: 2.5rem; column-count: 2; column-gap: var(--space-8); }
 .apimap-area { break-inside: avoid; padding-bottom: 2.25rem; }
-.apimap-area h2 { font: var(--weight-regular) var(--title-sm)/1.2 var(--serif); letter-spacing: var(--tracking-tight); }
+.apimap-area h2 { font: var(--font-title-group); letter-spacing: var(--tracking-tight); }
 .apimap-area ul { margin-top: 0.6rem; }
 .apimap-area a { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: baseline; gap: 0.7rem; padding: 0.4rem 0; text-decoration: none; }
 .apimap-area a > span:nth-child(2) { font-size: var(--text-base); }
@@ -138,7 +138,7 @@ a.apimap-missing:hover { color: var(--accent); }
 .apimap-pager button:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
 .apimap-pager button:disabled { opacity: 0.3; cursor: not-allowed; }
 .apimap-tag { display: inline-flex; align-items: center; padding: 0.05rem 0.45rem; border: 1px solid color-mix(in srgb, var(--am-warning) 40%, transparent); border-radius: var(--radius-md); font: var(--weight-medium) var(--text-xs)/1.5 var(--sans); letter-spacing: 0; color: var(--ink); }
-.apimap-edit-title { margin-top: var(--space-1); font: var(--weight-regular) var(--title-md)/1.12 var(--serif); letter-spacing: var(--tracking-snug); scroll-margin-top: 9rem; }
+.apimap-edit-title { margin-top: var(--space-1); font: var(--font-title-section); letter-spacing: var(--tracking-snug); scroll-margin-top: 9rem; }
 .apimap-edit-subject { margin-top: 0.3rem; font-size: var(--text-md); color: var(--muted); }
 .apimap-head .apimap-back { margin: 0.9rem 0 0; }
 
@@ -172,8 +172,8 @@ a.apimap-missing:hover { color: var(--accent); }
 .apimap-lead .apimap-prose p { font-size: var(--text-xl); }
 .apimap-lead-head { display: flex; align-items: center; gap: 0.6rem; margin-bottom: var(--space-2); }
 .apimap-intro-tag { display: flex; align-items: center; gap: var(--space-2); margin-bottom: 0.4rem; font-size: var(--text-xs); color: var(--muted); }
-.apimap-h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-3); margin: 2.75rem 0 0.9rem; font: var(--weight-regular) clamp(1.5rem, 2.4vw, 1.875rem)/1.15 var(--serif); letter-spacing: var(--tracking-snug); scroll-margin-top: 6rem; }
-.apimap-h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-3); margin: var(--space-6) 0 0.6rem; font: var(--weight-semibold) var(--text-xl)/1.3 var(--sans); letter-spacing: var(--tracking-tight); scroll-margin-top: 6rem; }
+.apimap-h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-3); margin: 2.75rem 0 0.9rem; font: var(--font-title-group); letter-spacing: var(--tracking-tight); scroll-margin-top: 6rem; }
+.apimap-h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-3); margin: var(--space-6) 0 0.6rem; font: var(--font-title-card); letter-spacing: var(--tracking-tight); scroll-margin-top: 6rem; }
 /* The "Edit" of each section: quiet until its heading is pointed at or it is focused,
    but always there for touch screens. */
 .apimap-edit { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0; border: 0; background: none; font: var(--weight-regular) var(--text-xs)/1.4 var(--sans); letter-spacing: 0; color: var(--muted); opacity: 0.6; transition: opacity 0.12s, color 0.12s; }
@@ -329,7 +329,7 @@ a.apimap-missing:hover { color: var(--accent); }
 .apimap-editor-frame textarea:focus-visible { outline-offset: -2px; }
 .apimap-editor-pane { padding: var(--space-4); }
 .apimap-editor-pane .apimap-hint { margin-bottom: var(--space-4); }
-.apimap-preview-title { margin-bottom: var(--space-4); font: var(--weight-regular) clamp(1.75rem, 3vw, 2.25rem)/1.1 var(--serif); letter-spacing: var(--tracking-tighter); }
+.apimap-preview-title { margin-bottom: var(--space-4); font: var(--font-title-section); letter-spacing: var(--tracking-snug); }
 .apimap-newref { padding: var(--space-3); border-bottom: 1px solid var(--line); background: var(--am-tint); }
 .apimap-newref > p { margin-bottom: var(--space-2); font-size: var(--text-xs); line-height: 1.6; color: var(--muted); }
 .apimap-newref-fields { display: grid; gap: var(--space-2); }

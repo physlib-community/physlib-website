@@ -11,7 +11,7 @@
 .physlib-logo-name .physlib-logo-lib { fill: var(--lib-blue); }
 /* The same shapes, fattened and in black, cut a clear margin out of the diagram. */
 .physlib-logo-cut { fill: #000; stroke: #000; stroke-width: 20; stroke-linejoin: round; }
-.bb-tagline { margin-top: var(--space-5); font: var(--weight-medium) clamp(1.5rem, 2.4vw, 2.125rem)/1.1 var(--sans); letter-spacing: -0.04em; color: var(--white); }
+.bb-tagline { margin-top: var(--space-5); font: var(--font-title-section); letter-spacing: var(--tracking-snug); color: var(--white); }
 .bb-intro { margin-top: 0.9rem; font-size: clamp(1rem, 1.3vw, 1.1875rem); color: var(--chalk); max-width: 27rem; }
 /* Four equal buttons in two rows, each with its own treatment. */
 .bb-cta { margin-top: var(--space-6); display: grid; grid-template-columns: 1fr 1fr; gap: 0.625rem; }
@@ -55,7 +55,7 @@
 .bb-areas a:hover h3 { color: var(--accent); }
 .bb-areas li:nth-last-child(-n + 4) { border-bottom: 0; }
 .bb-area-icon { display: block; aspect-ratio: 1; padding: 0.4rem; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-md); }
-.bb-areas h3 { font: var(--weight-medium) var(--text-xl)/1.25 var(--serif); }
+.bb-areas h3 { font: var(--font-title-card); letter-spacing: var(--tracking-tight); }
 
 /* The last thing on the page, the ways to contribute: a plain list, one per row, with a
    hairline between rows. Its pale blue is in bands.css (.bb-band-blue). */
@@ -64,7 +64,7 @@
 .bb-contribute li { scroll-margin-top: 8rem; }
 .bb-contribute a { display: grid; grid-template-columns: minmax(0, 24rem) minmax(0, 1fr) auto; column-gap: var(--space-6); align-items: baseline; padding: 1.15rem 0; text-decoration: none; }
 .bb-contribute a > span { display: contents; }
-.bb-contribute strong { font: var(--weight-medium) var(--text-2xl)/1.3 var(--serif); }
+.bb-contribute strong { font: var(--font-title-card); letter-spacing: var(--tracking-tight); }
 .bb-contribute a > span > span { color: var(--muted); }
 .bb-contribute .button-icon { align-self: center; color: var(--muted); }
 .bb-contribute a:hover strong, .bb-contribute a:hover .button-icon { color: var(--accent); }
@@ -98,7 +98,7 @@
 .bb-library + .bb-library { padding: 0 0 0 clamp(2rem, 5vw, 5rem); border-left: 1px solid var(--line); }
 .bb-library-core { --library: var(--blue-deep); }
 .bb-library-alpha { --library: var(--physlib-alpha); }
-.bb-library h3 { display: flex; align-items: center; gap: var(--space-3); font: var(--weight-regular) var(--title-md)/1.15 var(--serif); letter-spacing: var(--tracking-snug); }
+.bb-library h3 { display: flex; align-items: center; gap: var(--space-3); font: var(--font-title-section); letter-spacing: var(--tracking-snug); }
 .bb-library h3::before { content: ""; flex: none; width: 0.6em; height: 0.6em; border-radius: 50%; background: var(--library); }
 .bb-library-count { margin-top: var(--space-3); font-size: var(--text-lg); color: var(--muted); }
 .bb-library-count strong { font: var(--weight-medium) var(--text-xl) var(--mono); color: var(--ink); }

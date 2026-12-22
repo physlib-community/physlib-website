@@ -11,7 +11,7 @@
 .team main > .team-opening::after { content: none; }
 /* The last band has little in it, so it is not stretched either. */
 .team main > #get-involved { min-height: 0; }
-.team-opening h1 { font: var(--weight-regular) var(--title-xl)/1.04 var(--serif); letter-spacing: -0.022em; }
+.team-opening h1 { font: var(--font-title-page); letter-spacing: var(--tracking-tighter); }
 .team-opening-intro { margin-top: 1.25rem; max-width: 34rem; font-size: var(--text-lead); line-height: 1.5; color: var(--muted); }
 
 /* --- Section bands --------------------------------------------------------- */
@@ -33,7 +33,7 @@
    entry, leaves no empty slot at the end. */
 .team-maintainers { margin-top: 2.5rem; columns: 2; column-gap: 4.5rem; }
 .team-maintainers li { padding: 1.75rem 0; border-top: 1px solid var(--line); break-inside: avoid; }
-.team-maintainers h3 { font: var(--weight-regular) var(--title-sm)/1.2 var(--serif); letter-spacing: var(--tracking-tight); }
+.team-maintainers h3 { font: var(--font-title-group); letter-spacing: var(--tracking-tight); }
 .team-maintainers h3 a { text-decoration: none; }
 .team-maintainers h3 a:hover { color: var(--accent); }
 .team-maintainers p { margin-top: var(--space-2); font-size: var(--text-base); line-height: 1.55; color: var(--muted); }

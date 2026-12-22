@@ -80,6 +80,16 @@
   --weight-regular: 400;
   --weight-medium: 500;
   --weight-semibold: 600;
+  /* Titles. Every heading that names something is set in the serif: a page, a section,
+     a group within a section, and a sub-heading, card, tile or person. It is always
+     regular weight and never smaller than --title-xs. What is smaller than that (a
+     column head, a label, a row in a list) is not a title and is set in the sans at
+     medium or semibold. Use these whole, as "font: var(--font-title-section)". */
+  --font-title-page: var(--weight-regular) var(--title-xl)/1.04 var(--serif);
+  --font-title-band: var(--weight-regular) var(--title-lg)/1.08 var(--serif);
+  --font-title-section: var(--weight-regular) var(--title-md)/1.12 var(--serif);
+  --font-title-group: var(--weight-regular) var(--title-sm)/1.2 var(--serif);
+  --font-title-card: var(--weight-regular) var(--title-xs)/1.2 var(--serif);
   /* Letter spacing: text set large is tightened, small capitals are opened. */
   --tracking-tight: -0.01em;
   --tracking-snug: -0.015em;

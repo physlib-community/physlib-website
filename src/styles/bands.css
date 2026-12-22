@@ -11,7 +11,7 @@ html, body { background: var(--slate); }
 
 /* Leave room for the fixed navigation bar when a link jumps to a band. */
 .bb-band { scroll-margin-top: var(--space-6); }
-.bb-band h2 { font: var(--weight-regular) var(--title-lg)/1.08 var(--serif); letter-spacing: -0.018em; }
+.bb-band h2 { font: var(--font-title-band); letter-spacing: var(--tracking-tighter); }
 
 /* The two coloured bands, the same on every page that has them: pale blue (the home
    page's Contribute band, and About's and Team's) and deep navy (About's and Team's,

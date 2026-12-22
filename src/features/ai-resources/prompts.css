@@ -14,7 +14,7 @@
 /* One prompt to a row: what it is for on the left, the text to copy on the right. */
 .prompts-list > li { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: var(--space-4) var(--space-7); padding-block: var(--space-6); border-bottom: 1px solid var(--line); }
 .prompt-category { font: var(--weight-medium) var(--text-xs)/1.4 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
-.prompt-about h3 { margin: 0.4rem 0 0; font: var(--weight-regular) var(--title-sm)/1.2 var(--serif); letter-spacing: var(--tracking-tight); }
+.prompt-about h3 { margin: 0.4rem 0 0; font: var(--font-title-group); letter-spacing: var(--tracking-tight); }
 .prompt-about h3 + p { margin-top: var(--space-2); font-size: var(--text-lg); line-height: 1.6; color: var(--muted); }
 
 /* The text of a prompt: a thing to copy, so it gets a box. */
@@ -36,7 +36,7 @@
 .suggest-dialog[open] { display: flex; flex-direction: column; }
 .suggest-dialog::backdrop { background: color-mix(in srgb, var(--slate) 50%, transparent); }
 .suggest-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); flex: none; padding: var(--space-5) var(--space-5) 0; }
-.suggest-head h2 { margin: 0; font: var(--weight-regular) var(--title-sm)/1.2 var(--serif); letter-spacing: var(--tracking-tight); }
+.suggest-head h2 { margin: 0; font: var(--font-title-group); letter-spacing: var(--tracking-tight); }
 .suggest-head button { flex: none; display: inline-flex; padding: 0.4rem; border: 0; border-radius: var(--radius-md); background: none; color: var(--muted); cursor: pointer; }
 .suggest-head button:hover { background: var(--paper); color: var(--ink); }
 .suggest-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-1); flex: none; margin: var(--space-4) var(--space-5) 0; padding: var(--space-1); border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--paper); }
