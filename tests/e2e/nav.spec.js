@@ -37,3 +37,51 @@ test("a narrow screen gets a sheet of the sections, then of one section's pages"
   await page.keyboard.press("Escape");
   await expect(panel).toHaveAttribute("data-open", "false");
 });
+
+// The panel floats under the label it belongs to, wherever that is in the bar.
+test("a menu opens under its own label", async ({ page }) => {
+  await page.goto("/about");
+  const panel = page.locator("#site-flyout");
+  for (const name of ["Learn", "Contribute", "About", "Support"]) {
+    const label = page.getByRole("button", { name, exact: true });
+    await label.hover();
+    await expect(label).toHaveAttribute("aria-expanded", "true");
+    await expect.poll(async () => Math.abs((await panel.boundingBox()).x - (await label.boundingBox()).x)).toBeLessThan(12);
+  }
+  await page.mouse.move(700, 800);
+  await expect(panel).toHaveAttribute("data-open", "false");
+});
+
+test("the arrow keys reach a menu's links", async ({ page }) => {
+  await page.goto("/about");
+  const panel = page.locator("#site-flyout");
+  const about = page.getByRole("button", { name: "About", exact: true });
+  await about.focus();
+  await expect(panel).toHaveAttribute("data-open", "true");
+  await page.keyboard.press("ArrowDown");
+  await expect(panel.getByRole("link", { name: "Overview" })).toBeFocused();
+  await page.keyboard.press("ArrowDown");
+  await expect(panel.getByRole("link", { name: "Team" })).toBeFocused();
+  await page.keyboard.press("ArrowUp");
+  await page.keyboard.press("ArrowUp");
+  await expect(about).toBeFocused();
+});
+
+// The panel hangs clear of the bar, and a slow pointer can still cross the gap to it.
+test("the pointer can cross slowly from a label to its panel", async ({ page }) => {
+  await page.goto("/about");
+  const panel = page.locator("#site-flyout");
+  const label = page.getByRole("button", { name: "News" });
+  await label.hover();
+  await expect(panel).toHaveCSS("opacity", "1");
+  const from = await label.boundingBox(), to = await panel.boundingBox();
+  const bar = await page.locator(".site-header").boundingBox();
+  expect(to.y).toBeGreaterThan(bar.y + bar.height);
+  const x = from.x + from.width / 2;
+  await page.mouse.move(x, (from.y + from.height + to.y) / 2);
+  await page.waitForTimeout(400); // Longer than the menu waits before closing.
+  await expect(panel).toHaveAttribute("data-open", "true");
+  await page.mouse.move(x, to.y + 20);
+  await page.waitForTimeout(400);
+  await expect(panel).toHaveAttribute("data-open", "true");
+});

@@ -5,20 +5,22 @@ import { navSections, newTab, site } from "./site.js";
 
 // The navigation bar: the name, one menu per section of the site, and GitHub.
 //
-// The menus share a single panel that hangs under the bar, the way Apple's and Hermes's
-// do: opening a menu grows the panel to the height of that section's links, and moving
-// to another label swaps the links inside the panel it has already opened. The page
-// behind it dims. As on Apple's site, the links always start at the bar's left edge, in
-// line with the name, whichever label opened the panel. On a narrow screen the same panel becomes a sheet of every section.
-// A section written in groups shows each group as its own column, under its own heading;
-// a section without groups has no heading, since its label is already in the bar.
+// The menus share a single small panel that floats just under the label it belongs to.
+// Moving to another label glides the panel along to it, resizing to fit that section's
+// links, and the page behind is left as it is. On a narrow screen the same panel becomes
+// a sheet of every section. A section written in groups shows each group as its own
+// column, under its own heading; a section without groups has no heading, since its
+// label is already in the bar.
 //
 // A pointer opens a menu by resting on a label, and clicking the label goes to the first
 // page of that section. Where there is no pointer to rest (a touch screen), a tap opens
-// the menu instead; with the keyboard, reaching a label opens it and Enter goes to the
-// first page. Escape, a click outside, or leaving the bar closes it.
+// the menu instead. With the keyboard, reaching a label opens it, Enter goes to the first
+// page, and the down arrow moves into the links. Escape, a click outside, or leaving the
+// label and its panel closes it.
 
-const ROWS = 6; // Links per column in a section without groups; more run into a second one.
+const INSET = 6; // How far the panel starts to the left of its label, so the words line up.
+const EDGE = 12; // The least space between the panel and the side of the window.
+const NARROW = "(max-width: 860px)"; // Where the sheet replaces the labels, as in site.css.
 
 const hovers = () => typeof window !== "undefined" && window.matchMedia("(hover: hover)").matches;
 // A section's links in groups: its own groups, or one group named for the section.
@@ -27,13 +29,17 @@ const external = (item) => (item.external ? newTab : {});
 
 export default function SiteHeader() {
   // The label of the open menu, or null. `shown` keeps the last section in the panel
-  // while it closes, so the links do not vanish before the panel has finished shrinking.
+  // while it closes, so the links do not vanish before the panel has faded out.
   const [open, setOpen] = useState(null);
   const [shown, setShown] = useState(navSections[0].label);
   const [sheet, setSheet] = useState(false);
   // In the phone sheet, the section whose pages are shown; none while the sections are listed.
   const [sheetSection, setSheetSection] = useState(null);
-  const [height, setHeight] = useState(0);
+  // Where the panel sits in the bar and how large it is, and whether it was already open
+  // and so should glide there rather than appear in place.
+  const [box, setBox] = useState({ left: 0, width: 0, height: 0 });
+  const [gliding, setGliding] = useState(false);
+  const header = useRef(null);
   const content = useRef(null);
   const labels = useRef(new Map());
   const timer = useRef(0);
@@ -45,7 +51,10 @@ export default function SiteHeader() {
   };
   const show = (label) => {
     clearTimeout(timer.current);
-    if (label !== open) openedAt.current = Date.now();
+    if (label !== open) {
+      openedAt.current = Date.now();
+      setGliding(Boolean(open));
+    }
     setSheet(false);
     setOpen(label);
     setShown(label);
@@ -61,14 +70,50 @@ export default function SiteHeader() {
   const leave = () => hovers() && open && later(() => setOpen(null), 180);
   useEffect(() => () => clearTimeout(timer.current), []);
 
-  // The panel takes the height of whatever it holds.
+  // The panel takes the size of the links it holds, and lines them up with their label
+  // unless that would run it off the side of the window.
   useLayoutEffect(() => {
-    if (!open && !sheet) return;
-    const measure = () => setHeight(content.current?.offsetHeight || 0);
+    const label = labels.current.get(open);
+    if (!label) return undefined;
+    const measure = () => {
+      const { offsetWidth: width, offsetHeight: height } = content.current;
+      const bar = header.current.getBoundingClientRect();
+      const left = label.getBoundingClientRect().left - bar.left - INSET;
+      setBox({ left: Math.max(EDGE, Math.min(left, bar.width - width - EDGE)), width, height });
+    };
     measure();
-    window.addEventListener("resize", measure);
-    return () => window.removeEventListener("resize", measure);
-  }, [open, sheet, shown, sheetSection]);
+    // Again whenever the links change size, as when the typeface arrives.
+    const watcher = new ResizeObserver(measure);
+    watcher.observe(content.current);
+    watcher.observe(header.current);
+    return () => watcher.disconnect();
+  }, [open]);
+
+  // A press anywhere outside the bar and its panel closes an open menu.
+  useEffect(() => {
+    if (!open) return undefined;
+    const onDown = (event) => !header.current.contains(event.target) && close();
+    document.addEventListener("pointerdown", onDown);
+    return () => document.removeEventListener("pointerdown", onDown);
+  }, [open]);
+
+  // The sheet belongs to narrow screens and the menus to wide ones: crossing over closes both.
+  useEffect(() => {
+    const narrow = window.matchMedia(NARROW);
+    narrow.addEventListener("change", close);
+    return () => narrow.removeEventListener("change", close);
+  }, []);
+
+  // The arrows move from a label into its links, and up and down among them.
+  const onArrow = (event) => {
+    if (!open || !["ArrowDown", "ArrowUp"].includes(event.key)) return;
+    const items = [...content.current.querySelectorAll("a")];
+    const at = items.indexOf(document.activeElement);
+    event.preventDefault();
+    if (event.key === "ArrowDown") items[Math.min(at + 1, items.length - 1)].focus();
+    else if (at > 0) items[at - 1].focus();
+    else labels.current.get(open)?.focus();
+  };
 
   // While the phone sheet is open the page behind it does not scroll.
   useEffect(() => {
@@ -93,8 +138,8 @@ export default function SiteHeader() {
   const section = navSections.find((item) => item.label === shown) || navSections[0];
   const busy = Boolean(open) || sheet;
   const inSheet = navSections.find((item) => item.label === sheetSection);
-  const links = (items, rows) => (
-    <ul className="site-flyout-links" style={{ "--rows": rows }}>
+  const links = (items) => (
+    <ul className="site-flyout-links">
       {items.map((item) => (
         <li key={item.label}>
           <a href={item.href} onClick={close} {...external(item)}>
@@ -108,14 +153,15 @@ export default function SiteHeader() {
 
   return (
     <>
-      <div className={`site-scrim${busy ? " is-open" : ""}`} onClick={close} aria-hidden="true" />
-      <header className="site-header" onMouseLeave={leave}>
+      <div className={`site-scrim${sheet ? " is-open" : ""}`} onClick={close} aria-hidden="true" />
+      <header
+        className="site-header"
+        ref={header}
+        onKeyDown={onArrow}
+        onBlur={(event) => event.relatedTarget && !event.currentTarget.contains(event.relatedTarget) && setOpen(null)}
+      >
         <a className="wordmark" href="/" onClick={close}><Wordmark /></a>
-        <nav
-          className="site-nav"
-          aria-label="Main"
-          onBlur={(event) => !event.currentTarget.contains(event.relatedTarget) && setOpen(null)}
-        >
+        <nav className="site-nav" aria-label="Main" onMouseLeave={leave}>
           {navSections.map((item) => (
             <button
               key={item.label}
@@ -135,7 +181,7 @@ export default function SiteHeader() {
             </button>
           ))}
         </nav>
-        <a className="header-action" href={site.github} onClick={close}>
+        <a className="header-action" href={site.github} onClick={close} onFocus={() => setOpen(null)}>
           <ButtonIcon name="github" />
           GitHub
         </a>
@@ -151,10 +197,10 @@ export default function SiteHeader() {
         </button>
 
         <div
-          className="site-flyout"
+          className={`site-flyout${gliding ? " is-gliding" : ""}`}
           id="site-flyout"
           data-open={busy ? "true" : "false"}
-          style={{ height: busy ? `${height}px` : 0 }}
+          style={{ "--left": `${box.left}px`, "--width": `${box.width}px`, "--height": `${box.height}px` }}
           onMouseEnter={() => clearTimeout(timer.current)}
           onMouseLeave={leave}
         >
@@ -172,7 +218,7 @@ export default function SiteHeader() {
                   {groupsOf(inSheet).map((group) => (
                     <div key={group.label} className="site-sheet-subgroup">
                       {inSheet.groups && <p className="site-flyout-subhead">{group.label}</p>}
-                      {links(group.items, group.items.length)}
+                      {links(group.items)}
                     </div>
                   ))}
                 </div>
@@ -196,7 +242,7 @@ export default function SiteHeader() {
                   {groupsOf(section).map((group) => (
                     <div key={group.label} className="site-flyout-group">
                       {section.groups && <p className="site-flyout-eyebrow">{group.label}</p>}
-                      {links(group.items, section.groups ? group.items.length : Math.min(group.items.length, ROWS))}
+                      {links(group.items)}
                     </div>
                   ))}
                 </div>
