@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "59d21b47568dcf9d492447bbf58a6a1c700e6b71",
+  "revision": "94dff975154cf7ded06f81993475620f1e3d91d4",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -427,6 +427,13 @@
       "apiMaps": []
     },
     {
+      "path": "ClassicalMechanics.Vibrations.LinearTriatomic",
+      "libraries": [
+        "Physlib"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "ClassicalMechanics.WaveEquation",
       "libraries": [
         "Physlib"
@@ -728,6 +735,13 @@
     },
     {
       "path": "KineticTheory",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "KineticTheory.Maxwellian",
       "libraries": [
         "PhyslibAlpha"
       ],
@@ -1271,6 +1285,34 @@
       "apiMaps": []
     },
     {
+      "path": "Mathematics.TauCeti.Geometry",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Mathematics.TauCeti.Geometry.Manifold",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Mathematics.TauCeti.Geometry.Manifold.ContMDiff",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Mathematics.TauCeti.Geometry.Manifold.FiberBundle",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "Mathematics.TauCeti.LinearAlgebra",
       "libraries": [
         "PhyslibAlpha"
@@ -1468,6 +1510,13 @@
     },
     {
       "path": "Optics",
+      "libraries": [
+        "Physlib"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Optics.Interface",
       "libraries": [
         "Physlib"
       ],
@@ -2684,6 +2733,13 @@
       "apiMaps": []
     },
     {
+      "path": "Relativity.General.Metrics.Paraboloidal",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "Relativity.General.Metrics.Spherical",
       "libraries": [
         "PhyslibAlpha"
@@ -2692,6 +2748,13 @@
     },
     {
       "path": "Relativity.General.Metrics.Spheroidal",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Relativity.General.Metrics.Toroidal",
       "libraries": [
         "PhyslibAlpha"
       ],
@@ -2806,7 +2869,15 @@
     {
       "path": "Relativity.Special",
       "libraries": [
-        "Physlib"
+        "Physlib",
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Relativity.Special.ChargedParticle",
+      "libraries": [
+        "PhyslibAlpha"
       ],
       "apiMaps": []
     },
@@ -3010,7 +3081,8 @@
     {
       "path": "SpaceAndTime.Space.Derivatives",
       "libraries": [
-        "Physlib"
+        "Physlib",
+        "PhyslibAlpha"
       ],
       "apiMaps": []
     },
@@ -3336,7 +3408,7 @@
     "Physlib/ClassicalMechanics/RigidBody/Motion.lean",
     "Physlib/ClassicalMechanics/RigidBody/SolidSphere.lean",
     "Physlib/ClassicalMechanics/Scattering/RigidSphere.lean",
-    "Physlib/ClassicalMechanics/Vibrations/LinearTriatomic.lean",
+    "Physlib/ClassicalMechanics/Vibrations/LinearTriatomic/Basic.lean",
     "Physlib/ClassicalMechanics/WaveEquation/Basic.lean",
     "Physlib/ClassicalMechanics/WaveEquation/HarmonicWave.lean",
     "Physlib/CondensedMatter/BandTheory/Basic.lean",
@@ -3540,7 +3612,9 @@
     "Physlib/Meta/TransverseTactics.lean",
     "Physlib/Optics/Basic.lean",
     "Physlib/Optics/Frequency.lean",
+    "Physlib/Optics/Interface/Fresnel.lean",
     "Physlib/Optics/Polarization/Basic.lean",
+    "Physlib/Optics/Polarization/Jones.lean",
     "Physlib/Optics/Wavelength.lean",
     "Physlib/Particles/BeyondTheStandardModel/GeorgiGlashow/Basic.lean",
     "Physlib/Particles/BeyondTheStandardModel/PatiSalam/Basic.lean",
@@ -3967,8 +4041,10 @@
     "Physlib/SpaceAndTime/Space/EuclideanGroup/AffineGroup.lean",
     "Physlib/SpaceAndTime/Space/EuclideanGroup/Basic.lean",
     "Physlib/SpaceAndTime/Space/Integrals/Basic.lean",
+    "Physlib/SpaceAndTime/Space/Integrals/CoulombBound.lean",
     "Physlib/SpaceAndTime/Space/Integrals/Hardy.lean",
     "Physlib/SpaceAndTime/Space/Integrals/IntegrationByParts.lean",
+    "Physlib/SpaceAndTime/Space/Integrals/Laplacian.lean",
     "Physlib/SpaceAndTime/Space/Integrals/NormPow.lean",
     "Physlib/SpaceAndTime/Space/Integrals/RadialAngularMeasure.lean",
     "Physlib/SpaceAndTime/Space/IsDistBounded.lean",
@@ -4148,6 +4224,8 @@
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/OfMatrixRep.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Pi.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean",
+    "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Connection.lean",
+    "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeAction.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeTransform.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GreenOperator/Basic.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GreenOperator/CausalPropagator.lean",
@@ -4348,6 +4426,11 @@
     "PhyslibAlpha/Cosmology/FLRW/Perturbation.lean",
     "PhyslibAlpha/Electromagnetism/BoxChargeConservation.lean",
     "PhyslibAlpha/Electromagnetism/TemperedDistributional/WireJunction.lean",
+    "PhyslibAlpha/KineticTheory/Maxwellian/Basic.lean",
+    "PhyslibAlpha/KineticTheory/Maxwellian/BiMaxwellian.lean",
+    "PhyslibAlpha/KineticTheory/Maxwellian/SpeedMoments.lean",
+    "PhyslibAlpha/KineticTheory/Maxwellian/VelocityEnsemble.lean",
+    "PhyslibAlpha/KineticTheory/ThermalSpeed.lean",
     "PhyslibAlpha/KineticTheory/VelocityDistribution/Basic.lean",
     "PhyslibAlpha/KineticTheory/VelocityDistribution/Gaussian.lean",
     "PhyslibAlpha/KineticTheory/VelocityDistribution/Moments.lean",
@@ -4503,6 +4586,9 @@
     "PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/Limits.lean",
     "PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/Normalize.lean",
     "PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/PontryaginMeasure.lean",
+    "PhyslibAlpha/Mathematics/TauCeti/Geometry/Manifold/ContMDiff/Groupoid.lean",
+    "PhyslibAlpha/Mathematics/TauCeti/Geometry/Manifold/FiberBundle/Basic.lean",
+    "PhyslibAlpha/Mathematics/TauCeti/Geometry/Manifold/FiberBundle/Principal.lean",
     "PhyslibAlpha/Mathematics/TauCeti/LinearAlgebra/Dimension/Submodule.lean",
     "PhyslibAlpha/Mathematics/TauCeti/LinearAlgebra/Matrix/PosSemidef.lean",
     "PhyslibAlpha/Mathematics/TauCeti/MeasureTheory/Function/StronglyMeasurable/InnerRegular.lean",
@@ -4967,6 +5053,18 @@
     "PhyslibAlpha/Relativity/General/Metrics/Linearized/RicciCurv.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Linearized/RiemannCurv.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Linearized/TraceReversed.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Basic.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Christoffel.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/ChristoffelDeriv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Derivatives.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/EinsteinCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Kretschmann.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/KretschmannReduction.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/KretschmannValue.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/ReissnerNordstrom.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/RicciCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/RiemannCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Tables.lean",
     "PhyslibAlpha/Relativity/General/Metrics/ReissnerNordstrom.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/Christoffel.lean",
@@ -4995,6 +5093,19 @@
     "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ReissnerNordstrom.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RicciCurv.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RiemannCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Basic.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Christoffel.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/ChristoffelDeriv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/ChristoffelTable.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Coordinates.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/CovariantRiemann.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Derivatives.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/EinsteinCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Kretschmann.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/KretschmannValue.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/ReissnerNordstrom.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/RicciCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/RiemannCurv.lean",
     "PhyslibAlpha/Relativity/General/Ricci/Basic.lean",
     "PhyslibAlpha/Relativity/General/Ricci/OfRiemann.lean",
     "PhyslibAlpha/Relativity/General/Ricci/Scalar.lean",
@@ -5019,6 +5130,11 @@
     "PhyslibAlpha/Relativity/Poincare/Fields.lean",
     "PhyslibAlpha/Relativity/SL2C/AxisRotations.lean",
     "PhyslibAlpha/Relativity/SL2C/Basic.lean",
+    "PhyslibAlpha/Relativity/Special/ChargedParticle/BoostedMomentum.lean",
+    "PhyslibAlpha/Relativity/Special/ChargedParticle/Energy.lean",
+    "PhyslibAlpha/Relativity/Special/ChargedParticle/EquationOfMotion.lean",
+    "PhyslibAlpha/Relativity/Special/ChargedParticle/FourVelocity.lean",
+    "PhyslibAlpha/Relativity/Special/ChargedParticle/Momentum.lean",
     "PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean",
     "PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean",
     "PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean",
@@ -5029,6 +5145,9 @@
     "PhyslibAlpha/Relativity/Tensors/Equivariant.lean",
     "PhyslibAlpha/Relativity/Tensors/RealTensor/CoVector/Representation.lean",
     "PhyslibAlpha/Relativity/Tensors/Reindexing.lean",
+    "PhyslibAlpha/SpaceAndTime/Space/CrossProduct.lean",
+    "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Curl.lean",
+    "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Div.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Surfaces/HalfPlane.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Surfaces/Line.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Surfaces/Ring.lean",
