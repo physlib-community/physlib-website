@@ -117,8 +117,11 @@ html, body { background: var(--paper); }
 /* The footer. */
 .bb-foot { position: relative; z-index: 1; }
 .site-footer { display: block; max-width: var(--page); margin-inline: auto; padding: clamp(3rem, 6vw, 4.5rem) var(--gutter) var(--space-6); border: 0; color: var(--muted); font-size: var(--text-md); }
-.site-footer-map { display: grid; grid-template-columns: 1.6fr repeat(7, 1fr); gap: 2.5rem var(--space-5); }
-.site-footer-map p { margin-top: 0.9rem; max-width: 15rem; }
+/* Every column is as wide as its longest line, so no link runs to a second line, and
+   the room left over is shared equally between the columns. */
+.site-footer-map { display: grid; grid-auto-flow: column; grid-auto-columns: max-content; justify-content: space-between; gap: 2.5rem 1rem; }
+.site-footer-map li, .site-footer-map h2, .site-footer-map h3 { white-space: nowrap; }
+.site-footer-map p { margin-top: 0.9rem; max-width: 11rem; }
 .site-footer-map h2 { font: var(--weight-medium) var(--text-md)/1.3 var(--sans); color: var(--chalk); }
 .site-footer-map ul { display: grid; gap: 0.55rem; margin-top: var(--space-4); }
 /* The name of a group within a section: brighter than the links under it, and set off
@@ -133,7 +136,7 @@ html, body { background: var(--paper); }
 .site-footer-note a { text-decoration: underline; text-underline-offset: 0.2em; }
 /* On a narrow screen the name and project links go across the top, and the sections flow
    down two columns under them, so a short section leaves no hole beside a long one. */
-@media (max-width: 900px) {
+@media (max-width: 1040px) {
   .site-footer-map { display: block; columns: 2; column-gap: var(--space-6); }
   .site-footer-map > div { break-inside: avoid; padding-bottom: 2.25rem; }
   .site-footer-map > div:first-child { column-span: all; }
