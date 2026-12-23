@@ -48,7 +48,7 @@ Category:
   num: 5
   emoji: 🧪
 - name: Other
-  num: 21
+  num: 22
   emoji: ❓
 TODOItem:
 - file: Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic
@@ -697,14 +697,14 @@ TODOItem:
   content: 'Derive the scattering cross section of a perfectly rigid sphere.
 
     '
-- file: Physlib.ClassicalMechanics.Vibrations.LinearTriatomic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Vibrations/LinearTriatomic.lean#L20
-  line: 20
+- file: Physlib.ClassicalMechanics.Vibrations.LinearTriatomic.Basic
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Vibrations/LinearTriatomic/Basic.lean#L299
+  line: 299
   isInformalDef: false
   isInformalLemma: false
   isSemiFormalResult: false
   category: Classical Mechanics
-  name: Physlib.ClassicalMechanics.Vibrations.LinearTriatomic
+  name: Physlib.ClassicalMechanics.Vibrations.LinearTriatomic.Basic
   tag: 6578883987165589830
   content: 'Derive the frequencies of vibration of a symmetric linear triatomic molecule.
 
@@ -1615,8 +1615,8 @@ TODOItem:
 
     '
 - file: Physlib.QuantumMechanics.FreeParticle.Basic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/FreeParticle/Basic.lean#L77
-  line: 77
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/FreeParticle/Basic.lean#L79
+  line: 79
   isInformalDef: false
   isInformalLemma: true
   isSemiFormalResult: false
@@ -1630,8 +1630,8 @@ TODOItem:
 
     '
 - file: Physlib.QuantumMechanics.FreeParticle.Basic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/FreeParticle/Basic.lean#L87
-  line: 87
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/FreeParticle/Basic.lean#L89
+  line: 89
   isInformalDef: true
   isInformalLemma: false
   isSemiFormalResult: false
@@ -1643,8 +1643,8 @@ TODOItem:
 
     '
 - file: Physlib.QuantumMechanics.HarmonicOscillator.Basic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HarmonicOscillator/Basic.lean#L335
-  line: 335
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HarmonicOscillator/Basic.lean#L337
+  line: 337
   isInformalDef: false
   isInformalLemma: true
   isSemiFormalResult: false
@@ -1655,8 +1655,8 @@ TODOItem:
 
     '
 - file: Physlib.QuantumMechanics.HarmonicOscillator.Basic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HarmonicOscillator/Basic.lean#L344
-  line: 344
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HarmonicOscillator/Basic.lean#L346
+  line: 346
   isInformalDef: true
   isInformalLemma: false
   isSemiFormalResult: false
@@ -1742,8 +1742,8 @@ TODOItem:
 
     '
 - file: Physlib.QuantumMechanics.HilbertSpaces.Basic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L80
-  line: 80
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L78
+  line: 78
   isInformalDef: false
   isInformalLemma: false
   isSemiFormalResult: false
@@ -1754,8 +1754,8 @@ TODOItem:
     \  e.g. `QuantumHilbertSpace.Ket` and `QuantumHilbertSpace.Bra`, with bra-ket\
     \ notation.\n"
 - file: Physlib.QuantumMechanics.HilbertSpaces.Basic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L83
-  line: 83
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L81
+  line: 81
   isInformalDef: false
   isInformalLemma: false
   isSemiFormalResult: false
@@ -2166,8 +2166,8 @@ TODOItem:
     \ system\n  using properties of the creation/annihilation operators\n  (e.g. following\
     \ https://arxiv.org/pdf/2411.14941 [ref: arxiv_2411_14941]).\n"
 - file: Physlib.QuantumMechanics.RectangularBarrier.Basic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/RectangularBarrier/Basic.lean#L138
-  line: 138
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/RectangularBarrier/Basic.lean#L140
+  line: 140
   isInformalDef: true
   isInformalLemma: false
   isSemiFormalResult: false
@@ -2178,8 +2178,8 @@ TODOItem:
 
     '
 - file: Physlib.QuantumMechanics.RectangularBarrier.Basic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/RectangularBarrier/Basic.lean#L143
-  line: 143
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/RectangularBarrier/Basic.lean#L145
+  line: 145
   isInformalDef: false
   isInformalLemma: true
   isSemiFormalResult: false
@@ -2190,8 +2190,8 @@ TODOItem:
 
     '
 - file: Physlib.QuantumMechanics.RectangularBarrier.Basic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/RectangularBarrier/Basic.lean#L152
-  line: 152
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/RectangularBarrier/Basic.lean#L154
+  line: 154
   isInformalDef: true
   isInformalLemma: false
   isSemiFormalResult: false
@@ -2468,8 +2468,8 @@ TODOItem:
     \ to define metrics and units as intertwining maps of representations.\n  This\
     \ should copy (and eventually replace) the definitions e.g. `./Units/Pre.lean`.\n"
 - file: Physlib.Relativity.Tensors.TensorSpecies.Basic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Tensors/TensorSpecies/Basic.lean#L28
-  line: 28
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Tensors/TensorSpecies/Basic.lean#L30
+  line: 30
   isInformalDef: false
   isInformalLemma: false
   isSemiFormalResult: false
@@ -2490,6 +2490,17 @@ TODOItem:
   content: "Make the version of the derivative described through\n  `deriv_eq_mfderiv_manifoldStructure`\
     \ the definition of `deriv` and prove the\n  equivalence with the current definition,\
     \ under suitable conditions.\n"
+- file: Physlib.SpaceAndTime.Space.Derivatives.Laplacian
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean#L213
+  line: 213
+  isInformalDef: false
+  isInformalLemma: false
+  isSemiFormalResult: false
+  category: Other
+  name: Physlib.SpaceAndTime.Space.Derivatives.Laplacian
+  tag: 17268814493336294943
+  content: "Generalize `Space.laplacian` to functions valued in an `RCLike` field,\
+    \ so that\n  `laplacian_eq_mathlib_laplacian` also covers complex-valued functions.\n"
 - file: Physlib.SpaceAndTime.Space.Module
   githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/SpaceAndTime/Space/Module.lean#L257
   line: 257
@@ -2611,8 +2622,8 @@ TODOItem:
     \ their exact values. The values in our world, such as\n  `speedOfLight` and `boltzmannConstant`,\
     \ are currently defined the other way round, from `SI`.\n"
 - file: Physlib.Units.WithDim.Basic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/Units/WithDim/Basic.lean#L371
-  line: 371
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/Units/WithDim/Basic.lean#L373
+  line: 373
   isInformalDef: false
   isInformalLemma: false
   isSemiFormalResult: false
@@ -2645,8 +2656,8 @@ TODOItem:
     \ between\n  smooth local gauge transformations modulo agreement of all derivatives\
     \ at the base point\n  and the corresponding formal gauge-jet group.\n"
 - file: PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Jet
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Jet.lean#L79
-  line: 79
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Jet.lean#L83
+  line: 83
   isInformalDef: false
   isInformalLemma: false
   isSemiFormalResult: false
@@ -2819,4 +2830,4 @@ TODOItem:
 
     Formal statement: [DecidableEq d₂] (Λ : CPTPMap d d₂) : fidelity (Λ ρ) (Λ σ) ≥
     fidelity ρ σ'
-generatedAt: '2026-12-22T08:26:52Z'
+generatedAt: '2026-12-23T08:17:29Z'
