@@ -1,7 +1,7 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "generatedAt": "2026-12-22T11:18:16.129Z",
+  "generatedAt": "2026-12-23T11:22:22.363Z",
   "references": [
     {
       "key": "abramowitz_stegun_1964",
@@ -25,9 +25,9 @@
         },
         {
           "file": "Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean",
-          "line": 70,
+          "line": 69,
           "subfolder": "Physlib/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean#L70"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean#L69"
         }
       ],
       "count": 2
@@ -144,9 +144,9 @@
       "citations": [
         {
           "file": "Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean",
-          "line": 30,
+          "line": 29,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean#L30"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean#L29"
         },
         {
           "file": "Physlib/ClassicalMechanics/HamiltonianMechanics/Basic.lean",
@@ -192,15 +192,15 @@
         },
         {
           "file": "Physlib/ClassicalMechanics/PhaseSpace/Basic.lean",
-          "line": 45,
+          "line": 44,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/PhaseSpace/Basic.lean#L45"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/PhaseSpace/Basic.lean#L44"
         },
         {
           "file": "Physlib/Mathematics/VariationalCalculus/Interval.lean",
-          "line": 33,
+          "line": 31,
           "subfolder": "Physlib/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/VariationalCalculus/Interval.lean#L33"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/VariationalCalculus/Interval.lean#L31"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/CentralForce/LiouvilleIntegrable.lean",
@@ -249,9 +249,9 @@
       "citations": [
         {
           "file": "Physlib/Particles/SuperSymmetry/SU5/Potential.lean",
-          "line": 51,
+          "line": 50,
           "subfolder": "Physlib/Particles",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Particles/SuperSymmetry/SU5/Potential.lean#L51"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Particles/SuperSymmetry/SU5/Potential.lean#L50"
         }
       ],
       "count": 1
@@ -274,9 +274,9 @@
       "citations": [
         {
           "file": "Physlib/StringTheory/FTheory/SU5/Fluxes/Basic.lean",
-          "line": 124,
+          "line": 123,
           "subfolder": "Physlib/StringTheory",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StringTheory/FTheory/SU5/Fluxes/Basic.lean#L124"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StringTheory/FTheory/SU5/Fluxes/Basic.lean#L123"
         },
         {
           "file": "Physlib/StringTheory/FTheory/SU5/Quanta/Basic.lean",
@@ -292,21 +292,21 @@
         },
         {
           "file": "Physlib/StringTheory/FTheory/SU5/Quanta/FiveQuanta.lean",
-          "line": 85,
+          "line": 84,
           "subfolder": "Physlib/StringTheory",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StringTheory/FTheory/SU5/Quanta/FiveQuanta.lean#L85"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StringTheory/FTheory/SU5/Quanta/FiveQuanta.lean#L84"
+        },
+        {
+          "file": "Physlib/StringTheory/FTheory/SU5/Quanta/FiveQuanta.lean",
+          "line": 916,
+          "subfolder": "Physlib/StringTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StringTheory/FTheory/SU5/Quanta/FiveQuanta.lean#L916"
         },
         {
           "file": "Physlib/StringTheory/FTheory/SU5/Quanta/FiveQuanta.lean",
           "line": 917,
           "subfolder": "Physlib/StringTheory",
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StringTheory/FTheory/SU5/Quanta/FiveQuanta.lean#L917"
-        },
-        {
-          "file": "Physlib/StringTheory/FTheory/SU5/Quanta/FiveQuanta.lean",
-          "line": 918,
-          "subfolder": "Physlib/StringTheory",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StringTheory/FTheory/SU5/Quanta/FiveQuanta.lean#L918"
         },
         {
           "file": "Physlib/StringTheory/FTheory/SU5/Quanta/TenQuanta.lean",
@@ -858,21 +858,21 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean",
-          "line": 53,
+          "line": 51,
           "subfolder": "PhyslibAlpha/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean#L53"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean#L51"
         },
         {
           "file": "PhyslibAlpha/Mathematics/GraphDivergence.lean",
-          "line": 31,
+          "line": 29,
           "subfolder": "PhyslibAlpha/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GraphDivergence.lean#L31"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GraphDivergence.lean#L29"
         },
         {
           "file": "PhyslibAlpha/Mathematics/GraphDivergence.lean",
-          "line": 46,
+          "line": 44,
           "subfolder": "PhyslibAlpha/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GraphDivergence.lean#L46"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GraphDivergence.lean#L44"
         }
       ],
       "count": 3
@@ -948,9 +948,9 @@
       "citations": [
         {
           "file": "QuantumInfo/States/Pure/BlochSphere.lean",
-          "line": 36,
+          "line": 35,
           "subfolder": "QuantumInfo/States",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/QuantumInfo/States/Pure/BlochSphere.lean#L36"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/QuantumInfo/States/Pure/BlochSphere.lean#L35"
         }
       ],
       "count": 1
@@ -1020,9 +1020,9 @@
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean",
-          "line": 44,
+          "line": 43,
           "subfolder": "PhyslibAlpha/SpaceAndTime",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L44"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L43"
         }
       ],
       "count": 6
@@ -1070,9 +1070,9 @@
         },
         {
           "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeTransform.lean",
-          "line": 61,
+          "line": 60,
           "subfolder": "PhyslibAlpha/ClassicalFieldTheory",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeTransform.lean#L61"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeTransform.lean#L60"
         }
       ],
       "count": 6
@@ -1090,21 +1090,21 @@
       "citations": [
         {
           "file": "PhyslibAlpha/CondensedMatter/Bloch/Algebraic.lean",
-          "line": 61,
+          "line": 60,
           "subfolder": "PhyslibAlpha/CondensedMatter",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/CondensedMatter/Bloch/Algebraic.lean#L61"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/CondensedMatter/Bloch/Algebraic.lean#L60"
         },
         {
           "file": "PhyslibAlpha/CondensedMatter/Bloch/FiniteBloch.lean",
-          "line": 51,
+          "line": 48,
           "subfolder": "PhyslibAlpha/CondensedMatter",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/CondensedMatter/Bloch/FiniteBloch.lean#L51"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/CondensedMatter/Bloch/FiniteBloch.lean#L48"
         },
         {
           "file": "PhyslibAlpha/ProbabilisticTheory/Representation/MomentumSectors.lean",
-          "line": 56,
+          "line": 54,
           "subfolder": "PhyslibAlpha/ProbabilisticTheory",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ProbabilisticTheory/Representation/MomentumSectors.lean#L56"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ProbabilisticTheory/Representation/MomentumSectors.lean#L54"
         }
       ],
       "count": 3
@@ -1125,21 +1125,21 @@
       "citations": [
         {
           "file": "Physlib/Optics/Interface/Fresnel.lean",
-          "line": 54,
+          "line": 53,
           "subfolder": "Physlib/Optics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Interface/Fresnel.lean#L54"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Interface/Fresnel.lean#L53"
         },
         {
           "file": "Physlib/Optics/Polarization/Basic.lean",
-          "line": 52,
+          "line": 51,
           "subfolder": "Physlib/Optics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Basic.lean#L52"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Basic.lean#L51"
         },
         {
           "file": "Physlib/Optics/Polarization/Jones.lean",
-          "line": 48,
+          "line": 47,
           "subfolder": "Physlib/Optics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Jones.lean#L48"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Jones.lean#L47"
         }
       ],
       "count": 3
@@ -1231,9 +1231,9 @@
         },
         {
           "file": "PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean",
-          "line": 61,
+          "line": 60,
           "subfolder": "PhyslibAlpha/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L61"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L60"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean",
@@ -1569,9 +1569,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/LatticeQFT/WilsonLoop.lean",
-          "line": 42,
+          "line": 39,
           "subfolder": "PhyslibAlpha/LatticeQFT",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/LatticeQFT/WilsonLoop.lean#L42"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/LatticeQFT/WilsonLoop.lean#L39"
         }
       ],
       "count": 1
@@ -1633,9 +1633,9 @@
         },
         {
           "file": "PhyslibAlpha/QFT/Wick/IntegratedWeight.lean",
-          "line": 35,
+          "line": 34,
           "subfolder": "PhyslibAlpha/QFT",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QFT/Wick/IntegratedWeight.lean#L35"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QFT/Wick/IntegratedWeight.lean#L34"
         },
         {
           "file": "PhyslibAlpha/QFT/Wick/Interaction.lean",
@@ -1645,9 +1645,9 @@
         },
         {
           "file": "PhyslibAlpha/QFT/Wick/Pairing.lean",
-          "line": 43,
+          "line": 42,
           "subfolder": "PhyslibAlpha/QFT",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QFT/Wick/Pairing.lean#L43"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QFT/Wick/Pairing.lean#L42"
         },
         {
           "file": "PhyslibAlpha/QFT/Wick/Relabel.lean",
@@ -1663,9 +1663,9 @@
         },
         {
           "file": "PhyslibAlpha/QFT/Wick/Symmetry.lean",
-          "line": 45,
+          "line": 44,
           "subfolder": "PhyslibAlpha/QFT",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QFT/Wick/Symmetry.lean#L45"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QFT/Wick/Symmetry.lean#L44"
         },
         {
           "file": "PhyslibAlpha/QFT/Wick/WickEquiv.lean",
@@ -1675,9 +1675,9 @@
         },
         {
           "file": "PhyslibAlpha/QFT/Wick/Word.lean",
-          "line": 35,
+          "line": 33,
           "subfolder": "PhyslibAlpha/QFT",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QFT/Wick/Word.lean#L35"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QFT/Wick/Word.lean#L33"
         }
       ],
       "count": 12
@@ -1921,21 +1921,21 @@
         },
         {
           "file": "Physlib/Relativity/Fermions/Weyl/DualRightHanded.lean",
-          "line": 46,
+          "line": 45,
           "subfolder": "Physlib/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Fermions/Weyl/DualRightHanded.lean#L46"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Fermions/Weyl/DualRightHanded.lean#L45"
         },
         {
           "file": "Physlib/Relativity/Fermions/Weyl/LeftHanded.lean",
-          "line": 45,
+          "line": 44,
           "subfolder": "Physlib/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Fermions/Weyl/LeftHanded.lean#L45"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Fermions/Weyl/LeftHanded.lean#L44"
         },
         {
           "file": "Physlib/Relativity/Fermions/Weyl/RightHanded.lean",
-          "line": 45,
+          "line": 44,
           "subfolder": "Physlib/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Fermions/Weyl/RightHanded.lean#L45"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Fermions/Weyl/RightHanded.lean#L44"
         }
       ],
       "count": 7
@@ -2165,6 +2165,32 @@
       "count": 5
     },
     {
+      "key": "goedbloed_keppens_poedts_2019",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "goedbloed_keppens_poedts_2019",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/FluidDynamics/FluidFlow/AdiabaticLaw.lean",
+          "line": 53,
+          "subfolder": "PhyslibAlpha/FluidDynamics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/FluidDynamics/FluidFlow/AdiabaticLaw.lean#L53"
+        },
+        {
+          "file": "PhyslibAlpha/FluidDynamics/FluidFlow/MaterialDerivative.lean",
+          "line": 51,
+          "subfolder": "PhyslibAlpha/FluidDynamics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/FluidDynamics/FluidFlow/MaterialDerivative.lean#L51"
+        }
+      ],
+      "count": 2
+    },
+    {
       "key": "goehmann_solid_state_2021",
       "inBib": true,
       "type": "misc",
@@ -2179,9 +2205,9 @@
       "citations": [
         {
           "file": "Physlib/CondensedMatter/Crystal/Basic.lean",
-          "line": 58,
+          "line": 56,
           "subfolder": "Physlib/CondensedMatter",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/CondensedMatter/Crystal/Basic.lean#L58"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/CondensedMatter/Crystal/Basic.lean#L56"
         },
         {
           "file": "Physlib/CondensedMatter/Crystal/Bonds.lean",
@@ -2285,15 +2311,15 @@
       "citations": [
         {
           "file": "Physlib/Optics/Polarization/Basic.lean",
-          "line": 53,
+          "line": 52,
           "subfolder": "Physlib/Optics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Basic.lean#L53"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Basic.lean#L52"
         },
         {
           "file": "Physlib/Optics/Polarization/Jones.lean",
-          "line": 49,
+          "line": 48,
           "subfolder": "Physlib/Optics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Jones.lean#L49"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Jones.lean#L48"
         }
       ],
       "count": 2
@@ -2347,9 +2373,9 @@
         },
         {
           "file": "PhyslibAlpha/KineticTheory/VelocityDistribution/Basic.lean",
-          "line": 62,
+          "line": 61,
           "subfolder": "PhyslibAlpha/KineticTheory",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/VelocityDistribution/Basic.lean#L62"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/VelocityDistribution/Basic.lean#L61"
         },
         {
           "file": "PhyslibAlpha/KineticTheory/VelocityDistribution/Gaussian.lean",
@@ -2441,9 +2467,9 @@
       "citations": [
         {
           "file": "Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Basic.lean",
-          "line": 51,
+          "line": 50,
           "subfolder": "Physlib/SpaceAndTime",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Basic.lean#L51"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Basic.lean#L50"
         }
       ],
       "count": 1
@@ -2537,15 +2563,15 @@
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/Parameters.lean",
-          "line": 40,
+          "line": 39,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/Parameters.lean#L40"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/Parameters.lean#L39"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/Plane.lean",
-          "line": 42,
+          "line": 41,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/Plane.lean#L42"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/Plane.lean#L41"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/PublicStatement.lean",
@@ -2577,9 +2603,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean",
-          "line": 32,
+          "line": 31,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean#L32"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean#L31"
         }
       ],
       "count": 1
@@ -2611,9 +2637,9 @@
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/H1Bridge.lean",
-          "line": 34,
+          "line": 33,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/H1Bridge.lean#L34"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/H1Bridge.lean#L33"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/KeplerConservation.lean",
@@ -2629,9 +2655,9 @@
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/PlanarState.lean",
-          "line": 38,
+          "line": 36,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/PlanarState.lean#L38"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/PlanarState.lean#L36"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/PublicStatement.lean",
@@ -2641,9 +2667,9 @@
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Shape.lean",
-          "line": 43,
+          "line": 42,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Shape.lean#L43"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Shape.lean#L42"
         }
       ],
       "count": 8
@@ -2663,9 +2689,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Bielliptic.lean",
-          "line": 37,
+          "line": 35,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Bielliptic.lean#L37"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Bielliptic.lean#L35"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/BiellipticWitness.lean",
@@ -2813,9 +2839,9 @@
       "citations": [
         {
           "file": "Physlib/CondensedMatter/Thermoelectric/Basic.lean",
-          "line": 73,
+          "line": 72,
           "subfolder": "Physlib/CondensedMatter",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/CondensedMatter/Thermoelectric/Basic.lean#L73"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/CondensedMatter/Thermoelectric/Basic.lean#L72"
         }
       ],
       "count": 1
@@ -2880,9 +2906,15 @@
           "line": 64,
           "subfolder": "PhyslibAlpha/Relativity",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Special/ChargedParticle/Momentum.lean#L64"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/Special/Worldline/Basic.lean",
+          "line": 53,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Special/Worldline/Basic.lean#L53"
         }
       ],
-      "count": 5
+      "count": 6
     },
     {
       "key": "jaffe_lorentz_notes",
@@ -2995,9 +3027,9 @@
       "citations": [
         {
           "file": "Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Basic.lean",
-          "line": 55,
+          "line": 54,
           "subfolder": "Physlib/SpaceAndTime",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Basic.lean#L55"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Basic.lean#L54"
         }
       ],
       "count": 1
@@ -3193,9 +3225,9 @@
         },
         {
           "file": "Physlib/ClassicalMechanics/OrbitalMechanics/VisViva.lean",
-          "line": 65,
+          "line": 64,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/OrbitalMechanics/VisViva.lean#L65"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/OrbitalMechanics/VisViva.lean#L64"
         },
         {
           "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Basic.lean",
@@ -3277,9 +3309,9 @@
         },
         {
           "file": "Physlib/ClassicalMechanics/RigidBody/Motion.lean",
-          "line": 25,
+          "line": 24,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/RigidBody/Motion.lean#L25"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/RigidBody/Motion.lean#L24"
         },
         {
           "file": "Physlib/ClassicalMechanics/Scattering/RigidSphere.lean",
@@ -3295,21 +3327,21 @@
         },
         {
           "file": "Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean",
-          "line": 39,
+          "line": 38,
           "subfolder": "Physlib/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean#L39"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean#L38"
         },
         {
           "file": "Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean",
-          "line": 73,
+          "line": 72,
           "subfolder": "Physlib/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean#L73"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean#L72"
         },
         {
           "file": "Physlib/Mathematics/VariationalCalculus/Interval.lean",
-          "line": 34,
+          "line": 32,
           "subfolder": "Physlib/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/VariationalCalculus/Interval.lean#L34"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/VariationalCalculus/Interval.lean#L32"
         }
       ],
       "count": 35
@@ -3336,9 +3368,9 @@
         },
         {
           "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean",
-          "line": 47,
+          "line": 46,
           "subfolder": "Physlib/StatisticalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean#L47"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean#L46"
         },
         {
           "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Lemmas.lean",
@@ -3512,13 +3544,19 @@
       "url": "https://arxiv.org/abs/0810.3351",
       "citations": [
         {
+          "file": "Physlib/Relativity/Causality/LightLike.lean",
+          "line": 17,
+          "subfolder": "Physlib/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Causality/LightLike.lean#L17"
+        },
+        {
           "file": "Physlib/Relativity/Causality/TimeLike.lean",
           "line": 17,
           "subfolder": "Physlib/Relativity",
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Causality/TimeLike.lean#L17"
         }
       ],
-      "count": 1
+      "count": 2
     },
     {
       "key": "Lovelock1971",
@@ -3597,9 +3635,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean",
-          "line": 47,
+          "line": 45,
           "subfolder": "PhyslibAlpha/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean#L47"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean#L45"
         }
       ],
       "count": 1
@@ -3679,9 +3717,9 @@
       "citations": [
         {
           "file": "QuantumInfo/ForMathlib/ExchangeRelations.lean",
-          "line": 54,
+          "line": 51,
           "subfolder": "QuantumInfo/ForMathlib",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/QuantumInfo/ForMathlib/ExchangeRelations.lean#L54"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/QuantumInfo/ForMathlib/ExchangeRelations.lean#L51"
         }
       ],
       "count": 1
@@ -3896,9 +3934,9 @@
         },
         {
           "file": "PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean",
-          "line": 59,
+          "line": 58,
           "subfolder": "PhyslibAlpha/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L59"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L58"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean",
@@ -4130,9 +4168,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/ReissnerNordstrom.lean",
-          "line": 53,
+          "line": 52,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/ReissnerNordstrom.lean#L53"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/ReissnerNordstrom.lean#L52"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean",
@@ -4474,9 +4512,15 @@
       "citations": [
         {
           "file": "Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean",
-          "line": 71,
+          "line": 70,
           "subfolder": "Physlib/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean#L71"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean#L70"
+        },
+        {
+          "file": "PhyslibAlpha/QuantumMechanics/AngularMomentum/SixJRational.lean",
+          "line": 37,
+          "subfolder": "PhyslibAlpha/QuantumMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QuantumMechanics/AngularMomentum/SixJRational.lean#L37"
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/Space/CrossProduct.lean",
@@ -4497,7 +4541,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Space/Derivatives/Div.lean#L39"
         }
       ],
-      "count": 4
+      "count": 5
     },
     {
       "key": "nist_hb44_2023",
@@ -4766,9 +4810,9 @@
         },
         {
           "file": "QuantumInfo/States/Pure/BlochSphere.lean",
-          "line": 34,
+          "line": 33,
           "subfolder": "QuantumInfo/States",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/QuantumInfo/States/Pure/BlochSphere.lean#L34"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/QuantumInfo/States/Pure/BlochSphere.lean#L33"
         }
       ],
       "count": 2
@@ -4810,9 +4854,9 @@
       "citations": [
         {
           "file": "Physlib/ClassicalMechanics/OrbitalMechanics/VisViva.lean",
-          "line": 66,
+          "line": 65,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/OrbitalMechanics/VisViva.lean#L66"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/OrbitalMechanics/VisViva.lean#L65"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean",
@@ -4885,9 +4929,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean",
-          "line": 50,
+          "line": 48,
           "subfolder": "PhyslibAlpha/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean#L50"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean#L48"
         }
       ],
       "count": 1
@@ -4905,9 +4949,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Mathematics/SpecialFunctions/Walsh.lean",
-          "line": 50,
+          "line": 49,
           "subfolder": "PhyslibAlpha/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/SpecialFunctions/Walsh.lean#L50"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/SpecialFunctions/Walsh.lean#L49"
         },
         {
           "file": "PhyslibAlpha/QuantumMechanics/Foundations/OntologicalModel.lean",
@@ -4917,9 +4961,9 @@
         },
         {
           "file": "PhyslibAlpha/QuantumMechanics/Foundations/PBR/Phases.lean",
-          "line": 43,
+          "line": 42,
           "subfolder": "PhyslibAlpha/QuantumMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QuantumMechanics/Foundations/PBR/Phases.lean#L43"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QuantumMechanics/Foundations/PBR/Phases.lean#L42"
         }
       ],
       "count": 3
@@ -5023,15 +5067,15 @@
         },
         {
           "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/RankOne.lean",
-          "line": 37,
+          "line": 40,
           "subfolder": "Physlib/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/RankOne.lean#L37"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/RankOne.lean#L40"
         },
         {
           "file": "Physlib/QuantumMechanics/HilbertSpaces/DensityOperator.lean",
-          "line": 43,
+          "line": 52,
           "subfolder": "Physlib/QuantumMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HilbertSpaces/DensityOperator.lean#L43"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HilbertSpaces/DensityOperator.lean#L52"
         },
         {
           "file": "Physlib/QuantumMechanics/Operators/Basic.lean",
@@ -5263,9 +5307,9 @@
       "citations": [
         {
           "file": "Physlib/CondensedMatter/Thermoelectric/Basic.lean",
-          "line": 75,
+          "line": 74,
           "subfolder": "Physlib/CondensedMatter",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/CondensedMatter/Thermoelectric/Basic.lean#L75"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/CondensedMatter/Thermoelectric/Basic.lean#L74"
         }
       ],
       "count": 1
@@ -5283,21 +5327,21 @@
       "citations": [
         {
           "file": "PhyslibAlpha/ClassicalMechanics/MomentMap/Basic.lean",
-          "line": 75,
+          "line": 74,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/MomentMap/Basic.lean#L75"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/MomentMap/Basic.lean#L74"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/MomentMap/Cohomology.lean",
-          "line": 76,
+          "line": 75,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/MomentMap/Cohomology.lean#L76"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/MomentMap/Cohomology.lean#L75"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/MomentMap/GalileanMass.lean",
-          "line": 100,
+          "line": 99,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/MomentMap/GalileanMass.lean#L100"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/MomentMap/GalileanMass.lean#L99"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/MomentMap/GalileanMassCocycle.lean",
@@ -5336,9 +5380,9 @@
       "citations": [
         {
           "file": "Physlib/Mathematics/ForMathlib/OneParameterSubgroups/Unitary.lean",
-          "line": 36,
+          "line": 35,
           "subfolder": "Physlib/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/OneParameterSubgroups/Unitary.lean#L36"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/OneParameterSubgroups/Unitary.lean#L35"
         }
       ],
       "count": 1
@@ -5646,15 +5690,15 @@
       "citations": [
         {
           "file": "Physlib/CondensedMatter/TightBindingChain/Basic.lean",
-          "line": 73,
+          "line": 72,
           "subfolder": "Physlib/CondensedMatter",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/CondensedMatter/TightBindingChain/Basic.lean#L73"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/CondensedMatter/TightBindingChain/Basic.lean#L72"
         },
         {
           "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean",
-          "line": 48,
+          "line": 47,
           "subfolder": "Physlib/StatisticalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean#L48"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean#L47"
         },
         {
           "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Lemmas.lean",
@@ -5860,9 +5904,9 @@
         },
         {
           "file": "Physlib/Relativity/Fermions/Weyl/DualLeftHanded.lean",
-          "line": 46,
+          "line": 45,
           "subfolder": "Physlib/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Fermions/Weyl/DualLeftHanded.lean#L46"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Fermions/Weyl/DualLeftHanded.lean#L45"
         }
       ],
       "count": 2
@@ -5941,9 +5985,9 @@
       "citations": [
         {
           "file": "Physlib/Mathematics/ForMathlib/CompactGroupHom.lean",
-          "line": 64,
+          "line": 62,
           "subfolder": "Physlib/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L64"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/CompactGroupHom.lean#L62"
         },
         {
           "file": "Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean",
@@ -5999,9 +6043,9 @@
         },
         {
           "file": "PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean",
-          "line": 57,
+          "line": 56,
           "subfolder": "PhyslibAlpha/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L57"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L56"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean",
@@ -6263,9 +6307,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/ReissnerNordstrom.lean",
-          "line": 51,
+          "line": 50,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/ReissnerNordstrom.lean#L51"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/ReissnerNordstrom.lean#L50"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean",
@@ -6539,9 +6583,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/Tensors/Reindexing.lean",
-          "line": 44,
+          "line": 43,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Tensors/Reindexing.lean#L44"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Tensors/Reindexing.lean#L43"
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/Derivatives.lean",

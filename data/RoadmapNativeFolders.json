@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "94dff975154cf7ded06f81993475620f1e3d91d4",
+  "revision": "982e79b3e2b0c577cecc6ddd68c6725a4861488a",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -699,7 +699,8 @@
     {
       "path": "FluidDynamics",
       "libraries": [
-        "Physlib"
+        "Physlib",
+        "PhyslibAlpha"
       ],
       "apiMaps": [
         "Physlib"
@@ -722,7 +723,8 @@
     {
       "path": "FluidDynamics.FluidFlow",
       "libraries": [
-        "Physlib"
+        "Physlib",
+        "PhyslibAlpha"
       ],
       "apiMaps": []
     },
@@ -2889,6 +2891,13 @@
       "apiMaps": []
     },
     {
+      "path": "Relativity.Special.Worldline",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "Relativity.Tensors",
       "libraries": [
         "Physlib",
@@ -3152,7 +3161,8 @@
     {
       "path": "SpaceAndTime.TimeAndSpace",
       "libraries": [
-        "Physlib"
+        "Physlib",
+        "PhyslibAlpha"
       ],
       "apiMaps": [
         "Physlib"
@@ -3534,6 +3544,7 @@
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Norm.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/RankOne.lean",
+    "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Supremum.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Trace.lean",
     "Physlib/Mathematics/ForMathlib/Integration/Basic.lean",
     "Physlib/Mathematics/ForMathlib/IsCompact.lean",
@@ -4312,6 +4323,7 @@
     "PhyslibAlpha/ClassicalMechanics/MomentMap/GalileanMassCocycle.lean",
     "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/GaussianKernel.lean",
     "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean",
+    "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InvNormKernel.lean",
     "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean",
     "PhyslibAlpha/ClassicalMechanics/NortonDome/Basic.lean",
     "PhyslibAlpha/ClassicalMechanics/NortonDome/Determinism.lean",
@@ -4426,6 +4438,8 @@
     "PhyslibAlpha/Cosmology/FLRW/Perturbation.lean",
     "PhyslibAlpha/Electromagnetism/BoxChargeConservation.lean",
     "PhyslibAlpha/Electromagnetism/TemperedDistributional/WireJunction.lean",
+    "PhyslibAlpha/FluidDynamics/FluidFlow/AdiabaticLaw.lean",
+    "PhyslibAlpha/FluidDynamics/FluidFlow/MaterialDerivative.lean",
     "PhyslibAlpha/KineticTheory/Maxwellian/Basic.lean",
     "PhyslibAlpha/KineticTheory/Maxwellian/BiMaxwellian.lean",
     "PhyslibAlpha/KineticTheory/Maxwellian/SpeedMoments.lean",
@@ -4975,6 +4989,7 @@
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/ProjectionTheorem.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/SelectionRules.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/SixJ.lean",
+    "PhyslibAlpha/QuantumMechanics/AngularMomentum/SixJRational.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/SixJSymmetry.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/SpinHalf.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/SpinOrbit.lean",
@@ -5135,6 +5150,7 @@
     "PhyslibAlpha/Relativity/Special/ChargedParticle/EquationOfMotion.lean",
     "PhyslibAlpha/Relativity/Special/ChargedParticle/FourVelocity.lean",
     "PhyslibAlpha/Relativity/Special/ChargedParticle/Momentum.lean",
+    "PhyslibAlpha/Relativity/Special/Worldline/Basic.lean",
     "PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean",
     "PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean",
     "PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean",
@@ -5148,6 +5164,7 @@
     "PhyslibAlpha/SpaceAndTime/Space/CrossProduct.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Curl.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Div.lean",
+    "PhyslibAlpha/SpaceAndTime/Space/FieldLineCurvature.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Surfaces/HalfPlane.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Surfaces/Line.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Surfaces/Ring.lean",
@@ -5166,6 +5183,7 @@
     "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSlice.lean",
     "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSliceLinearMap.lean",
     "PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean",
+    "PhyslibAlpha/SpaceAndTime/TimeAndSpace/FixedTime.lean",
     "QuantumInfo.lean",
     "QuantumInfo/Capacity/Capacity.lean",
     "QuantumInfo/Capacity/Capacity_doc.lean",
