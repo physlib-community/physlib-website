@@ -4,8 +4,8 @@
 .bb-hero-graphic { position: absolute; z-index: -1; overflow: hidden; }
 .bb-hero-text { width: 100%; max-width: var(--page); margin-inline: auto; padding: var(--space-6) var(--gutter) calc(clamp(2rem, 6vh, 4rem) + 10svh); }
 .bb-hero h1 { margin: 0; }
-.physlib-logo { display: block; width: 100%; height: auto; color: var(--white); font-family: var(--mono); }
-.physlib-logo-diagram { opacity: 0.8; }
+.physlib-logo { display: block; width: 100%; height: auto; color: var(--white); font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+.physlib-logo-y { font-family: var(--mono); }
 .physlib-logo-name { fill: currentColor; stroke: currentColor; }
 .physlib-logo-name text { stroke: none; }
 .physlib-logo-name .physlib-logo-lib { fill: var(--lib-blue); }
