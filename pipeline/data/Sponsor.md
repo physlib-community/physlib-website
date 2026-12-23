@@ -33,7 +33,7 @@ Physlib started in April 2024. It lives under the Lean community's own organisat
 
 <!-- growth-charts -->
 
-- **More people are contributing, more often.** In the last 30 days, [226 pull requests were proposed](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+created%3A2026-10-27..2026-11-26), about seven a day. In the same 30 days a year earlier [there were 28](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+created%3A2025-10-27..2025-11-26). The number of contributors has more than doubled since May 2026, [when there were 48](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+is%3Amerged+merged%3A%3C%3D2026-05-26).
+- **More people are contributing, more often.** At the time of writing, in December 2026, [324 pull requests had been proposed](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+created%3A2026-11-23..2026-12-22) in the last 30 days, about eleven a day. In the same 30 days a year earlier [there were 22](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+created%3A2025-11-23..2025-12-22). The number of contributors has more than doubled since May 2026, [when there were 48](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+is%3Amerged+merged%3A%3C%3D2026-05-26).
 - **The size has been measured independently.** [Lean Census](https://arxiv.org/abs/2611.28430), an analysis of Lean libraries by Project Numina, counted 207,000 lines and 13,915 declarations in Physlib's reviewed libraries in November 2026.
 - **PhyslibAlpha adds a further corpus.** Since it [opened in June 2026](https://github.com/leanprover-community/physlib/pull/1159), it has grown to [228,000 lines](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha) and 10,800 theorems and lemmas. It is not counted in the charts.
 
@@ -69,7 +69,7 @@ The work Physlib most needs is hard to fund through research councils. Their gra
 
 Physlib also has to stay open and clearly run by the community, since that is what lets people trust it and build on it. For the same reason it could not be run by a single company, because that would change the incentives behind it. Decisions about what goes in, and how it is written, would follow one company's interests rather than what is best for the library and the wider community.
 
-Thus, the work that keeps Physlib growing falls outside what research grants pay for, and is too important to the community to be owned by one company. It depends on philantropic support from those who want an open library of physics to exist.
+Thus, the work that keeps Physlib growing falls outside what research grants pay for, and is too important to the community to be owned by one company. It depends on philanthropic support from those who want an open library of physics to exist.
 
 ## Funding priorities and estimated costs
 
@@ -86,8 +86,10 @@ The costs below are estimates for positions at a UK university, in US dollars an
 | **Equipment and events** | | |
 | A dedicated Physlib server | Hardware to host Physlib's online services, including a browser-based editor | $30,000 |
 | A Physlib hackathon | 50 early-career researchers learn Lean and plan future contributions | $90,000 |
+| A review workshop | 15 contributors learn how to review work for Physlib | $27,000 |
+| A Physlib school | 50 people learn to contribute to Physlib and help shape it | $180,000 |
 | **A combined programme** | | |
-| A three-year Physlib Initiative | Twice the contributors and code, review that scales, and foundations for research-level physics | $1.3M–1.9M |
+| A three-year Physlib Initiative | Four times as many people able to review, three times the contributions handled, and 60% of the missing foundations built | $1.6M–2.2M |
 
 ### People
 
@@ -127,20 +129,30 @@ Some of the online services Physlib wants to offer need hardware of their own. T
 
 Fifty undergraduates, PhD students and early-career postdocs would spend two days together. On the first day they learn Lean. On the second they work in teams of five on a real problem, and leave with a plan for what to contribute next. Most of the cost is travel and accommodation.
 
+#### A review workshop
+
+Fifteen contributors would spend two days learning how to review contributions to Physlib, and the materials would go online for everyone else. The cost is based on the hackathon's, at about $1,800 a person.
+
+#### A Physlib school
+
+Fifty people would spend five days learning to contribute to Physlib and to take part in decisions about its design. The cost is based on the hackathon's too, with more days of accommodation and food, and comes to about $3,600 a person.
+
 ### A combined programme
 
 #### A three-year Physlib Initiative
 
-The largest option combines the others into one three-year programme of four projects, one for each area in [What holds Physlib back](#what-holds-physlib-back). Select a project to see its objectives, timeline, work packages and checkpoints.
+The largest option is one three-year programme of four projects, one for each area in [What holds Physlib back](#what-holds-physlib-back).
 
-<!-- project-plans -->
-
-It would pay for six full-time posts for three years, plus a hackathon, at the costs above. Some of the team could work part-time alongside university jobs. The work would be split across four roles:
+It would pay for six full-time posts for three years, a hackathon, three review workshops and a school, at the costs above. Some of the team could work part-time alongside university jobs. The work would be split across four roles:
 
 - a team leader, responsible for the overall vision;
 - two Lean software engineers, working on infrastructure and maintenance;
 - two physics experts, building foundations and reviewing contributions;
 - one person dedicated to onboarding.
+
+Most of the team would split their time between projects. Each project has its own plan, which shows who would work on it and what it would cost. Open one to see what it would change, the work it involves and how its progress would be checked.
+
+<!-- project-plans -->
 
 <span id="how-these-costs-were-estimated" class="block scroll-mt-20"></span>
 

@@ -30,28 +30,52 @@
 project:
   title: "Physlib infrastructure"
   aim: "Physicists can find, learn from and cite Physlib through the tools they already use, including AI."
+  why: "Physics that has been checked is only useful if people can find it, understand it and cite it."
+  headline: "Triple the papers, posts and resources citing Physlib"
   start: "month 1"
   duration_months: 36
+
+# Who does the work. `share` is the part of a full-time post each person gives to this
+# project. The same six people work across the four project plans, so a person's shares
+# add up to 1 over all four.
+# Each work package lists the `people` on it, and each deliverable says `who` is
+# responsible for it.
+team:
+  - role: "Lean engineer 1"
+    share: 0.75
+    does: "Leads the work, runs the experiments and builds the tools"
+  - role: "Team leader"
+    share: 0.25
+    does: "Helps map what exists, agrees the infrastructure plan with the community, and writes the landscape document"
+
+# What the project costs, in US dollars. Only the inputs go here, and the totals are worked
+# out from them. `post` is one full-time post for the length of the project, and is
+# multiplied by the shares in `team`.
+budget:
+  post: { low: 200000, high: 300000 }
 
 objectives:
   - id: O1
     statement: "More people use Physlib as a default source of physics knowledge."
     indicator: "Number of papers, blog posts and other resources that cite or link to Physlib."
-    baseline: "The count on day one of the project."
-    target: "Triple the day-one count by month 36."
+    baseline: "Not counted yet, as the first count is made on day one."
+    target: "Triple the day-one number by month 36."
     verification: "A public list of every paper, post and resource that cites or links to Physlib, kept up to date, which anyone can count."
 
 work_packages:
   - id: WP1
     title: "Map the infrastructure areas"
-    lead: "Infrastructure and Lean expert (to be hired)"
+    short_title: "Map areas"   # for charts, where the full title does not fit
+    lead: "Lean engineer 1"
+    people: ["Lean engineer 1", "Team leader"]
     start_month: 1
     duration_months: 6
     serves: [O1]
-    summary: "Work out which infrastructure areas might be useful to develop further or improve."
+    summary: "Listing the tools people could use to find, explore and learn from the library, such as search engines, websites and maps of the library, to find out which would help them most."
     deliverables:
       - id: D1.1
         title: "Infrastructure list"
+        who: "Lean engineer 1"
         what: "A list of infrastructure that might be relevant to Physlib."
         type: report
         serves: [O1]
@@ -59,20 +83,23 @@ work_packages:
 
   - id: WP2
     title: "Experiments and plan"
-    lead: "Infrastructure and Lean expert (to be hired)"
+    lead: "Lean engineer 1"
+    people: ["Lean engineer 1", "Team leader"]
     starts_after: WP1
     duration_months: 12
     serves: [O1]
-    summary: "Run about six small-scale experiments to test usability and see what works and what doesn't, then turn the findings into a long-term infrastructure plan."
+    summary: "Running about six small-scale experiments with physicists, to see which tools they use and turn the findings into a long-term plan."
     deliverables:
       - id: D2.1
         title: "Experiment reports"
+        who: "Lean engineer 1"
         what: "A short public report on each of about six experiments."
         type: report
         serves: [O1]
         test: "Every experiment has a public report saying what was tried, who used it and whether it worked."
       - id: D2.2
         title: "Infrastructure plan"
+        who: "Team leader"
         what: "A long-term infrastructure plan for Physlib, based on the experiments."
         type: report
         serves: [O1]
@@ -80,47 +107,71 @@ work_packages:
 
   - id: WP3
     title: "Build the infrastructure"
-    lead: "Infrastructure and Lean expert (to be hired)"
+    lead: "Lean engineer 1"
+    people: ["Lean engineer 1", "Team leader"]
     starts_after: M2
     duration_months: 18
     serves: [O1]
-    summary: "Follow the infrastructure plan to build an infrastructure suite that suits the needs of the community."
+    summary: "Building the tools that the experiments showed people will use, to make Physlib easier to find, learn from and cite."
     deliverables:
       - id: D3.1
+        title: "First tool"
+        who: "Lean engineer 1"
+        what: "The first tool from the plan, built and open to everyone."
+        type: software
+        serves: [O1]
+        test: "The tool is live, and at least 100 people a month use it."
+      - id: D3.2
         title: "Infrastructure suite"
+        who: "Lean engineer 1"
         what: "The infrastructure set out in the plan, built and running."
         type: software
         serves: [O1]
-        test: "The parts of the plan are live and in use. [NEEDED: what counts as in use]"
-      - id: D3.2
+        test: "Every part of the plan is live, and at least 100 people a month use each one."
+      - id: D3.3
         title: "Infrastructure landscape document"
+        who: "Team leader"
         what: "A document describing Physlib's whole infrastructure landscape."
         type: report
         serves: [O1]
-        test: "[NEEDED: how anyone can check the document is done]"
+        test: "The document is public, and lists every tool, what it does and who maintains it."
 
 milestones:
   - id: M1
     title: "Mapping done"
     month: 6
     requires: [D1.1]
-    shows_progress_on: []   # [NEEDED] see the checker: nothing tests O1 before the end
+    shows_progress_on: []   # comes before anything is built; M3 is the first check on O1
     test: "The infrastructure list is public, and each item says who it would help and why."
-    decision: "[NEEDED: how the experiments get chosen from the list, and what happens if the list isn't ready]"
+    decision: "Pass: choose about six experiments from the list, starting with the items that would help the most people. Fail: start the experiments on the items already listed, and finish the list alongside them."
   - id: M2
     title: "Plan discussed by the community"
     month: 18
-    requires: [D2.2]
-    shows_progress_on: []   # [NEEDED] see the checker: nothing tests O1 before the end
+    requires: [D2.1, D2.2]
+    shows_progress_on: []   # comes before anything is built; M3 is the first check on O1
     test: "The infrastructure plan is written and the community has discussed it."
-    decision: "After the discussion, the build starts. [NEEDED: what happens if the community doesn't back the plan]"
+    decision: "Pass: start the build. Fail: revise the plan once, using what the community said, then build only the parts people agree on."
+  - id: M3
+    title: "First tool in use"
+    month: 27
+    requires: [D3.1]
+    shows_progress_on: [O1]
+    test: "The first tool is live and at least 100 people a month use it. The number of papers, posts and resources that cite or link to Physlib is up 50% on day one."
+    decision: "Pass: build the rest of the plan. Fail: ask the physicists who tried the tool what stopped them using or citing Physlib, fix that first, and drop the parts of the plan that would not help with it."
+  - id: M4
+    title: "Citations tripled"
+    month: 36
+    requires: [D3.2, D3.3]
+    shows_progress_on: [O1]
+    test: "Three times as many papers, posts and resources cite or link to Physlib as on day one, and every tool is live, in use and listed in the landscape document."
+    decision: "Pass: hand the tools to the maintainers named in the landscape document. Fail: publish the number reached and which tools brought in citations, keep those running, and close the ones people do not use."
 
 assumptions:
   - id: A1
-    statement: "The infrastructure and Lean expert is hired and in post from day one."
+    statement: "Lean engineer 1 is hired and in post from day one."
     applies_to: [WP1, WP2, WP3]
     if_false: "There is nobody to lead the work, so the project can't start."
-    fallback: "The whole project starts later: month 1 is the month the expert starts, and the rest of the plan moves with it."
+    fallback: "The whole project starts later: month 1 is the month Lean engineer 1 starts, and the rest of the plan moves with it."
   - id: A2
     statement: "The network of physicists who know and support Physlib will try the experiments and give feedback."
     applies_to: [WP2]
