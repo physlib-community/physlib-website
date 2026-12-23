@@ -3,7 +3,7 @@
   padding-block: 7rem var(--space-6);
 }
 .feedback-opening h1 {
-  font: var(--weight-regular) var(--title-xl)/1.04 var(--serif);
+  font: var(--weight-medium) var(--title-xl)/1.04 var(--serif);
   letter-spacing: -0.022em;
 }
 .feedback-opening-intro {

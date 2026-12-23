@@ -19,12 +19,12 @@
 .guide-body > .sponsor-help { margin-top: 0; }
 .pitch-anchor { display: block; scroll-margin-top: 6rem; }
 .pitch-heading { display: flex; align-items: baseline; gap: var(--space-4); margin-bottom: 1.25rem; scroll-margin-top: 6rem; }
-.pitch-heading h2 { font: var(--weight-regular) var(--title-md)/1.12 var(--serif); letter-spacing: var(--tracking-snug); scroll-margin-top: 6rem; }
+.pitch-heading h2 { font: var(--weight-medium) var(--title-md)/1.12 var(--serif); letter-spacing: var(--tracking-snug); scroll-margin-top: 6rem; }
 .sponsor-pitch > * + * { margin-top: 1.1rem; }
 
 /* Within a section, a `###` groups options (People, Equipment and events, ...) and each
    `####` beneath it is one option. */
-.sponsor-pitch .prose h3 { margin-top: 2.75rem; font: var(--weight-regular) var(--title-sm)/1.2 var(--serif); letter-spacing: var(--tracking-tight); }
+.sponsor-pitch .prose h3 { margin-top: 2.75rem; font: var(--weight-medium) var(--title-sm)/1.2 var(--serif); letter-spacing: var(--tracking-tight); }
 .sponsor-pitch .prose h4 { margin-top: 1.75rem; font: var(--weight-semibold) var(--text-xl)/1.3 var(--sans); letter-spacing: var(--tracking-tight); scroll-margin-top: 6rem; }
 .sponsor-pitch .prose span[id] { display: block; scroll-margin-top: 6rem; }
 .sponsor-pitch .prose p:has(> span[id]:only-child) { margin: 0; }
@@ -64,7 +64,7 @@
 @media (max-width: 40rem) { .growth-tiles { grid-template-columns: 1fr; } }
 .growth-tile { display: flex; flex-direction: column; margin: 0; }
 .growth-tile figcaption { font-size: var(--text-md); color: var(--muted); }
-.growth-now { margin-top: 0.4rem; font: var(--weight-regular) 2.25rem/1 var(--serif); letter-spacing: var(--tracking-tighter); font-variant-numeric: tabular-nums; }
+.growth-now { margin-top: 0.4rem; font: var(--weight-medium) 2.25rem/1 var(--serif); letter-spacing: var(--tracking-tighter); font-variant-numeric: tabular-nums; }
 .growth-before { margin-top: 0.35rem; font-size: var(--text-sm); color: var(--muted); }
 .growth-chart { position: relative; margin-top: var(--space-4); color: var(--accent); }
 .growth-chart svg { display: block; width: 100%; height: 5rem; overflow: visible; }
@@ -80,7 +80,7 @@
    what it does on the right, with a hairline above and below every row. */
 .downstream { margin-block: var(--space-6); }
 .downstream section + section { margin-top: var(--space-7); }
-.downstream h3 { font: var(--weight-regular) var(--title-xs)/1.2 var(--serif); letter-spacing: var(--tracking-tight); }
+.downstream h3 { font: var(--weight-medium) var(--title-xs)/1.2 var(--serif); letter-spacing: var(--tracking-tight); }
 .downstream ul { margin-top: var(--space-4); }
 .downstream li { display: grid; grid-template-columns: 13rem minmax(0, 1fr); column-gap: var(--space-6); align-items: start; padding-block: 1.4rem; border-top: 1px solid var(--line); }
 .downstream li:last-child { border-bottom: 1px solid var(--line); }
@@ -95,7 +95,7 @@
 /* The Sponsors page: one row per sponsor. */
 .sponsor-list { max-width: 44rem; margin-top: 1.25rem; }
 .sponsor-list li { padding-block: var(--space-5); }
-.sponsor-list li > a { display: inline-block; font: var(--weight-regular) var(--title-xs)/1.2 var(--serif); color: var(--ink); text-decoration: none; }
+.sponsor-list li > a { display: inline-block; font: var(--weight-medium) var(--title-xs)/1.2 var(--serif); color: var(--ink); text-decoration: none; }
 .sponsor-list li > a:hover { color: var(--accent); }
 .sponsor-list img { display: block; height: 1.75rem; width: auto; }
 .sponsor-list p { margin-top: 0.6rem; color: var(--muted); line-height: 1.6; }

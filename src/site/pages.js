@@ -3,7 +3,6 @@
 //   address  where it is served: "about" is /about (and "index" is the home page)
 //   title    the whole title of the tab
 //   file     the component that draws it, from src/
-//   serif    false for a page that has no serif type on it, so the font is not fetched
 // The HTML file each page needs is written from this list when the site is built or
 // served (see build/pages.js); none is kept in the repository.
 export default [
@@ -40,5 +39,5 @@ export default [
   { address: "todo", title: "TODO List · Physlib", file: "features/tasks/TodoPage.jsx" },
   { address: "useful-resources", title: "Useful Resources · Physlib", file: "features/guides/UsefulResourcesPage.jsx" },
   { address: "writing-results", title: "Writing Results · Physlib", file: "features/guides/WritingResultsPage.jsx" },
-  { address: "404", title: "Page not found · Physlib web demo", file: "site/NotFoundPage.jsx", serif: false },
+  { address: "404", title: "Page not found · Physlib web demo", file: "site/NotFoundPage.jsx" },
 ];

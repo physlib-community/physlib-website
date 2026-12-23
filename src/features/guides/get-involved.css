@@ -6,7 +6,7 @@
 .ways-note .note a:hover { text-decoration-color: var(--white); }
 
 .ways-group { margin-top: clamp(3rem, 6vw, 4.5rem); }
-.ways-group > h2 { font: var(--weight-regular) clamp(1.5rem, 2.4vw, 1.875rem)/1.15 var(--serif); letter-spacing: var(--tracking-snug); scroll-margin-top: 6rem; }
+.ways-group > h2 { font: var(--weight-medium) clamp(1.5rem, 2.4vw, 1.875rem)/1.15 var(--serif); letter-spacing: var(--tracking-snug); scroll-margin-top: 6rem; }
 .ways-group > ul { display: grid; gap: 2.25rem; margin-top: 1.75rem; }
 .ways-group li { scroll-margin-top: 6rem; }
 .ways-group h3 { font: var(--weight-semibold) var(--text-xl)/1.3 var(--sans); letter-spacing: var(--tracking-tight); }

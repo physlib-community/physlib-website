@@ -19,7 +19,8 @@
   --chalk: #e9edf2;
   --chalk-muted: #94a1b1;
   --line-dark: #243245;
-  /* Blues. Cherenkov is the accent on light grounds (links, focus, highlights);
+  /* Blues. Cherenkov is the accent on light grounds (links, focus, highlights): the
+     dark blue, lightened a little so that it does not read as black on white;
      --accent is what a rule should use, since a theme may change it. */
   --cherenkov: #1f4da3;
   --accent-on-dark: #6fb7ff;
@@ -53,9 +54,10 @@
   --wash-dark-3: rgb(233 237 242 / 0.22);
 
   /* ---- Type ------------------------------------------------------------------ */
-  --serif: "STIX Two Text", "STIX Two", "Times New Roman", serif;
-  /* Geist and Geist Mono are the faces physlib.io uses. */
+  /* Geist and Geist Mono are the faces physlib.io uses. Headings are set in Geist too:
+     --serif is kept as a name for the heading face, so the site reads as one family. */
   --sans: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: var(--sans);
   --mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
   /* Text sizes. --text-base is body text; the smaller steps are for labels, tables
      and captions, the larger for lead paragraphs. */

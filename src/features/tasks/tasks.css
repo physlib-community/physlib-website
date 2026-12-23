@@ -1,7 +1,7 @@
 /* Find a Task (/tasks). The entries of the TODO list it shows are styled in todo.css. */
 .tasks-intro { margin-top: var(--space-3); }
 .tasks-section { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
-.tasks-section > h2 { font: 400 var(--title-md)/1.12 var(--serif); letter-spacing: var(--tracking-snug); scroll-margin-top: 6rem; }
+.tasks-section > h2 { font: var(--weight-medium) var(--title-md)/1.12 var(--serif); letter-spacing: var(--tracking-snug); scroll-margin-top: 6rem; }
 .tasks { max-width: 60rem; margin-top: var(--space-5); }
 :is(.tasks-bar, .tasks-notice, .tasks-actions, .tasks-next) a { color: var(--accent); text-decoration: none; }
 :is(.tasks-bar, .tasks-notice, .tasks-actions, .tasks-next) a:hover { text-decoration: underline; text-underline-offset: 0.2em; }

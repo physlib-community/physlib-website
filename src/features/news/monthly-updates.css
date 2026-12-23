@@ -15,7 +15,7 @@
 .mu-earlier a { padding-left: 0; font-size: var(--text-md); }
 .mu-detail { min-width: 0; display: grid; gap: var(--space-6); }
 .mu-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem; }
-.mu-head h2 { margin-top: 0.35rem; font: var(--weight-regular) clamp(1.8rem, 3vw, 2.5rem)/1.15 var(--serif); letter-spacing: var(--tracking-tighter); }
+.mu-head h2 { margin-top: 0.35rem; font: var(--weight-medium) clamp(1.8rem, 3vw, 2.5rem)/1.15 var(--serif); letter-spacing: var(--tracking-tighter); }
 .mu-head p:not(.mu-eyebrow) { margin-top: 0.6rem; font-size: var(--text-md); color: var(--muted); }
 .mu-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 .mu-action { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.5rem; padding: var(--space-2) 0.85rem; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--white); font: var(--weight-medium) var(--text-md) var(--sans); color: var(--ink); text-decoration: none; cursor: pointer; }

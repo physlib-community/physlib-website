@@ -9,7 +9,7 @@ html, body { background: var(--paper); }
    with the list scrolling on its own. The footer is below, one scroll away. */
 .globe-page main { display: grid; height: 100svh; min-height: 0; padding-block: 7.25rem 2.5rem; --title-size: clamp(2rem, 3.4vw, 2.75rem); }
 .globe-page main > .wrap { display: grid; grid-template-rows: minmax(0, 1fr); align-content: start; min-height: 0; }
-.globe-page h1 { font: var(--weight-regular) var(--title-size)/1.05 var(--serif); letter-spacing: var(--tracking-tighter); }
+.globe-page h1 { font: var(--weight-medium) var(--title-size)/1.05 var(--serif); letter-spacing: var(--tracking-tighter); }
 .globe-intro { margin-top: var(--space-4); font-size: var(--text-xl); color: var(--muted); max-width: 46rem; }
 
 .globe-layout { display: grid; min-height: 0; grid-template-columns: minmax(0, 1fr) minmax(0, 21rem); gap: clamp(1.5rem, 4vw, 4rem); align-items: stretch; }
@@ -44,7 +44,7 @@ html, body { background: var(--paper); }
 .ring-centre.can-go-back { cursor: pointer; }
 .ring-centre.can-go-back:hover circle { fill: var(--white); }
 .ring-centre text { text-anchor: middle; pointer-events: none; }
-.ring-centre-count { font: var(--weight-regular) 34px var(--serif); fill: var(--ink); }
+.ring-centre-count { font: var(--weight-medium) 34px var(--serif); fill: var(--ink); }
 .ring-centre-name { font-size: 12.5px; fill: var(--muted); }
 .ring-centre-back { font-size: 13.5px; font-weight: var(--weight-medium); fill: var(--accent); }
 

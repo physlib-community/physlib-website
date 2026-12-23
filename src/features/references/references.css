@@ -61,7 +61,7 @@
 /* A group of references that opens and closes. */
 .ref-grouped { display: grid; gap: 2.25rem; }
 .ref-group { min-width: 0; scroll-margin-top: 6rem; }
-.ref-group h2 { border-bottom: 1px solid var(--line); font: 400 var(--title-sm)/1.2 var(--serif); letter-spacing: var(--tracking-tight); }
+.ref-group h2 { border-bottom: 1px solid var(--line); font: var(--weight-medium) var(--title-sm)/1.2 var(--serif); letter-spacing: var(--tracking-tight); }
 .ref-group .ref-list { border-top: 0; }
 .ref-group h2 button { display: flex; align-items: baseline; gap: var(--space-3); width: 100%; padding: 0 0 var(--space-3); border: 0; background: none; font: inherit; letter-spacing: inherit; color: var(--ink); text-align: left; cursor: pointer; }
 .ref-group h2 button:disabled { cursor: default; }

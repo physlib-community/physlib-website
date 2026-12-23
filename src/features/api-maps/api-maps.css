@@ -116,7 +116,7 @@ a.apimap-missing:hover { color: var(--accent); }
 .apimap-home .apimap-search { max-width: 44rem; }
 .apimap-areas { margin-top: 2.5rem; column-count: 2; column-gap: var(--space-8); }
 .apimap-area { break-inside: avoid; padding-bottom: 2.25rem; }
-.apimap-area h2 { font: var(--weight-regular) var(--title-sm)/1.2 var(--serif); letter-spacing: var(--tracking-tight); }
+.apimap-area h2 { font: var(--weight-medium) var(--title-sm)/1.2 var(--serif); letter-spacing: var(--tracking-tight); }
 .apimap-area ul { margin-top: 0.6rem; }
 .apimap-area a { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: baseline; gap: 0.7rem; padding: 0.4rem 0; text-decoration: none; }
 .apimap-area a > span:nth-child(2) { font-size: var(--text-base); }
@@ -172,7 +172,7 @@ a.apimap-missing:hover { color: var(--accent); }
 .apimap-lead .apimap-prose p { font-size: var(--text-xl); }
 .apimap-lead-head { display: flex; align-items: center; gap: 0.6rem; margin-bottom: var(--space-2); }
 .apimap-intro-tag { display: flex; align-items: center; gap: var(--space-2); margin-bottom: 0.4rem; font-size: var(--text-xs); color: var(--muted); }
-.apimap-h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-3); margin: 2.75rem 0 0.9rem; font: var(--weight-regular) clamp(1.5rem, 2.4vw, 1.875rem)/1.15 var(--serif); letter-spacing: var(--tracking-snug); scroll-margin-top: 6rem; }
+.apimap-h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-3); margin: 2.75rem 0 0.9rem; font: var(--weight-medium) clamp(1.5rem, 2.4vw, 1.875rem)/1.15 var(--serif); letter-spacing: var(--tracking-snug); scroll-margin-top: 6rem; }
 .apimap-h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-3); margin: var(--space-6) 0 0.6rem; font: var(--weight-semibold) var(--text-xl)/1.3 var(--sans); letter-spacing: var(--tracking-tight); scroll-margin-top: 6rem; }
 /* The "Edit" of each section: quiet until its heading is pointed at or it is focused,
    but always there for touch screens. */
@@ -329,7 +329,7 @@ a.apimap-missing:hover { color: var(--accent); }
 .apimap-editor-frame textarea:focus-visible { outline-offset: -2px; }
 .apimap-editor-pane { padding: var(--space-4); }
 .apimap-editor-pane .apimap-hint { margin-bottom: var(--space-4); }
-.apimap-preview-title { margin-bottom: var(--space-4); font: var(--weight-regular) clamp(1.75rem, 3vw, 2.25rem)/1.1 var(--serif); letter-spacing: var(--tracking-tighter); }
+.apimap-preview-title { margin-bottom: var(--space-4); font: var(--weight-medium) clamp(1.75rem, 3vw, 2.25rem)/1.1 var(--serif); letter-spacing: var(--tracking-tighter); }
 .apimap-newref { padding: var(--space-3); border-bottom: 1px solid var(--line); background: var(--am-tint); }
 .apimap-newref > p { margin-bottom: var(--space-2); font-size: var(--text-xs); line-height: 1.6; color: var(--muted); }
 .apimap-newref-fields { display: grid; gap: var(--space-2); }

@@ -14,7 +14,7 @@
 /* One prompt to a row: what it is for on the left, the text to copy on the right. */
 .prompts-list > li { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: var(--space-4) var(--space-7); padding-block: var(--space-6); border-bottom: 1px solid var(--line); }
 .prompt-category { font: var(--weight-medium) var(--text-xs)/1.4 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
-.prompt-about h3 { margin: 0.4rem 0 0; font: var(--weight-regular) var(--title-sm)/1.2 var(--serif); letter-spacing: var(--tracking-tight); }
+.prompt-about h3 { margin: 0.4rem 0 0; font: var(--weight-medium) var(--title-sm)/1.2 var(--serif); letter-spacing: var(--tracking-tight); }
 .prompt-about h3 + p { margin-top: var(--space-2); font-size: var(--text-lg); line-height: 1.6; color: var(--muted); }
 
 /* The text of a prompt: a thing to copy, so it gets a box. */
