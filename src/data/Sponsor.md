@@ -131,11 +131,9 @@ Fifty undergraduates, PhD students and early-career postdocs would spend two day
 
 #### A three-year Physlib Initiative
 
-The largest option combines the others into one three-year programme with three goals:
+The largest option combines the others into one three-year programme of four projects, one for each area in [What holds Physlib back](#what-holds-physlib-back). Select a project to see its objectives, timeline, work packages and checkpoints.
 
-- twice as many contributors (over 120 today) and twice as much reviewed code (about 210,000 lines today);
-- review that keeps up as the library grows, with as many automated checks as possible and tools that show reviewers what they need to know to review quickly and well;
-- foundations for the physics that physicists actually research, so they can build their own work on Physlib: particle collisions at the LHC, semiconductors, the gravitational waves LIGO detects, and the Yang-Mills theory behind the recent AI-generated result.
+<!-- project-plans -->
 
 It would pay for six full-time posts for three years, plus a hackathon, at the costs above. Some of the team could work part-time alongside university jobs. The work would be split across four roles:
 

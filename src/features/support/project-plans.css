@@ -1,0 +1,67 @@
+/* The project plans on the Project Priorities page (see ProjectPlans.jsx). */
+.plans { display: grid; gap: var(--space-4); margin-block: var(--space-5); }
+.plan { border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--white); font-size: var(--text-lg); line-height: 1.6; scroll-margin-top: 6rem; transition: border-color var(--fast); }
+.plan:hover, .plan[open] { border-color: var(--accent); }
+.plan p { margin: 0; }
+
+.plan summary { position: relative; display: grid; gap: var(--space-2); padding: var(--space-5) var(--space-7) var(--space-5) var(--space-5); border-radius: var(--radius-lg); cursor: pointer; list-style: none; }
+.plan summary::-webkit-details-marker { display: none; }
+.plan summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.plan summary svg { position: absolute; top: 2rem; right: var(--space-5); color: var(--accent); transition: transform var(--fast); }
+.plan[open] summary svg { transform: rotate(180deg); }
+.plan-title { font: var(--weight-regular) var(--title-xs)/1.2 var(--serif); letter-spacing: var(--tracking-tight); }
+.plan summary:hover .plan-title { color: var(--accent); }
+.plan-size { font-size: var(--text-sm); color: var(--muted); }
+
+.plan-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6); padding: var(--space-5); border-top: 1px solid var(--line); }
+.plan h5 { margin: 0 0 var(--space-4); font: var(--weight-regular) var(--text-2xl)/1.2 var(--serif); }
+.plan-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-1) var(--space-3); }
+.plan-line strong { flex: 1; min-width: 9rem; font-weight: var(--weight-semibold); }
+.plan-id { flex: none; font: var(--text-xs) var(--mono); color: var(--accent); }
+.plan-when { font-size: var(--text-sm); color: var(--muted); font-variant-numeric: tabular-nums; }
+.plan .plan-small { margin-top: var(--space-1); font-size: var(--text-sm); color: var(--muted); }
+.plan-small b { font-weight: var(--weight-medium); color: var(--ink); }
+.plan-needed { display: inline-block; padding-inline: var(--space-2); border-radius: var(--radius-pill); background: color-mix(in srgb, var(--warning) 12%, var(--white)); font-size: var(--text-xs); color: var(--warning); }
+
+/* Objectives: where things stand now beside where they should end up. */
+.plan-objectives { display: grid; gap: var(--space-5); }
+.plan-objectives dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); margin-block: var(--space-3); }
+.plan-objectives dl > div { padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); background: var(--paper); font-size: var(--text-md); }
+.plan-objectives dl > .plan-goal { background: var(--blue-tint); }
+.plan-objectives dt { font-size: var(--text-sm); color: var(--muted); }
+.plan-goal dt { color: var(--accent); }
+.plan-objectives dd { margin: 0; }
+.plan-objectives small { display: block; font-size: var(--text-xs); color: var(--muted); }
+
+/* Work packages with their deliverables, and the checkpoints. */
+.plan-packages { display: grid; gap: var(--space-5); }
+.plan-deliverables { margin-top: var(--space-3); padding-left: var(--space-4); border-left: 2px solid var(--blue-soft); }
+.plan-deliverables > li { padding-block: var(--space-3); font-size: var(--text-md); }
+.plan-deliverables > li + li { border-top: 1px solid var(--line); }
+
+/* The timeline: names on the left, the project's months across the right. */
+.plan-timeline { display: grid; grid-template-columns: 11rem minmax(0, 1fr); column-gap: var(--space-3); }
+.plan-years, .plan-tags { grid-column: 2; position: relative; height: 1.4rem; font: var(--text-2xs)/1.4rem var(--mono); color: var(--muted); }
+.plan-years span, .plan-tags span { position: absolute; }
+.plan-tags span { transform: translateX(-50%); color: var(--accent); }
+.plan-names p { display: block; height: 2rem; overflow: hidden; font-size: var(--text-sm); line-height: 2rem; text-overflow: ellipsis; white-space: nowrap; }
+.plan-names .plan-id { margin-right: var(--space-2); }
+.plan-chart { position: relative; }
+.plan-chart > span { position: absolute; inset-block: 0; }
+.plan-band { background: var(--paper); }
+.plan-rule { border-left: 1px dashed var(--accent); }
+.plan-row { position: relative; height: 2rem; }
+.plan-row > span { position: absolute; top: 50%; }
+.plan-bar { height: 0.6rem; border-radius: var(--radius-pill); background: var(--blue-soft); }
+.plan-row > .plan-bar { transform: translateY(-50%); }
+.plan-due { width: 0.55rem; height: 0.55rem; background: var(--accent); transform: rotate(45deg); }
+.plan-row > .plan-due { transform: translate(-50%, -50%) rotate(45deg); }
+.plan .plan-key { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-4); margin-top: var(--space-2); font-size: var(--text-xs); color: var(--muted); }
+.plan-key span { display: inline-flex; align-items: center; gap: var(--space-2); }
+.plan-key .plan-bar { width: 1.2rem; }
+.plan-key .plan-rule { height: 0.8rem; }
+
+@media (max-width: 640px) {
+  .plan-objectives dl { grid-template-columns: minmax(0, 1fr); }
+  .plan-timeline { grid-template-columns: 6.5rem minmax(0, 1fr); }
+}

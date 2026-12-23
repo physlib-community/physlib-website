@@ -1,0 +1,159 @@
+# Project plan
+# One file holds the whole plan. Every other output (grant tables, timeline,
+# logic map, progress reports) is generated from it, so edit this file, not
+# the outputs.
+#
+# Months are counted from the start of the project: month 1 is the first month.
+# Write [NEEDED: what is missing] wherever an answer isn't settled yet.
+# A "test" is something a person outside the project could check. Write it
+# as plain text, or as given / when / then when there is a setup and a trigger.
+
+project:
+  title: "Physlib onboarding"
+  aim: "Increase the number of capable contributors to Physlib who can both write high-quality code and review it."
+  start: "month 1"   # no calendar date; month 1 is the month both new hires are in post (see A1)
+  duration_months: 36
+
+# What you want to change. You are on the hook for these.
+objectives:
+  - id: O1
+    statement: "More contributors can review Physlib pull requests on their own, without a maintainer or a second person needing to review."
+    indicator: "Number of contributors whose pull request reviews are accepted with no maintainer or second review, at least once a fortnight."
+    baseline: "Fewer than 5 (rough estimate at month 1)"
+    target: "At least 20 by month 36"
+    verification: "Count from the public GitHub review history of the Physlib repository."
+
+  - id: O2
+    statement: "More contributors take part in Physlib design decisions on the Physlib Zulip on a regular basis."
+    indicator: "Number of contributors who engage in a conversation about Physlib design decisions on the Physlib Zulip at least once a month."
+    baseline: "Around 10 (rough estimate at month 1)"
+    target: "At least 50 by month 36"
+    verification: "Count from the public message history of the Physlib Zulip channel."
+
+# What you will do and make. This is where the time and money go.
+work_packages:
+  - id: WP1
+    title: "Infrastructure"
+    lead: "Whoever holds the onboarding portfolio (not tied to a fixed role)"
+    start_month: 1
+    duration_months: 18
+    serves: [O1]
+    summary: "Learning infrastructure for new contributors, such as documentation and games."
+    deliverables:
+      - id: D1.1
+        title: "Review-training game"
+        what: "A game that helps people learn how to review Physlib pull requests."
+        type: software
+        due_month: 18
+        serves: [O1]
+        test: "The game is public and playable."
+
+      - id: D1.2
+        title: "Video tutorial on reviewing"
+        what: "A video tutorial on how to review Physlib pull requests."
+        type: other
+        due_month: 18
+        serves: [O1]
+        test: "The tutorial is published on YouTube and linked from the Physlib documentation."
+
+      - id: D1.3
+        title: "Written guide to effective reviewing"
+        what: "Written documentation on how to perform an effective review of a Physlib pull request."
+        type: other
+        due_month: 18
+        serves: [O1]
+        test: "The guide is merged into the Physlib documentation."
+
+  - id: WP2
+    title: "Events"
+    lead: "Whoever holds the onboarding portfolio (not tied to a fixed role)"
+    start_month: 1
+    duration_months: 36
+    serves: [O1, O2]
+    summary: "Onboarding events, such as hackathons, workshops and schools."
+    deliverables:
+      - id: D2.1
+        title: "Yearly review workshop"
+        what: "A review workshop held once a year, three in total."
+        type: other
+        serves: [O1]
+        test: "Each yearly review workshop is held, with at least 15 attendees, and its materials are online."
+
+      - id: D2.2
+        title: "Hackathon"
+        what: "A hackathon at the end of year one (month 12)."
+        type: other
+        serves: [O2]
+        test: "The hackathon is held, with at least 30 attendees, and its materials are online."
+
+      - id: D2.3
+        title: "School"
+        what: "A school at the end of year three (month 36)."
+        type: other
+        serves: [O2]
+        test: "The school is held, with at least 50 attendees, and its materials are online."
+
+      - id: D2.4
+        title: "Beginners class"
+        what: "A beginners class that meets once a fortnight throughout the project."
+        type: other
+        serves: [O1, O2]
+        test: "The class runs fortnightly, with at least 10 regular attendees, and its materials are online."
+
+  - id: WP3
+    title: "Community"
+    lead: "Whoever holds the community portfolio (not tied to a fixed role)"
+    start_month: 1
+    duration_months: 36
+    serves: [O1, O2]
+    summary: "Community engagement within the existing channels: the Lean Zulip and GitHub."
+    deliverables:
+      - id: D3.1
+        title: "Monthly design discussion thread"
+        what: "A design discussion thread on the Physlib Zulip once a month, where a maintainer posts a real design question and invites people in."
+        type: other
+        serves: [O2]
+        test: "One design discussion thread is posted on the Physlib Zulip every month (36 by month 36), visible in the channel history."
+
+      - id: D3.2
+        title: "Good-first-review pull requests"
+        what: "A set of pull requests tagged 'good first review' on GitHub, so newer contributors know where to start reviewing."
+        type: other
+        serves: [O1]
+        test: "At least 3 pull requests tagged 'good first review' are open on GitHub at any one time."
+
+# Checkpoints on the whole project, placed at a month counted from the start.
+# A milestone test is an integration test; a deliverable's test is a unit test.
+milestones:
+  - id: M1
+    title: "Year 1 checkpoint"
+    month: 12
+    requires: [D2.2]
+    shows_progress_on: [O1, O2]
+    test: "At month 12, GitHub review history shows at least 8 contributors reviewing on their own at least once a fortnight, and Zulip history shows at least 20 contributors in design discussions at least once a month."
+    decision: "Pass: carry on as planned. Fail on reviewers: move hours from events into one-to-one mentoring, pairing promising contributors with a maintainer to co-review two pull requests a month until they can review solo, and bring the review guide (D1.3) forward to month 15. Fail on design talk: move hours from building materials into community; the community lead personally invites beginners-class regulars into the monthly design thread, and a design session runs inside the beginners class every couple of months."
+
+  - id: M2
+    title: "Year 2 checkpoint"
+    month: 24
+    requires: [D1.1, D1.2, D1.3]
+    shows_progress_on: [O1, O2]
+    test: "At month 24, GitHub review history shows at least 14 contributors reviewing on their own at least once a fortnight, and Zulip history shows at least 35 contributors in design discussions at least once a month."
+    decision: "Pass: carry on as planned. Fail on reviewers: shift hours into one-to-one mentoring, pairing promising contributors with a maintainer on real reviews. Fail on design talk: shift hours from events into community, with personal invites to the monthly design thread and design sessions inside the beginners class."
+
+  - id: M3
+    title: "Year 3 checkpoint"
+    month: 36
+    requires: [D2.1, D2.3, D2.4, D3.1, D3.2]
+    shows_progress_on: [O1, O2]
+    test: "At month 36, GitHub review history shows at least 20 contributors reviewing on their own at least once a fortnight, and Zulip history shows at least 50 contributors in design discussions at least once a month."
+    decision: "Pass: the project and its materials are in a sustainable shape, and the new reviewers and design contributors help grow it further. Fail: make sure the systems in place stay worthwhile and keep making it easy for the numbers to keep growing, and write up what worked as the case for a follow-on bid."
+
+# What has to stay true for the plan to work.
+assumptions:
+  - id: A1
+    statement: "The onboarding and community portfolio holders (both new hires) are in post at the start of the project. Month 1 is defined as the month both are in post."
+    applies_to: [WP1, WP2, WP3]
+    if_false: "If hiring is slow, no work package can start, so the whole project starts later."
+    fallback: "The project clock starts only once both are hired, so every date in the plan shifts together; a late hire delays the plan but does not break it."
+

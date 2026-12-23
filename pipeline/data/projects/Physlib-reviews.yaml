@@ -1,0 +1,121 @@
+# Project plan
+# One file holds the whole plan. Every other output (grant tables, timeline,
+# logic map, progress reports) is generated from it, so edit this file, not
+# the outputs.
+#
+# Months are counted from the start of the project: month 1 is the first month.
+# Write [NEEDED: what is missing] wherever an answer isn't settled yet.
+# A "test" is something a person outside the project could check. Write it
+# as plain text, or as given / when / then when there is a setup and a trigger.
+
+project:
+  title: "Physlib reviews"
+  aim: "Give Physlib a sustainable future by making sure every contribution gets a timely review."
+  start: "month 1"
+  duration_months: 36
+
+# What you want to change. You are on the hook for these.
+objectives:
+  - id: O1
+    statement: "During the project, every contribution to Physlib gets a timely review."
+    indicator: "Review turnaround: time from each point where the author marks a change ready for review to the next reviewer response"
+    baseline: "About 3 days per round, with about 400 contributions a month"
+    # The change is scale: keep ~3 days while the number of contributions grows.
+    target: "3 days per round, while handling up to 1,000 contributions a month, by month 30 (before the O2 trial starts), for 90% of review rounds"
+    verification: "Public GitHub pull-request history for Physlib; a round starts when the 'awaiting-author' label is removed"
+  - id: O2
+    statement: "By the end of the project, the tools and systems are in place for timely review to continue after the project ends."
+    indicator: "Review turnaround (as in O1) once paid reviewers step back from routine reviewing"
+    baseline: "About 3 days per round, with about 400 contributions a month (as in O1)"
+    target: "Review time rises to no more than 5 days per round for 90% of review rounds, measured during a trial in the last six months of the project (months 31-36, starting no later than month 33), with paid reviewers acting only as backup for reviews past 5 days"
+    verification: "Public GitHub pull-request history for Physlib, as in O1"
+
+# What you will do and make. This is where the time and money go.
+work_packages:
+  - id: WP1
+    title: "Paid reviews"
+    lead: "Designated lead of the paid review team [NEEDED: named person, or new hire?]"
+    start_month: 1
+    duration_months: 36     # paid reviewers are employed for the full project
+    serves: [O1]
+    summary: "A team of people is paid to review contributions to Physlib, with one of them designated as lead. The team is a mix of people already involved with Physlib and new hires, totalling 2 FTE, employed for all 36 months. During the O2 trial (months 31-36) they step back from routine reviewing: they act only as backup, stepping in if a review goes past 5 days, and use their spare capacity to fix any issues that arise."
+    deliverables:
+      - id: D1.1
+        title: "Six-monthly review reports"
+        what: "A review report every six months (months 6, 12, 18, 24, 30), showing review rounds completed and turnaround times, taken from the public GitHub history"
+        type: "report"
+        serves: [O1]
+        test: "Five reports published, one at each of months 6, 12, 18, 24 and 30, each giving rounds completed and turnaround times from GitHub data [NEEDED: where they are published]"
+  - id: WP2
+    title: "Development of CI"
+    lead: "New hire [NEEDED: role title]"
+    start_month: 1          # assumes the new hire is in post by month 1 (see A1)
+    duration_months: 36
+    serves: [O1, O2]
+    summary: "Scripts that do quality control for the project and take some of the burden of reviewing off the reviewers."
+    deliverables:
+      - id: D2.1
+        title: "Report on which CI checks to build"
+        what: "A report working out which CI checks and scripts would be best to build for Physlib"
+        type: "report"
+        serves: [O1, O2]
+        test: "A published, ranked list of CI checks, each with an estimate of how much reviewer time it would save"
+      - id: D2.2
+        title: "Top five CI checks"
+        what: "The top five checks from the D2.1 ranked list, built and running in Physlib's CI"
+        type: "software"
+        serves: [O1, O2]
+        test: "The top five checks from the D2.1 list run automatically on every contribution, visible in the public CI results on GitHub"
+  - id: WP3
+    title: "Development of external infrastructure to support review"
+    lead: "New hire (same person as the WP2 lead) [NEEDED: role title]"
+    start_month: 1          # assumes the new hire is in post by month 1 (see A1)
+    duration_months: 36
+    serves: [O1, O2]
+    summary: "Infrastructure outside the repository that helps coordinate reviews, making it clear what needs reviewing and by whom."
+    deliverables:
+      - id: D3.1
+        title: "Automatic reviewer assignment"
+        what: "A system that gives each contribution a named reviewer when it is marked ready for review"
+        type: "software"
+        serves: [O1, O2]
+        test: "Every contribution marked ready for review (awaiting-author label removed) gets a named reviewer automatically within a couple of minutes, visible in the GitHub history"
+      - id: D3.2
+        title: "Review-time dashboard"
+        what: "A public dashboard showing what needs reviewing, what area each contribution involves, and live review turnaround figures from the GitHub history; it feeds the six-monthly review reports (D1.1)"
+        type: "software"
+        serves: [O1, O2]
+        test: "A public page, updated daily, shows turnaround for every review round, what needs reviewing, and what area each contribution involves"
+
+# Checkpoints on the whole project, placed at a month counted from the start.
+# A milestone test is an integration test; a deliverable's test is a unit test.
+milestones:
+  - id: M1
+    title: "CI report done"
+    month: 6
+    requires: [D2.1]
+    shows_progress_on: [O1, O2]
+    test: "The CI report (D2.1) is published and the maintainers agree on the five checks to build, and the first six-monthly review report shows 90% of review rounds within 3 days."
+    decision: "Pass: build the five checks (D2.2). Fail: analyse why and agree a concrete fix within 2 months (by month 8), signed off by the project lead."
+  - id: M2
+    title: "Ready for trial"
+    month: 30
+    requires: [D1.1, D2.2, D3.1, D3.2]
+    shows_progress_on: [O1]
+    test: "90% of review rounds are reviewed within 3 days at up to 1,000 contributions a month, and the five CI checks, automatic assignment and the dashboard are all running."
+    decision: "Pass: wind down paid review and start the O2 trial. Fail: paid reviewers keep covering the review burden while whatever is missing is got up and running, then wind down paid review as soon as possible. The trial must start by month 33 at the latest (at least three months of trial)."
+  - id: M3
+    title: "Trial result"
+    month: 36
+    requires: [D3.2]        # [NEEDED: confirm]
+    shows_progress_on: [O2]
+    test: "During the trial, 90% of review rounds were reviewed within 5 days, with paid reviewers acting only as backup."
+    decision: "Pass: reviewing continues with volunteers and the tools, without paid reviewers. Fail: apply for further funding."
+
+# What has to stay true for the plan to work.
+assumptions:
+  - id: A1
+    statement: "New hires (the CI and infrastructure lead, one person, and new paid reviewers) are in post by month 1."
+    applies_to: [WP1, WP2, WP3]
+    if_false: "Review capacity is short at the start, and the CI and infrastructure work starts late, putting the month 6 CI report at risk."
+    fallback: "Review team members already involved with Physlib take on extra review hours until the new hires start. If the CI and infrastructure lead starts late, the month 6 milestone (CI report) moves back by the length of the delay."

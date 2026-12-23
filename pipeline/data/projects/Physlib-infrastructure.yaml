@@ -1,0 +1,128 @@
+# Project plan
+# One file holds the whole plan. Every other output is generated from it.
+# Months are counted from the start of the project: month 1 is the first month.
+# [NEEDED: ...] marks anything not settled yet.
+#
+# Agreed background (from the planning conversation, Dec 2026)
+#   Scope: everything people use to find, explore and learn from the library,
+#     such as dedicated search engines, websites and maps of the library.
+#     One of four strands: foundations, onboarding, maintenance, infrastructure.
+#   Current state: most existing infrastructure, the website and search
+#     included, was built for how people used to work. People now work with AI
+#     tools, so the infrastructure needs to catch up with that. Physlib already
+#     has a website and dedicated search tools, which handle plain physics
+#     terms such as "Maxwell's equations".
+#   Approach: we don't yet know what physicists will use. So we start with
+#     small, cheap experiments, put them in front of physicists, and build on
+#     the ones they actually pick up.
+#   Directions for the work (not objectives). People can more easily:
+#     - see what is in the library
+#     - see what is planned for the library
+#     - reference the library in their own research
+#     - see connections between the library and the literature
+#   Ideas raised for experiments (not commitments):
+#     - Physlib out to the literature: an easier way to add references, still
+#       reviewed as usual, and a searchable catalogue of them. Something like
+#       this exists but could be better.
+#     - The literature into Physlib: put in a paper, get the matching parts.
+#   Left out: what is and isn't accepted into the library.
+
+project:
+  title: "Physlib infrastructure"
+  aim: "Physicists can find, learn from and cite Physlib through the tools they already use, including AI."
+  start: "month 1"
+  duration_months: 36
+
+objectives:
+  - id: O1
+    statement: "More people use Physlib as a default source of physics knowledge."
+    indicator: "Number of papers, blog posts and other resources that cite or link to Physlib."
+    baseline: "The count on day one of the project."
+    target: "Triple the day-one count by month 36."
+    verification: "A public list of every paper, post and resource that cites or links to Physlib, kept up to date, which anyone can count."
+
+work_packages:
+  - id: WP1
+    title: "Map the infrastructure areas"
+    lead: "Infrastructure and Lean expert (to be hired)"
+    start_month: 1
+    duration_months: 6
+    serves: [O1]
+    summary: "Work out which infrastructure areas might be useful to develop further or improve."
+    deliverables:
+      - id: D1.1
+        title: "Infrastructure list"
+        what: "A list of infrastructure that might be relevant to Physlib."
+        type: report
+        serves: [O1]
+        test: "The list is public, and each item says who it would help and why."
+
+  - id: WP2
+    title: "Experiments and plan"
+    lead: "Infrastructure and Lean expert (to be hired)"
+    starts_after: WP1
+    duration_months: 12
+    serves: [O1]
+    summary: "Run about six small-scale experiments to test usability and see what works and what doesn't, then turn the findings into a long-term infrastructure plan."
+    deliverables:
+      - id: D2.1
+        title: "Experiment reports"
+        what: "A short public report on each of about six experiments."
+        type: report
+        serves: [O1]
+        test: "Every experiment has a public report saying what was tried, who used it and whether it worked."
+      - id: D2.2
+        title: "Infrastructure plan"
+        what: "A long-term infrastructure plan for Physlib, based on the experiments."
+        type: report
+        serves: [O1]
+        test: "Each part of the plan points to an experiment showing people used it, or explains what didn't work, why, and what was changed as a result."
+
+  - id: WP3
+    title: "Build the infrastructure"
+    lead: "Infrastructure and Lean expert (to be hired)"
+    starts_after: M2
+    duration_months: 18
+    serves: [O1]
+    summary: "Follow the infrastructure plan to build an infrastructure suite that suits the needs of the community."
+    deliverables:
+      - id: D3.1
+        title: "Infrastructure suite"
+        what: "The infrastructure set out in the plan, built and running."
+        type: software
+        serves: [O1]
+        test: "The parts of the plan are live and in use. [NEEDED: what counts as in use]"
+      - id: D3.2
+        title: "Infrastructure landscape document"
+        what: "A document describing Physlib's whole infrastructure landscape."
+        type: report
+        serves: [O1]
+        test: "[NEEDED: how anyone can check the document is done]"
+
+milestones:
+  - id: M1
+    title: "Mapping done"
+    month: 6
+    requires: [D1.1]
+    shows_progress_on: []   # [NEEDED] see the checker: nothing tests O1 before the end
+    test: "The infrastructure list is public, and each item says who it would help and why."
+    decision: "[NEEDED: how the experiments get chosen from the list, and what happens if the list isn't ready]"
+  - id: M2
+    title: "Plan discussed by the community"
+    month: 18
+    requires: [D2.2]
+    shows_progress_on: []   # [NEEDED] see the checker: nothing tests O1 before the end
+    test: "The infrastructure plan is written and the community has discussed it."
+    decision: "After the discussion, the build starts. [NEEDED: what happens if the community doesn't back the plan]"
+
+assumptions:
+  - id: A1
+    statement: "The infrastructure and Lean expert is hired and in post from day one."
+    applies_to: [WP1, WP2, WP3]
+    if_false: "There is nobody to lead the work, so the project can't start."
+    fallback: "The whole project starts later: month 1 is the month the expert starts, and the rest of the plan moves with it."
+  - id: A2
+    statement: "The network of physicists who know and support Physlib will try the experiments and give feedback."
+    applies_to: [WP2]
+    if_false: "There is too little feedback to tell which experiments work."
+    fallback: "Judge the experiments on real usage instead, such as user counts and page views."
