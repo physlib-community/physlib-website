@@ -30,7 +30,7 @@ Category:
   num: 47
   emoji: ⚛️
 - name: Relativity
-  num: 22
+  num: 20
   emoji: ⏳
 - name: String Theory
   num: 0
@@ -2204,8 +2204,8 @@ TODOItem:
 
     '
 - file: Physlib.Relativity.Bispinors.Basic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Bispinors/Basic.lean#L35
-  line: 35
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Bispinors/Basic.lean#L61
+  line: 61
   isInformalDef: false
   isInformalLemma: false
   isSemiFormalResult: false
@@ -2214,38 +2214,6 @@ TODOItem:
   tag: 17596564349430921175
   content: "Refactor bispinors to define e.g.\n  `bispinorEquiv : ComplexVector ≃ₗ[ℂ]\
     \ LeftHandedWeyl ⊗[ℂ] RightHandedWeyl`.\n"
-- file: Physlib.Relativity.Bispinors.Basic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Bispinors/Basic.lean#L60
-  line: 60
-  isInformalDef: false
-  isInformalLemma: true
-  isSemiFormalResult: false
-  category: Relativity
-  name: complexLorentzTensor.contrBispinorUp_eq_metric_contr_contrBispinorDown
-  tag: 6V2PV
-  content: '`{contrBispinorUp p | α β = εL | α α'' ⊗ εR | β β''⊗ contrBispinorDown
-    p | α'' β'' }ᵀ`.
-
-
-    Proof: expand `contrBispinorDown` and use fact that metrics contract to the identity.
-
-    '
-- file: Physlib.Relativity.Bispinors.Basic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Bispinors/Basic.lean#L68
-  line: 68
-  isInformalDef: false
-  isInformalLemma: true
-  isSemiFormalResult: false
-  category: Relativity
-  name: complexLorentzTensor.coBispinorUp_eq_metric_contr_coBispinorDown
-  tag: 6V2P6
-  content: '`{coBispinorUp p | α β = εL | α α'' ⊗ εR | β β''⊗ coBispinorDown p | α''
-    β'' }ᵀ`.
-
-
-    proof: expand `coBispinorDown` and use fact that metrics contract to the identity.
-
-    '
 - file: Physlib.Relativity.Bispinors.Pauli.ToTensor
   githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Bispinors/Pauli/ToTensor.lean#L32
   line: 32
@@ -2830,4 +2798,4 @@ TODOItem:
 
     Formal statement: [DecidableEq d₂] (Λ : CPTPMap d d₂) : fidelity (Λ ρ) (Λ σ) ≥
     fidelity ρ σ'
-generatedAt: '2026-12-23T08:17:29Z'
+generatedAt: '2026-12-24T08:15:34Z'
