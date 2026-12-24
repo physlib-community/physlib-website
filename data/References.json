@@ -1,7 +1,7 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "generatedAt": "2026-12-23T11:22:22.363Z",
+  "generatedAt": "2026-12-24T11:20:45.431Z",
   "references": [
     {
       "key": "abramowitz_stegun_1964",
@@ -919,6 +919,12 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Space/CrossProduct.lean#L54"
         },
         {
+          "file": "PhyslibAlpha/SpaceAndTime/Space/Cylindrical.lean",
+          "line": 49,
+          "subfolder": "PhyslibAlpha/SpaceAndTime",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Space/Cylindrical.lean#L49"
+        },
+        {
           "file": "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Curl.lean",
           "line": 42,
           "subfolder": "PhyslibAlpha/SpaceAndTime",
@@ -929,9 +935,15 @@
           "line": 37,
           "subfolder": "PhyslibAlpha/SpaceAndTime",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Space/Derivatives/Div.lean#L37"
+        },
+        {
+          "file": "PhyslibAlpha/Thermodynamics/Temperature/OfEnergy.lean",
+          "line": 44,
+          "subfolder": "PhyslibAlpha/Thermodynamics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Thermodynamics/Temperature/OfEnergy.lean#L44"
         }
       ],
-      "count": 7
+      "count": 9
     },
     {
       "key": "berry1984",
@@ -1588,13 +1600,31 @@
       "url": null,
       "citations": [
         {
+          "file": "PhyslibAlpha/KineticTheory/Maxwellian/Entropy.lean",
+          "line": 65,
+          "subfolder": "PhyslibAlpha/KineticTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/Maxwellian/Entropy.lean#L65"
+        },
+        {
           "file": "PhyslibAlpha/KineticTheory/Maxwellian/SpeedMoments.lean",
           "line": 45,
           "subfolder": "PhyslibAlpha/KineticTheory",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/Maxwellian/SpeedMoments.lean#L45"
+        },
+        {
+          "file": "PhyslibAlpha/KineticTheory/VelocityDistribution/Entropy.lean",
+          "line": 41,
+          "subfolder": "PhyslibAlpha/KineticTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/VelocityDistribution/Entropy.lean#L41"
+        },
+        {
+          "file": "PhyslibAlpha/KineticTheory/VelocityDistribution/RelativeEntropy.lean",
+          "line": 48,
+          "subfolder": "PhyslibAlpha/KineticTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/VelocityDistribution/RelativeEntropy.lean#L48"
         }
       ],
-      "count": 1
+      "count": 4
     },
     {
       "key": "chen2017",
@@ -2276,6 +2306,12 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean#L38"
         },
         {
+          "file": "Physlib/ClassicalMechanics/PointParticle/Potential.lean",
+          "line": 46,
+          "subfolder": "Physlib/ClassicalMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/PointParticle/Potential.lean#L46"
+        },
+        {
           "file": "Physlib/ClassicalMechanics/Vibrations/LinearTriatomic/Basic.lean",
           "line": 66,
           "subfolder": "Physlib/ClassicalMechanics",
@@ -2294,7 +2330,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/NewtonianGravity.lean#L41"
         }
       ],
-      "count": 9
+      "count": 10
     },
     {
       "key": "goldstein_polarized_light",
@@ -2325,6 +2361,26 @@
       "count": 2
     },
     {
+      "key": "gupta_1998_lattice_qcd",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "gupta_1998_lattice_qcd",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/LatticeQFT/OpenSquareLattice/WilsonDirac.lean",
+          "line": 72,
+          "subfolder": "PhyslibAlpha/LatticeQFT",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/LatticeQFT/OpenSquareLattice/WilsonDirac.lean#L72"
+        }
+      ],
+      "count": 1
+    },
+    {
       "key": "gurnett_bhattacharjee_2017",
       "inBib": false,
       "type": null,
@@ -2337,9 +2393,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/ClassicalMechanics/ChargedParticle/Energy.lean",
-          "line": 55,
+          "line": 56,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/ChargedParticle/Energy.lean#L55"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/ChargedParticle/Energy.lean#L56"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/ChargedParticle/EquationOfMotion.lean",
@@ -2352,6 +2408,18 @@
           "line": 44,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/ChargedParticle/KineticEnergy.lean#L44"
+        },
+        {
+          "file": "PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential/Basic.lean",
+          "line": 49,
+          "subfolder": "PhyslibAlpha/Electromagnetism",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential/Basic.lean#L49"
+        },
+        {
+          "file": "PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential/Distribution.lean",
+          "line": 48,
+          "subfolder": "PhyslibAlpha/Electromagnetism",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential/Distribution.lean#L48"
         },
         {
           "file": "PhyslibAlpha/KineticTheory/Maxwellian/Basic.lean",
@@ -2390,7 +2458,41 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/VelocityDistribution/Moments.lean#L65"
         }
       ],
-      "count": 9
+      "count": 11
+    },
+    {
+      "key": "hall2000elementary",
+      "inBib": true,
+      "type": "misc",
+      "authors": [
+        "Brian C. Hall"
+      ],
+      "authorSortKey": "hall",
+      "title": "An Elementary Introduction to Groups and Representations",
+      "year": "2000",
+      "venue": "2000",
+      "url": "https://arxiv.org/abs/math-ph/0005032",
+      "citations": [
+        {
+          "file": "Physlib/Mathematics/ForMathlib/Exponential.lean",
+          "line": 50,
+          "subfolder": "Physlib/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/Exponential.lean#L50"
+        },
+        {
+          "file": "Physlib/Mathematics/ForMathlib/LieProductFormula.lean",
+          "line": 41,
+          "subfolder": "Physlib/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/LieProductFormula.lean#L41"
+        },
+        {
+          "file": "Physlib/Mathematics/ForMathlib/LinearLieAlgebra.lean",
+          "line": 39,
+          "subfolder": "Physlib/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/LinearLieAlgebra.lean#L39"
+        }
+      ],
+      "count": 3
     },
     {
       "key": "hall2013quantum",
@@ -2885,15 +2987,15 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/Special/ChargedParticle/Energy.lean",
-          "line": 43,
+          "line": 44,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Special/ChargedParticle/Energy.lean#L43"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Special/ChargedParticle/Energy.lean#L44"
         },
         {
           "file": "PhyslibAlpha/Relativity/Special/ChargedParticle/EquationOfMotion.lean",
-          "line": 58,
+          "line": 59,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Special/ChargedParticle/EquationOfMotion.lean#L58"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Special/ChargedParticle/EquationOfMotion.lean#L59"
         },
         {
           "file": "PhyslibAlpha/Relativity/Special/ChargedParticle/FourVelocity.lean",
@@ -3284,6 +3386,12 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Solution.lean#L79"
         },
         {
+          "file": "Physlib/ClassicalMechanics/PointParticle/Potential.lean",
+          "line": 44,
+          "subfolder": "Physlib/ClassicalMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/PointParticle/Potential.lean#L44"
+        },
+        {
           "file": "Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean",
           "line": 22,
           "subfolder": "Physlib/ClassicalMechanics",
@@ -3344,7 +3452,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/VariationalCalculus/Interval.lean#L32"
         }
       ],
-      "count": 35
+      "count": 36
     },
     {
       "key": "landau_statphys1",
@@ -4469,6 +4577,32 @@
         }
       ],
       "count": 1
+    },
+    {
+      "key": "nicholson_1983",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "nicholson_1983",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential/Basic.lean",
+          "line": 52,
+          "subfolder": "PhyslibAlpha/Electromagnetism",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential/Basic.lean#L52"
+        },
+        {
+          "file": "PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential/Distribution.lean",
+          "line": 51,
+          "subfolder": "PhyslibAlpha/Electromagnetism",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential/Distribution.lean#L51"
+        }
+      ],
+      "count": 2
     },
     {
       "key": "nielsen_chuang_qci",
@@ -5619,9 +5753,15 @@
           "line": 68,
           "subfolder": "PhyslibAlpha/LatticeQFT",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/LatticeQFT/OpenSquareLattice/Basic.lean#L68"
+        },
+        {
+          "file": "PhyslibAlpha/LatticeQFT/OpenSquareLattice/WilsonDirac.lean",
+          "line": 70,
+          "subfolder": "PhyslibAlpha/LatticeQFT",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/LatticeQFT/OpenSquareLattice/WilsonDirac.lean#L70"
         }
       ],
-      "count": 1
+      "count": 2
     },
     {
       "key": "tong_line_operators_sm",
