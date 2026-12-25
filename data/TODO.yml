@@ -18,7 +18,7 @@ Category:
   num: 4
   emoji: 🏛️
 - name: Optics
-  num: 0
+  num: 1
   emoji: 🔍
 - name: Particles
   num: 33
@@ -1007,6 +1007,17 @@ TODOItem:
   tag: 6612766343703462921
   content: "Find a way to free the environment `env` in `transverseTactics`.\n  This\
     \ leads to memory problems when using `transverseTactics` directly in loops.\n"
+- file: Physlib.Optics.Interface.Fresnel
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Interface/Fresnel.lean#L157
+  line: 157
+  isInformalDef: false
+  isInformalLemma: false
+  isSemiFormalResult: false
+  category: Optics
+  name: Physlib.Optics.Interface.Fresnel
+  tag: 15452866293788973564
+  content: "Connect the Fresnel amplitude coefficients and tangential continuity identities\n\
+    \  to Maxwell's equations across a planar dielectric boundary.\n"
 - file: Physlib.Particles.BeyondTheStandardModel.GeorgiGlashow.Basic
   githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/Particles/BeyondTheStandardModel/GeorgiGlashow/Basic.lean#L28
   line: 28
@@ -2798,4 +2809,4 @@ TODOItem:
 
     Formal statement: [DecidableEq d₂] (Λ : CPTPMap d d₂) : fidelity (Λ ρ) (Λ σ) ≥
     fidelity ρ σ'
-generatedAt: '2026-12-24T08:15:34Z'
+generatedAt: '2026-12-25T08:32:53Z'
