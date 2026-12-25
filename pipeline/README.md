@@ -8,8 +8,12 @@ generators on a schedule and save what they make to the repository's **`data` br
 it into the site (`scripts/refresh-data.sh`); run `pnpm refresh-data` to do the same locally.
 
 - `data/` here holds the **hand-written content**: `APIs.yml`, `Downstream.yml`,
-  `Maintainers.yml`, `News.yml`, `Sponsor.md` and `Sponsors.yml`. Edit these; the site takes
-  them in on its next build.
+  `Maintainers.yml`, `News.yml`, `Sponsor.md` and `Sponsors.yml`, and the project plans in
+  `projects/`. Edit these; the site takes them in on its next build. To bring in the project
+  plans alone, run `node scripts/import-projects.mjs`. To draw any plans on one timeline, as
+  an SVG for a document or a slide, run `node scripts/project-timeline.mjs [--work | --people]
+  [--width 900] [--out timeline.svg] <plan.yaml or folder ...>`; `--work` adds a row for
+  each work package, and `--people` draws what each person works on instead.
 - `scripts/` holds the **generators**. Each reads a bare clone of physlib, which it keeps in
   `.cache/physlib.git` (ignored by git), and writes into `data/` or `public/` beside it.
 

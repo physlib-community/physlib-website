@@ -71,5 +71,5 @@ test("the real Sponsor.md keeps the anchors other pages link to", () => {
   assert.deepEqual(pitch.footnotes.map((n) => n.number), [1, 2, 3, 4, 5, 6]);
   assert.ok(pitch.footnotes.every((n) => n.text), "every footnote referred to has its text");
   const blocks = pitch.sections.flatMap((s) => splitBlocks(s.body)).filter((p) => p.block).map((p) => p.block);
-  assert.deepEqual(blocks, ["growth-charts", "downstream-cards"]);
+  assert.deepEqual(blocks, ["growth-charts", "downstream-cards", "project-plans"]);
 });

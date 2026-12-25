@@ -1,0 +1,187 @@
+# Project plan
+# One file holds the whole plan. Every other output is generated from it.
+# Months are counted from the start of the project: month 1 is the first month.
+# [NEEDED: ...] marks anything not settled yet.
+#
+# Agreed background (from the planning conversation, Dec 2026)
+#   Scope: everything people use to find, explore and learn from the library,
+#     such as dedicated search engines, websites and maps of the library.
+#     One of four strands: foundations, onboarding, maintenance, user tools.
+#     Tools for the people who run the library (CI, automatic checks, review
+#     tools) belong to maintenance.
+#   Current state: most existing tools, the website and search
+#     included, were built for how people used to work. People now work with AI
+#     tools, so the tools need to catch up with that. Physlib already
+#     has a website and dedicated search tools, which handle plain physics
+#     terms such as "Maxwell's equations".
+#   Approach: we don't yet know what physicists will use. So we start with
+#     small, cheap experiments, put them in front of physicists, and build on
+#     the ones they actually pick up.
+#   Directions for the work (not objectives). People can more easily:
+#     - see what is in the library
+#     - see what is planned for the library
+#     - reference the library in their own research
+#     - see connections between the library and the literature
+#   Ideas raised for experiments (not commitments):
+#     - Physlib out to the literature: an easier way to add references, still
+#       reviewed as usual, and a searchable catalogue of them. Something like
+#       this exists but could be better.
+#     - The literature into Physlib: put in a paper, get the matching parts.
+#   Left out: what is and isn't accepted into the library.
+
+project:
+  title: "Physlib user tools"
+  aim: "Find out what people find hard to do with Physlib, and build shared tools that make it easier, including through AI."
+  why: "Good tools make it easier for people to use Physlib and take part, and open up ways of working that weren't possible before."
+  headline: "At least three shared tools, each used by 100 people a month"
+  start: "month 1"
+  duration_months: 36
+
+# Who does the work. `share` is the part of a full-time post each person gives to this
+# project. The same six people work across the four project plans, so a person's shares
+# add up to 1 over all four.
+# Each work package lists the `people` on it, and each deliverable says `who` is
+# responsible for it.
+team:
+  - role: "Lean engineer 1"
+    share: 0.75
+    does: "Leads the work, runs the experiments and builds the tools"
+  - role: "Team leader"
+    share: 0.25
+    does: "Helps map what exists, agrees the user tools plan with the community, and writes the guide to the tools"
+
+# What the project costs, in US dollars. Only the inputs go here, and the totals are worked
+# out from them. `post` is one full-time post for the length of the project, and is
+# multiplied by the shares in `team`.
+budget:
+  post: { low: 200000, high: 300000 }
+
+objectives:
+  - id: O1
+    statement: "People who use Physlib have shared tools that many of them rely on."
+    indicator: "Number of shared tools built by this project that at least 100 people a month use."
+    baseline: "0, because the project has not built any tools yet."
+    target: "At least three by month 36, each used by at least 100 people a month."
+    verification: "A public page showing how many people use each tool every month."
+  - id: O2
+    statement: "More people use Physlib as a default source of physics knowledge."
+    indicator: "Number of papers, blog posts and other resources that cite or link to Physlib."
+    baseline: "Not counted yet, as the first count is made on day one."
+    target: "Triple the day-one number by month 36."
+    verification: "A public list of every paper, post and resource that cites or links to Physlib, kept up to date, which anyone can count."
+
+work_packages:
+  - id: WP1
+    title: "Map what users need"
+    short_title: "Map needs"   # for charts, where the full title does not fit
+    lead: "Lean engineer 1"
+    people: ["Lean engineer 1", "Team leader"]
+    start_month: 1
+    duration_months: 6
+    serves: [O1]
+    summary: "Listing the tools people could use to find, explore and cite the library, such as search engines, websites and maps of the library, to find out which would help them most."
+    deliverables:
+      - id: D1.1
+        title: "List of possible tools"
+        who: "Lean engineer 1"
+        what: "A list of tools that might help people who use Physlib."
+        type: report
+        serves: [O1]
+        test: "The list is public, and each item says who it would help and why."
+
+  - id: WP2
+    title: "Experiments and plan"
+    lead: "Lean engineer 1"
+    people: ["Lean engineer 1", "Team leader"]
+    starts_after: WP1
+    duration_months: 12
+    serves: [O1]
+    summary: "Running about six small-scale experiments with physicists, to see which tools they use and turn the findings into a long-term plan."
+    deliverables:
+      - id: D2.1
+        title: "Experiment reports"
+        who: "Lean engineer 1"
+        what: "A short public report on each of about six experiments."
+        type: report
+        serves: [O1]
+        test: "Every experiment has a public report saying what was tried, who used it and whether it worked."
+      - id: D2.2
+        title: "User tools plan"
+        who: "Team leader"
+        what: "A long-term plan for Physlib's user tools, based on the experiments."
+        type: report
+        serves: [O1]
+        test: "Each part of the plan points to an experiment showing people used it, or explains what didn't work, why, and what was changed as a result."
+
+  - id: WP3
+    title: "Build the tools"
+    lead: "Lean engineer 1"
+    people: ["Lean engineer 1", "Team leader"]
+    starts_after: M2
+    duration_months: 18
+    serves: [O1, O2]
+    summary: "Building the tools that the experiments showed people will use, to make Physlib easier to find, explore and cite."
+    deliverables:
+      - id: D3.1
+        title: "First tool"
+        who: "Lean engineer 1"
+        what: "The first tool from the plan, built and open to everyone."
+        type: software
+        serves: [O1, O2]
+        test: "The tool is live, and at least 100 people a month use it."
+      - id: D3.2
+        title: "Three tools in use"
+        who: "Lean engineer 1"
+        what: "At least three shared tools from the plan, counting the first, built and open to everyone."
+        type: software
+        serves: [O1, O2]
+        test: "At least three tools are live, and at least 100 people a month use each one."
+      - id: D3.3
+        title: "Guide to the tools"
+        who: "Team leader"
+        what: "A document describing all of Physlib's user tools."
+        type: report
+        serves: [O1]
+        test: "The document is public, and lists every tool, what it does and who maintains it."
+
+milestones:
+  - id: M1
+    title: "Mapping done"
+    month: 6
+    requires: [D1.1]
+    shows_progress_on: []   # comes before anything is built; M3 is the first check on O1 and O2
+    test: "The list of possible tools is public, and each item says who it would help and why."
+    decision: "Pass: choose about six experiments from the list, starting with the items that would help the most people. Fail: start the experiments on the items already listed, and finish the list alongside them."
+  - id: M2
+    title: "Plan discussed by the community"
+    month: 18
+    requires: [D2.1, D2.2]
+    shows_progress_on: []   # comes before anything is built; M3 is the first check on O1 and O2
+    test: "The user tools plan is written and the community has discussed it."
+    decision: "Pass: start the build. Fail: revise the plan once, using what the community said, then build only the parts people agree on."
+  - id: M3
+    title: "First tool in use"
+    month: 27
+    requires: [D3.1]
+    shows_progress_on: [O1, O2]
+    test: "The first tool is live and at least 100 people a month use it. The number of papers, posts and resources that cite or link to Physlib is up 50% on day one."
+    decision: "Pass: build at least two more tools from the plan. Fail on use: ask the people who tried the tool what stopped them using it, and fix that before building the next one. Fail on citations: ask physicists what stops them citing Physlib, and build the tools that would help with that next."
+  - id: M4
+    title: "Three tools in use"
+    month: 36
+    requires: [D3.2, D3.3]
+    shows_progress_on: [O1, O2]
+    test: "At least three shared tools are live, each used by at least 100 people a month and listed in the guide to the tools. Three times as many papers, posts and resources cite or link to Physlib as on day one."
+    decision: "Pass: hand the tools to the maintainers named in the guide to the tools. Fail: publish how many people use each tool and the number of citations reached, keep the tools people use running, and close the ones they do not."
+
+assumptions:
+  - id: A1
+    statement: "Lean engineer 1 is hired and in post from day one."
+    applies_to: [WP1, WP2, WP3]
+    if_false: "There is nobody to lead the work, so the project can't start."
+    fallback: "The whole project starts later: month 1 is the month Lean engineer 1 starts, and the rest of the plan moves with it."
+  - id: A2
+    statement: "The network of physicists who know and support Physlib will try the experiments and give feedback."
+    applies_to: [WP2]
+    if_false: "There is too little feedback to tell which experiments work."
+    fallback: "Judge the experiments on real usage instead, such as user counts and page views."

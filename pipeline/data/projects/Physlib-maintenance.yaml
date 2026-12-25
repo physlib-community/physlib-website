@@ -1,0 +1,168 @@
+# Project plan
+# One file holds the whole plan. Every other output (grant tables, timeline,
+# logic map, progress reports) is generated from it, so edit this file, not
+# the outputs.
+#
+# Months are counted from the start of the project: month 1 is the first month.
+# Write [NEEDED: what is missing] wherever an answer isn't settled yet.
+# A "test" is something a person outside the project could check. Write it
+# as plain text, or as given / when / then when there is a setup and a trigger.
+
+project:
+  title: "Physlib maintenance"
+  aim: "Give Physlib a sustainable future by making sure every contribution gets a timely review, and by building the infrastructure that maintaining the library depends on."
+  why: "People can only trust and use a library that works and has been checked by someone who understands the physics."
+  headline: "Three times as many contributions, with 90% of reviews still done within 3 days"
+  start: "month 1"
+  duration_months: 36
+
+# Who does the work. `share` is the part of a full-time post each person gives to this
+# project. The same six people work across the four project plans, so a person's shares
+# add up to 1 over all four.
+# Each work package lists the `people` on it, and each deliverable says `who` is
+# responsible for it.
+team:
+  - role: "Team leader"
+    share: 0.25
+    does: "Leads the paid reviewing, and reviews"
+  - role: "Physics expert 1"
+    share: 0.5
+    does: "Reviews contributions"
+  - role: "Physics expert 2"
+    share: 0.5
+    does: "Reviews contributions"
+  - role: "Lean engineer 1"
+    share: 0.25
+    does: "Reviews contributions"
+  - role: "Lean engineer 2"
+    share: 0.75
+    does: "Builds the maintenance infrastructure (automatic checks and review tools) for half of their time, and reviews for a quarter"
+
+# What the project costs, in US dollars. Only the inputs go here, and the totals are worked
+# out from them. `post` is one full-time post for the length of the project, and is
+# multiplied by the shares in `team`.
+budget:
+  post: { low: 200000, high: 300000 }
+
+# What you want to change. You are on the hook for these.
+objectives:
+  - id: O1
+    statement: "During the project, every contribution to Physlib gets a timely review."
+    indicator: "Review turnaround: time from each point where the author marks a change ready for review to the next reviewer response"
+    baseline: "About 3 days per round, with about 320 contributions a month"
+    # The change is scale: keep ~3 days while the number of contributions grows.
+    target: "Within 3 days for 90% of review rounds, while handling up to 1,000 contributions a month, by month 30. A round runs from the author marking a change ready for review to the next reviewer response. Month 30 is before the trial in the second objective starts."
+    verification: "Public GitHub pull-request history for Physlib; a round starts when the 'awaiting-author' label is removed"
+  - id: O2
+    statement: "By the end of the project, the tools and systems are in place for timely review to continue after the project ends."
+    indicator: "Review turnaround, measured as in the first objective, once paid reviewers step back from routine reviewing"
+    baseline: "About 3 days per round, with about 320 contributions a month"
+    target: "Within 5 days for 90% of review rounds, with paid reviewers acting only as backup. This is measured during a trial in the last six months of the project (months 31-36), which starts no later than month 33. Paid reviewers step in only for reviews past 5 days."
+    verification: "Public GitHub pull-request history for Physlib, as in the first objective"
+
+# What you will do and make. This is where the time and money go.
+work_packages:
+  - id: WP1
+    title: "Paid reviews"
+    lead: "Team leader"
+    people: ["Team leader", "Physics expert 1", "Physics expert 2", "Lean engineer 1", "Lean engineer 2"]
+    start_month: 1
+    duration_months: 36     # paid reviewers are employed for the full project
+    serves: [O1]
+    summary: "Paying five people to review contributions for part of their time, to make sure every contribution gets a timely review. The team leader leads them, and together their time adds up to 1.75 full-time posts for all 36 months. They are a mix of people already involved with Physlib and new hires. During the trial (months 31-36) they step back from routine reviewing. They step in only if a review goes past 5 days, and use their spare capacity to fix any issues that arise."
+    deliverables:
+      - id: D1.1
+        title: "Six-monthly review reports"
+        who: "Team leader"
+        what: "A review report every six months (months 6, 12, 18, 24, 30 and 36), showing review rounds completed and turnaround times, taken from the public GitHub history"
+        type: "report"
+        serves: [O1]
+        test: "Six reports published, one at each of months 6, 12, 18, 24, 30 and 36, each giving rounds completed and turnaround times from GitHub data, on the Physlib website"
+  - id: WP2
+    title: "Maintenance infrastructure: automatic checks"
+    short_title: "Automatic checks"   # for charts, where the full title does not fit
+    lead: "Lean engineer 2"
+    people: ["Lean engineer 2"]
+    start_month: 1          # assumes Lean engineer 2 is in post by month 1 (see A1)
+    duration_months: 36
+    serves: [O1, O2]
+    summary: "Building scripts that check the quality of contributions automatically, to take some of the burden off the reviewers. They run in Physlib's CI (continuous integration), the system that tests each change to the library."
+    deliverables:
+      - id: D2.1
+        title: "Report on which automatic checks to build"
+        who: "Lean engineer 2"
+        what: "A report working out which automatic checks and scripts would be best to build for Physlib"
+        type: "report"
+        serves: [O1, O2]
+        test: "A published, ranked list of automatic checks, each with an estimate of how much reviewer time it would save"
+      - id: D2.2
+        title: "Top five automatic checks"
+        who: "Lean engineer 2"
+        what: "The top five checks from the report's ranked list, built and running in Physlib's CI"
+        type: "software"
+        serves: [O1, O2]
+        test: "The top five checks from the report run automatically on every contribution, visible in the public CI results on GitHub"
+  - id: WP3
+    title: "Maintenance infrastructure: review tools"
+    short_title: "Review tools"
+    lead: "Lean engineer 2"
+    people: ["Lean engineer 2"]
+    start_month: 1          # assumes Lean engineer 2 is in post by month 1 (see A1)
+    duration_months: 36
+    serves: [O1, O2]
+    summary: "Building tools to coordinate reviews, such as automatic reviewer assignment and a public dashboard, to make it clear what needs reviewing and by whom."
+    deliverables:
+      - id: D3.1
+        title: "Automatic reviewer assignment"
+        who: "Lean engineer 2"
+        what: "A system that gives each contribution a named reviewer when it is marked ready for review"
+        type: "software"
+        serves: [O1, O2]
+        test: "Every contribution marked ready for review gets a named reviewer automatically within a couple of minutes, visible in the GitHub history. A contribution is marked ready when its awaiting-author label is removed."
+      - id: D3.2
+        title: "Review-time dashboard"
+        who: "Lean engineer 2"
+        what: "A public dashboard showing what needs reviewing, what area each contribution involves, and review turnaround figures, updated daily from the GitHub history. It feeds the six-monthly review reports."
+        type: "software"
+        serves: [O1, O2]
+        test: "A public page, updated daily, shows turnaround for every review round, what needs reviewing, and what area each contribution involves"
+
+# Checkpoints on the whole project, placed at a month counted from the start.
+# A milestone test is an integration test; a deliverable's test is a unit test.
+milestones:
+  - id: M1
+    title: "Report on checks done"
+    month: 6
+    requires: [D2.1]
+    shows_progress_on: [O1, O2]
+    test: "The report on automatic checks is published and the maintainers agree on the five checks to build. The first six-monthly review report shows 90% of review rounds within 3 days."
+    decision: "Pass: build the five checks (D2.2). Fail: analyse why and agree a concrete fix within 2 months (by month 8), signed off by the team leader."
+  - id: M2
+    title: "First three checks running"
+    month: 18
+    requires: [D3.1]
+    shows_progress_on: [O1, O2]
+    test: "Three of the five automatic checks and reviewer assignment are running on every contribution. The month 18 review report shows 90% of review rounds within 3 days."
+    decision: "Pass: build the last two checks and the dashboard. Fail on the tools: Lean engineer 2 finishes these before starting anything else on this project, and the dashboard waits until they are running. Fail on review times: review the contributions that other work depends on first, and ask the reviewers trained by the onboarding project to take on more."
+  - id: M3
+    title: "Ready for trial"
+    month: 30
+    requires: [D2.2, D3.1, D3.2]
+    shows_progress_on: [O1]
+    test: "90% of review rounds are reviewed within 3 days at up to 1,000 contributions a month. The five automatic checks, automatic reviewer assignment and the dashboard are all running."
+    decision: "Pass: wind down paid review and start the trial. Fail: paid reviewers keep covering the review burden while whatever is missing is got up and running, then wind down paid review as soon as possible. The trial must start by month 33 at the latest (at least three months of trial)."
+  - id: M4
+    title: "Trial result"
+    month: 36
+    requires: [D1.1, D3.2]        # [NEEDED: confirm D3.2]
+    shows_progress_on: [O2]
+    test: "During the trial, 90% of review rounds were reviewed within 5 days, with paid reviewers acting only as backup."
+    decision: "Pass: reviewing continues with volunteers and the tools, without paid reviewers. Fail: keep the checks, reviewer assignment and dashboard running, and publish where the trial fell short and why. Maintainers and volunteers review the contributions that other work depends on first, and the reviewers trained by the onboarding project are asked to cover more. Further funding is sought only for the part-time reviewing that is still missing."
+
+# What has to stay true for the plan to work.
+assumptions:
+  - id: A1
+    statement: "The five people who share the reviewing are in post by month 1, including Lean engineer 2, who builds the automatic checks and tools."
+    applies_to: [WP1, WP2, WP3]
+    if_false: "Review capacity is short at the start, and work on the automatic checks starts late, putting the month 6 report on them at risk."
+    fallback: "Reviewers already involved with Physlib take on extra hours until the others start. If Lean engineer 2 starts late, the month 6 milestone moves back by the length of the delay."

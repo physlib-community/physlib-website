@@ -5,11 +5,13 @@ import Guide from "../../ui/Guide.jsx";
 import { Note } from "../../ui/prose.jsx";
 import GrowthCharts from "./GrowthCharts.jsx";
 import DownstreamProjects from "./DownstreamProjects.jsx";
+import ProjectPlans from "./ProjectPlans.jsx";
 import { site, to } from "../../site/site.js";
 import { parseSponsorPitch, splitBlocks, localiseLinks } from "./sponsorPitch.js";
 import text from "../../data/Sponsor.md?raw";
 import growth from "../../data/Growth.json";
 import downstream from "../../data/Downstream.json";
+import projects from "../../data/Projects.json";
 import "./sponsor.css";
 
 const external = { target: "_blank", rel: "noopener noreferrer" };
@@ -19,6 +21,7 @@ const pitch = parseSponsorPitch(text);
 const blocks = {
   "growth-charts": <GrowthCharts growth={growth} />,
   "downstream-cards": <DownstreamProjects groups={downstream} />,
+  "project-plans": <ProjectPlans plans={projects} />,
 };
 
 // Ids a section's heading used to have, kept as anchors so old links still land on it.

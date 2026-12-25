@@ -45,3 +45,6 @@ console.log(`Wrote ${areas.length} areas to src/data/Areas.json`);
 
 // TODO tags are 64-bit numbers, which JSON rounds. Keep the exact tags beside TODO.json.
 await import("./import-todo-tags.mjs");
+
+// The project plans on the Project Priorities page.
+await import("./import-projects.mjs");
