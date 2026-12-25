@@ -1,7 +1,7 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "generatedAt": "2026-12-24T11:20:45.431Z",
+  "generatedAt": "2026-12-25T11:27:50.732Z",
   "references": [
     {
       "key": "abramowitz_stegun_1964",
@@ -1137,9 +1137,9 @@
       "citations": [
         {
           "file": "Physlib/Optics/Interface/Fresnel.lean",
-          "line": 53,
+          "line": 70,
           "subfolder": "Physlib/Optics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Interface/Fresnel.lean#L53"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Interface/Fresnel.lean#L70"
         },
         {
           "file": "Physlib/Optics/Polarization/Basic.lean",
@@ -1148,13 +1148,19 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Basic.lean#L51"
         },
         {
+          "file": "Physlib/Optics/Polarization/CoherencyMatrix.lean",
+          "line": 44,
+          "subfolder": "Physlib/Optics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/CoherencyMatrix.lean#L44"
+        },
+        {
           "file": "Physlib/Optics/Polarization/Jones.lean",
           "line": 47,
           "subfolder": "Physlib/Optics",
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Jones.lean#L47"
         }
       ],
-      "count": 3
+      "count": 4
     },
     {
       "key": "caldirola_1941",
@@ -2352,13 +2358,19 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Basic.lean#L52"
         },
         {
+          "file": "Physlib/Optics/Polarization/CoherencyMatrix.lean",
+          "line": 45,
+          "subfolder": "Physlib/Optics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/CoherencyMatrix.lean#L45"
+        },
+        {
           "file": "Physlib/Optics/Polarization/Jones.lean",
           "line": 48,
           "subfolder": "Physlib/Optics",
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Jones.lean#L48"
         }
       ],
-      "count": 2
+      "count": 3
     },
     {
       "key": "gupta_1998_lattice_qcd",
