@@ -3,7 +3,7 @@
 
 // The order the projects are shown in, which is that of the areas in Sponsor.md's "What
 // holds Physlib back". A plan not named here comes after these.
-const order = ["physlib-foundations", "physlib-onboarding", "physlib-reviews", "physlib-infrastructure"];
+const order = ["physlib-foundations", "physlib-onboarding", "physlib-maintenance", "physlib-user-tools"];
 const place = (plan) => (order.includes(plan.slug) ? order.indexOf(plan.slug) : order.length);
 export const inOrder = (plans) => [...plans].sort((a, b) => place(a) - place(b));
 

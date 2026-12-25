@@ -3,8 +3,8 @@
     "slug": "physlib-foundations",
     "project": {
       "title": "Physlib foundations",
-      "aim": "The core theories of modern physics, from colliders to gravity, sit in one connected, reusable formal library.",
-      "why": "Without shared foundations, everyone who checks physics by computer starts from scratch, and their results don't fit together.",
+      "aim": "Work out how the physics in textbooks and papers is best written in Lean, and build the definitions and theorems that new results need.",
+      "why": "With foundations they can trust, people can go straight to new results instead of starting from scratch.",
       "headline": "Reviewed maps of 75% of the topics in a physics degree, and 60% of the missing foundations built",
       "start": "Month 1",
       "duration_months": 36
@@ -346,25 +346,40 @@
     ]
   },
   {
-    "slug": "physlib-infrastructure",
+    "slug": "physlib-maintenance",
     "project": {
-      "title": "Physlib infrastructure",
-      "aim": "Physicists can find, learn from and cite Physlib through the tools they already use, including AI.",
-      "why": "Physics that has been checked is only useful if people can find it, understand it and cite it.",
-      "headline": "Triple the papers, posts and resources citing Physlib",
+      "title": "Physlib maintenance",
+      "aim": "Give Physlib a sustainable future by making sure every contribution gets a timely review, and by building the infrastructure that maintaining the library depends on.",
+      "why": "People can only trust and use a library that works and has been checked by someone who understands the physics.",
+      "headline": "Three times as many contributions, with 90% of reviews still done within 3 days",
       "start": "month 1",
       "duration_months": 36
     },
     "team": [
       {
-        "role": "Lean engineer 1",
-        "share": 0.75,
-        "does": "Leads the work, runs the experiments and builds the tools"
-      },
-      {
         "role": "Team leader",
         "share": 0.25,
-        "does": "Helps map what exists, agrees the infrastructure plan with the community, and writes the landscape document"
+        "does": "Leads the paid reviewing, and reviews"
+      },
+      {
+        "role": "Physics expert 1",
+        "share": 0.5,
+        "does": "Reviews contributions"
+      },
+      {
+        "role": "Physics expert 2",
+        "share": 0.5,
+        "does": "Reviews contributions"
+      },
+      {
+        "role": "Lean engineer 1",
+        "share": 0.25,
+        "does": "Reviews contributions"
+      },
+      {
+        "role": "Lean engineer 2",
+        "share": 0.75,
+        "does": "Builds the maintenance infrastructure (automatic checks and review tools) for half of their time, and reviews for a quarter"
       }
     ],
     "budget": {
@@ -376,129 +391,134 @@
     "objectives": [
       {
         "id": "O1",
-        "statement": "More people use Physlib as a default source of physics knowledge.",
-        "indicator": "Number of papers, blog posts and other resources that cite or link to Physlib.",
-        "baseline": "Not counted yet, as the first count is made on day one.",
-        "target": "Triple the day-one number by month 36.",
-        "verification": "A public list of every paper, post and resource that cites or links to Physlib, kept up to date, which anyone can count."
+        "statement": "During the project, every contribution to Physlib gets a timely review.",
+        "indicator": "Review turnaround: time from each point where the author marks a change ready for review to the next reviewer response",
+        "baseline": "About 3 days per round, with about 320 contributions a month",
+        "target": "Within 3 days for 90% of review rounds, while handling up to 1,000 contributions a month, by month 30. A round runs from the author marking a change ready for review to the next reviewer response. Month 30 is before the trial in the second objective starts.",
+        "verification": "Public GitHub pull-request history for Physlib; a round starts when the 'awaiting-author' label is removed"
+      },
+      {
+        "id": "O2",
+        "statement": "By the end of the project, the tools and systems are in place for timely review to continue after the project ends.",
+        "indicator": "Review turnaround, measured as in the first objective, once paid reviewers step back from routine reviewing",
+        "baseline": "About 3 days per round, with about 320 contributions a month",
+        "target": "Within 5 days for 90% of review rounds, with paid reviewers acting only as backup. This is measured during a trial in the last six months of the project (months 31-36), which starts no later than month 33. Paid reviewers step in only for reviews past 5 days.",
+        "verification": "Public GitHub pull-request history for Physlib, as in the first objective"
       }
     ],
     "work_packages": [
       {
         "id": "WP1",
-        "title": "Map the infrastructure areas",
-        "short_title": "Map areas",
-        "lead": "Lean engineer 1",
+        "title": "Paid reviews",
+        "lead": "Team leader",
         "people": [
+          "Team leader",
+          "Physics expert 1",
+          "Physics expert 2",
           "Lean engineer 1",
-          "Team leader"
+          "Lean engineer 2"
         ],
         "start_month": 1,
-        "duration_months": 6,
+        "duration_months": 36,
         "serves": [
           "O1"
         ],
-        "summary": "Listing the tools people could use to find, explore and learn from the library, such as search engines, websites and maps of the library, to find out which would help them most.",
+        "summary": "Paying five people to review contributions for part of their time, to make sure every contribution gets a timely review. The team leader leads them, and together their time adds up to 1.75 full-time posts for all 36 months. They are a mix of people already involved with Physlib and new hires. During the trial (months 31-36) they step back from routine reviewing. They step in only if a review goes past 5 days, and use their spare capacity to fix any issues that arise.",
         "deliverables": [
           {
             "id": "D1.1",
-            "title": "Infrastructure list",
-            "who": "Lean engineer 1",
-            "what": "A list of infrastructure that might be relevant to Physlib.",
+            "title": "Six-monthly review reports",
+            "who": "Team leader",
+            "what": "A review report every six months (months 6, 12, 18, 24, 30 and 36), showing review rounds completed and turnaround times, taken from the public GitHub history",
             "type": "report",
             "serves": [
               "O1"
             ],
-            "test": "The list is public, and each item says who it would help and why."
+            "test": "Six reports published, one at each of months 6, 12, 18, 24, 30 and 36, each giving rounds completed and turnaround times from GitHub data, on the Physlib website"
           }
         ]
       },
       {
         "id": "WP2",
-        "title": "Experiments and plan",
-        "lead": "Lean engineer 1",
+        "title": "Maintenance infrastructure: automatic checks",
+        "short_title": "Automatic checks",
+        "lead": "Lean engineer 2",
         "people": [
-          "Lean engineer 1",
-          "Team leader"
+          "Lean engineer 2"
         ],
-        "starts_after": "WP1",
-        "duration_months": 12,
+        "start_month": 1,
+        "duration_months": 36,
         "serves": [
-          "O1"
+          "O1",
+          "O2"
         ],
-        "summary": "Running about six small-scale experiments with physicists, to see which tools they use and turn the findings into a long-term plan.",
+        "summary": "Building scripts that check the quality of contributions automatically, to take some of the burden off the reviewers. They run in Physlib's CI (continuous integration), the system that tests each change to the library.",
         "deliverables": [
           {
             "id": "D2.1",
-            "title": "Experiment reports",
-            "who": "Lean engineer 1",
-            "what": "A short public report on each of about six experiments.",
+            "title": "Report on which automatic checks to build",
+            "who": "Lean engineer 2",
+            "what": "A report working out which automatic checks and scripts would be best to build for Physlib",
             "type": "report",
             "serves": [
-              "O1"
+              "O1",
+              "O2"
             ],
-            "test": "Every experiment has a public report saying what was tried, who used it and whether it worked."
+            "test": "A published, ranked list of automatic checks, each with an estimate of how much reviewer time it would save"
           },
           {
             "id": "D2.2",
-            "title": "Infrastructure plan",
-            "who": "Team leader",
-            "what": "A long-term infrastructure plan for Physlib, based on the experiments.",
-            "type": "report",
+            "title": "Top five automatic checks",
+            "who": "Lean engineer 2",
+            "what": "The top five checks from the report's ranked list, built and running in Physlib's CI",
+            "type": "software",
             "serves": [
-              "O1"
+              "O1",
+              "O2"
             ],
-            "test": "Each part of the plan points to an experiment showing people used it, or explains what didn't work, why, and what was changed as a result."
+            "test": "The top five checks from the report run automatically on every contribution, visible in the public CI results on GitHub"
           }
         ]
       },
       {
         "id": "WP3",
-        "title": "Build the infrastructure",
-        "lead": "Lean engineer 1",
+        "title": "Maintenance infrastructure: review tools",
+        "short_title": "Review tools",
+        "lead": "Lean engineer 2",
         "people": [
-          "Lean engineer 1",
-          "Team leader"
+          "Lean engineer 2"
         ],
-        "starts_after": "M2",
-        "duration_months": 18,
+        "start_month": 1,
+        "duration_months": 36,
         "serves": [
-          "O1"
+          "O1",
+          "O2"
         ],
-        "summary": "Building the tools that the experiments showed people will use, to make Physlib easier to find, learn from and cite.",
+        "summary": "Building tools to coordinate reviews, such as automatic reviewer assignment and a public dashboard, to make it clear what needs reviewing and by whom.",
         "deliverables": [
           {
             "id": "D3.1",
-            "title": "First tool",
-            "who": "Lean engineer 1",
-            "what": "The first tool from the plan, built and open to everyone.",
+            "title": "Automatic reviewer assignment",
+            "who": "Lean engineer 2",
+            "what": "A system that gives each contribution a named reviewer when it is marked ready for review",
             "type": "software",
             "serves": [
-              "O1"
+              "O1",
+              "O2"
             ],
-            "test": "The tool is live, and at least 100 people a month use it."
+            "test": "Every contribution marked ready for review gets a named reviewer automatically within a couple of minutes, visible in the GitHub history. A contribution is marked ready when its awaiting-author label is removed."
           },
           {
             "id": "D3.2",
-            "title": "Infrastructure suite",
-            "who": "Lean engineer 1",
-            "what": "The infrastructure set out in the plan, built and running.",
+            "title": "Review-time dashboard",
+            "who": "Lean engineer 2",
+            "what": "A public dashboard showing what needs reviewing, what area each contribution involves, and review turnaround figures, updated daily from the GitHub history. It feeds the six-monthly review reports.",
             "type": "software",
             "serves": [
-              "O1"
+              "O1",
+              "O2"
             ],
-            "test": "Every part of the plan is live, and at least 100 people a month use each one."
-          },
-          {
-            "id": "D3.3",
-            "title": "Infrastructure landscape document",
-            "who": "Team leader",
-            "what": "A document describing Physlib's whole infrastructure landscape.",
-            "type": "report",
-            "serves": [
-              "O1"
-            ],
-            "test": "The document is public, and lists every tool, what it does and who maintains it."
+            "test": "A public page, updated daily, shows turnaround for every review round, what needs reviewing, and what area each contribution involves"
           }
         ]
       }
@@ -506,75 +526,73 @@
     "milestones": [
       {
         "id": "M1",
-        "title": "Mapping done",
+        "title": "Report on checks done",
         "month": 6,
         "requires": [
-          "D1.1"
+          "D2.1"
         ],
-        "shows_progress_on": [],
-        "test": "The infrastructure list is public, and each item says who it would help and why.",
-        "decision": "Pass: choose about six experiments from the list, starting with the items that would help the most people. Fail: start the experiments on the items already listed, and finish the list alongside them."
+        "shows_progress_on": [
+          "O1",
+          "O2"
+        ],
+        "test": "The report on automatic checks is published and the maintainers agree on the five checks to build. The first six-monthly review report shows 90% of review rounds within 3 days.",
+        "decision": "Pass: build the five checks (D2.2). Fail: analyse why and agree a concrete fix within 2 months (by month 8), signed off by the team leader."
       },
       {
         "id": "M2",
-        "title": "Plan discussed by the community",
+        "title": "First three checks running",
         "month": 18,
-        "requires": [
-          "D2.1",
-          "D2.2"
-        ],
-        "shows_progress_on": [],
-        "test": "The infrastructure plan is written and the community has discussed it.",
-        "decision": "Pass: start the build. Fail: revise the plan once, using what the community said, then build only the parts people agree on."
-      },
-      {
-        "id": "M3",
-        "title": "First tool in use",
-        "month": 27,
         "requires": [
           "D3.1"
         ],
         "shows_progress_on": [
-          "O1"
+          "O1",
+          "O2"
         ],
-        "test": "The first tool is live and at least 100 people a month use it. The number of papers, posts and resources that cite or link to Physlib is up 50% on day one.",
-        "decision": "Pass: build the rest of the plan. Fail: ask the physicists who tried the tool what stopped them using or citing Physlib, fix that first, and drop the parts of the plan that would not help with it."
+        "test": "Three of the five automatic checks and reviewer assignment are running on every contribution. The month 18 review report shows 90% of review rounds within 3 days.",
+        "decision": "Pass: build the last two checks and the dashboard. Fail on the tools: Lean engineer 2 finishes these before starting anything else on this project, and the dashboard waits until they are running. Fail on review times: review the contributions that other work depends on first, and ask the reviewers trained by the onboarding project to take on more."
       },
       {
-        "id": "M4",
-        "title": "Citations tripled",
-        "month": 36,
+        "id": "M3",
+        "title": "Ready for trial",
+        "month": 30,
         "requires": [
-          "D3.2",
-          "D3.3"
+          "D2.2",
+          "D3.1",
+          "D3.2"
         ],
         "shows_progress_on": [
           "O1"
         ],
-        "test": "Three times as many papers, posts and resources cite or link to Physlib as on day one, and every tool is live, in use and listed in the landscape document.",
-        "decision": "Pass: hand the tools to the maintainers named in the landscape document. Fail: publish the number reached and which tools brought in citations, keep those running, and close the ones people do not use."
+        "test": "90% of review rounds are reviewed within 3 days at up to 1,000 contributions a month. The five automatic checks, automatic reviewer assignment and the dashboard are all running.",
+        "decision": "Pass: wind down paid review and start the trial. Fail: paid reviewers keep covering the review burden while whatever is missing is got up and running, then wind down paid review as soon as possible. The trial must start by month 33 at the latest (at least three months of trial)."
+      },
+      {
+        "id": "M4",
+        "title": "Trial result",
+        "month": 36,
+        "requires": [
+          "D1.1",
+          "D3.2"
+        ],
+        "shows_progress_on": [
+          "O2"
+        ],
+        "test": "During the trial, 90% of review rounds were reviewed within 5 days, with paid reviewers acting only as backup.",
+        "decision": "Pass: reviewing continues with volunteers and the tools, without paid reviewers. Fail: keep the checks, reviewer assignment and dashboard running, and publish where the trial fell short and why. Maintainers and volunteers review the contributions that other work depends on first, and the reviewers trained by the onboarding project are asked to cover more. Further funding is sought only for the part-time reviewing that is still missing."
       }
     ],
     "assumptions": [
       {
         "id": "A1",
-        "statement": "Lean engineer 1 is hired and in post from day one.",
+        "statement": "The five people who share the reviewing are in post by month 1, including Lean engineer 2, who builds the automatic checks and tools.",
         "applies_to": [
           "WP1",
           "WP2",
           "WP3"
         ],
-        "if_false": "There is nobody to lead the work, so the project can't start.",
-        "fallback": "The whole project starts later: month 1 is the month Lean engineer 1 starts, and the rest of the plan moves with it."
-      },
-      {
-        "id": "A2",
-        "statement": "The network of physicists who know and support Physlib will try the experiments and give feedback.",
-        "applies_to": [
-          "WP2"
-        ],
-        "if_false": "There is too little feedback to tell which experiments work.",
-        "fallback": "Judge the experiments on real usage instead, such as user counts and page views."
+        "if_false": "Review capacity is short at the start, and work on the automatic checks starts late, putting the month 6 report on them at risk.",
+        "fallback": "Reviewers already involved with Physlib take on extra hours until the others start. If Lean engineer 2 starts late, the month 6 milestone moves back by the length of the delay."
       }
     ]
   },
@@ -582,8 +600,8 @@
     "slug": "physlib-onboarding",
     "project": {
       "title": "Physlib onboarding",
-      "aim": "Increase the number of capable contributors to Physlib who can both write high-quality code and review it.",
-      "why": "The library only grows as fast as the community around it.",
+      "aim": "Take people who are interested in Physlib, and give them the skills and confidence to contribute to it and review for it.",
+      "why": "The library only grows as fast as its community, and every other part of the work needs people who know how to contribute.",
       "headline": "Four times as many people able to review on their own, from fewer than 5 to at least 20",
       "start": "month 1",
       "duration_months": 36
@@ -869,40 +887,25 @@
     ]
   },
   {
-    "slug": "physlib-reviews",
+    "slug": "physlib-user-tools",
     "project": {
-      "title": "Physlib reviews",
-      "aim": "Give Physlib a sustainable future by making sure every contribution gets a timely review.",
-      "why": "A computer can check a proof, but only people can check that its definitions describe the real physics.",
-      "headline": "Three times as many contributions, with 90% of reviews still done within 3 days",
+      "title": "Physlib user tools",
+      "aim": "Find out what people find hard to do with Physlib, and build shared tools that make it easier, including through AI.",
+      "why": "Good tools make it easier for people to use Physlib and take part, and open up ways of working that weren't possible before.",
+      "headline": "At least three shared tools, each used by 100 people a month",
       "start": "month 1",
       "duration_months": 36
     },
     "team": [
       {
+        "role": "Lean engineer 1",
+        "share": 0.75,
+        "does": "Leads the work, runs the experiments and builds the tools"
+      },
+      {
         "role": "Team leader",
         "share": 0.25,
-        "does": "Leads the paid reviewing, and reviews"
-      },
-      {
-        "role": "Physics expert 1",
-        "share": 0.5,
-        "does": "Reviews contributions"
-      },
-      {
-        "role": "Physics expert 2",
-        "share": 0.5,
-        "does": "Reviews contributions"
-      },
-      {
-        "role": "Lean engineer 1",
-        "share": 0.25,
-        "does": "Reviews contributions"
-      },
-      {
-        "role": "Lean engineer 2",
-        "share": 0.75,
-        "does": "Builds the automatic checks and tools for half of their time, and reviews for a quarter"
+        "does": "Helps map what exists, agrees the user tools plan with the community, and writes the guide to the tools"
       }
     ],
     "budget": {
@@ -914,132 +917,140 @@
     "objectives": [
       {
         "id": "O1",
-        "statement": "During the project, every contribution to Physlib gets a timely review.",
-        "indicator": "Review turnaround: time from each point where the author marks a change ready for review to the next reviewer response",
-        "baseline": "About 3 days per round, with about 320 contributions a month",
-        "target": "Within 3 days for 90% of review rounds, while handling up to 1,000 contributions a month, by month 30. A round runs from the author marking a change ready for review to the next reviewer response. Month 30 is before the trial in the second objective starts.",
-        "verification": "Public GitHub pull-request history for Physlib; a round starts when the 'awaiting-author' label is removed"
+        "statement": "People who use Physlib have shared tools that many of them rely on.",
+        "indicator": "Number of shared tools built by this project that at least 100 people a month use.",
+        "baseline": "0, because the project has not built any tools yet.",
+        "target": "At least three by month 36, each used by at least 100 people a month.",
+        "verification": "A public page showing how many people use each tool every month."
       },
       {
         "id": "O2",
-        "statement": "By the end of the project, the tools and systems are in place for timely review to continue after the project ends.",
-        "indicator": "Review turnaround, measured as in the first objective, once paid reviewers step back from routine reviewing",
-        "baseline": "About 3 days per round, with about 320 contributions a month",
-        "target": "Within 5 days for 90% of review rounds, with paid reviewers acting only as backup. This is measured during a trial in the last six months of the project (months 31-36), which starts no later than month 33. Paid reviewers step in only for reviews past 5 days.",
-        "verification": "Public GitHub pull-request history for Physlib, as in the first objective"
+        "statement": "More people use Physlib as a default source of physics knowledge.",
+        "indicator": "Number of papers, blog posts and other resources that cite or link to Physlib.",
+        "baseline": "Not counted yet, as the first count is made on day one.",
+        "target": "Triple the day-one number by month 36.",
+        "verification": "A public list of every paper, post and resource that cites or links to Physlib, kept up to date, which anyone can count."
       }
     ],
     "work_packages": [
       {
         "id": "WP1",
-        "title": "Paid reviews",
-        "lead": "Team leader",
+        "title": "Map what users need",
+        "short_title": "Map needs",
+        "lead": "Lean engineer 1",
         "people": [
-          "Team leader",
-          "Physics expert 1",
-          "Physics expert 2",
           "Lean engineer 1",
-          "Lean engineer 2"
+          "Team leader"
         ],
         "start_month": 1,
-        "duration_months": 36,
+        "duration_months": 6,
         "serves": [
           "O1"
         ],
-        "summary": "Paying five people to review contributions for part of their time, to make sure every contribution gets a timely review. The team leader leads them, and together their time adds up to 1.75 full-time posts for all 36 months. They are a mix of people already involved with Physlib and new hires. During the trial (months 31-36) they step back from routine reviewing. They step in only if a review goes past 5 days, and use their spare capacity to fix any issues that arise.",
+        "summary": "Listing the tools people could use to find, explore and cite the library, such as search engines, websites and maps of the library, to find out which would help them most.",
         "deliverables": [
           {
             "id": "D1.1",
-            "title": "Six-monthly review reports",
-            "who": "Team leader",
-            "what": "A review report every six months (months 6, 12, 18, 24, 30 and 36), showing review rounds completed and turnaround times, taken from the public GitHub history",
+            "title": "List of possible tools",
+            "who": "Lean engineer 1",
+            "what": "A list of tools that might help people who use Physlib.",
             "type": "report",
             "serves": [
               "O1"
             ],
-            "test": "Six reports published, one at each of months 6, 12, 18, 24, 30 and 36, each giving rounds completed and turnaround times from GitHub data, on the Physlib website"
+            "test": "The list is public, and each item says who it would help and why."
           }
         ]
       },
       {
         "id": "WP2",
-        "title": "Automatic checks on contributions",
-        "lead": "Lean engineer 2",
+        "title": "Experiments and plan",
+        "lead": "Lean engineer 1",
         "people": [
-          "Lean engineer 2"
+          "Lean engineer 1",
+          "Team leader"
         ],
-        "start_month": 1,
-        "duration_months": 36,
+        "starts_after": "WP1",
+        "duration_months": 12,
         "serves": [
-          "O1",
-          "O2"
+          "O1"
         ],
-        "summary": "Building scripts that check the quality of contributions automatically, to take some of the burden off the reviewers. They run in Physlib's CI (continuous integration), the system that tests each change to the library.",
+        "summary": "Running about six small-scale experiments with physicists, to see which tools they use and turn the findings into a long-term plan.",
         "deliverables": [
           {
             "id": "D2.1",
-            "title": "Report on which automatic checks to build",
-            "who": "Lean engineer 2",
-            "what": "A report working out which automatic checks and scripts would be best to build for Physlib",
+            "title": "Experiment reports",
+            "who": "Lean engineer 1",
+            "what": "A short public report on each of about six experiments.",
             "type": "report",
             "serves": [
-              "O1",
-              "O2"
+              "O1"
             ],
-            "test": "A published, ranked list of automatic checks, each with an estimate of how much reviewer time it would save"
+            "test": "Every experiment has a public report saying what was tried, who used it and whether it worked."
           },
           {
             "id": "D2.2",
-            "title": "Top five automatic checks",
-            "who": "Lean engineer 2",
-            "what": "The top five checks from the report's ranked list, built and running in Physlib's CI",
-            "type": "software",
+            "title": "User tools plan",
+            "who": "Team leader",
+            "what": "A long-term plan for Physlib's user tools, based on the experiments.",
+            "type": "report",
             "serves": [
-              "O1",
-              "O2"
+              "O1"
             ],
-            "test": "The top five checks from the report run automatically on every contribution, visible in the public CI results on GitHub"
+            "test": "Each part of the plan points to an experiment showing people used it, or explains what didn't work, why, and what was changed as a result."
           }
         ]
       },
       {
         "id": "WP3",
-        "title": "Tools for coordinating reviews",
-        "lead": "Lean engineer 2",
+        "title": "Build the tools",
+        "lead": "Lean engineer 1",
         "people": [
-          "Lean engineer 2"
+          "Lean engineer 1",
+          "Team leader"
         ],
-        "start_month": 1,
-        "duration_months": 36,
+        "starts_after": "M2",
+        "duration_months": 18,
         "serves": [
           "O1",
           "O2"
         ],
-        "summary": "Building tools to coordinate reviews, such as automatic reviewer assignment and a public dashboard, to make it clear what needs reviewing and by whom.",
+        "summary": "Building the tools that the experiments showed people will use, to make Physlib easier to find, explore and cite.",
         "deliverables": [
           {
             "id": "D3.1",
-            "title": "Automatic reviewer assignment",
-            "who": "Lean engineer 2",
-            "what": "A system that gives each contribution a named reviewer when it is marked ready for review",
+            "title": "First tool",
+            "who": "Lean engineer 1",
+            "what": "The first tool from the plan, built and open to everyone.",
             "type": "software",
             "serves": [
               "O1",
               "O2"
             ],
-            "test": "Every contribution marked ready for review gets a named reviewer automatically within a couple of minutes, visible in the GitHub history. A contribution is marked ready when its awaiting-author label is removed."
+            "test": "The tool is live, and at least 100 people a month use it."
           },
           {
             "id": "D3.2",
-            "title": "Review-time dashboard",
-            "who": "Lean engineer 2",
-            "what": "A public dashboard showing what needs reviewing, what area each contribution involves, and review turnaround figures, updated daily from the GitHub history. It feeds the six-monthly review reports.",
+            "title": "Three tools in use",
+            "who": "Lean engineer 1",
+            "what": "At least three shared tools from the plan, counting the first, built and open to everyone.",
             "type": "software",
             "serves": [
               "O1",
               "O2"
             ],
-            "test": "A public page, updated daily, shows turnaround for every review round, what needs reviewing, and what area each contribution involves"
+            "test": "At least three tools are live, and at least 100 people a month use each one."
+          },
+          {
+            "id": "D3.3",
+            "title": "Guide to the tools",
+            "who": "Team leader",
+            "what": "A document describing all of Physlib's user tools.",
+            "type": "report",
+            "serves": [
+              "O1"
+            ],
+            "test": "The document is public, and lists every tool, what it does and who maintains it."
           }
         ]
       }
@@ -1047,22 +1058,31 @@
     "milestones": [
       {
         "id": "M1",
-        "title": "Report on checks done",
+        "title": "Mapping done",
         "month": 6,
         "requires": [
-          "D2.1"
+          "D1.1"
         ],
-        "shows_progress_on": [
-          "O1",
-          "O2"
-        ],
-        "test": "The report on automatic checks is published and the maintainers agree on the five checks to build. The first six-monthly review report shows 90% of review rounds within 3 days.",
-        "decision": "Pass: build the five checks (D2.2). Fail: analyse why and agree a concrete fix within 2 months (by month 8), signed off by the team leader."
+        "shows_progress_on": [],
+        "test": "The list of possible tools is public, and each item says who it would help and why.",
+        "decision": "Pass: choose about six experiments from the list, starting with the items that would help the most people. Fail: start the experiments on the items already listed, and finish the list alongside them."
       },
       {
         "id": "M2",
-        "title": "First three checks running",
+        "title": "Plan discussed by the community",
         "month": 18,
+        "requires": [
+          "D2.1",
+          "D2.2"
+        ],
+        "shows_progress_on": [],
+        "test": "The user tools plan is written and the community has discussed it.",
+        "decision": "Pass: start the build. Fail: revise the plan once, using what the community said, then build only the parts people agree on."
+      },
+      {
+        "id": "M3",
+        "title": "First tool in use",
+        "month": 27,
         "requires": [
           "D3.1"
         ],
@@ -1070,50 +1090,45 @@
           "O1",
           "O2"
         ],
-        "test": "Three of the five automatic checks and reviewer assignment are running on every contribution. The month 18 review report shows 90% of review rounds within 3 days.",
-        "decision": "Pass: build the last two checks and the dashboard. Fail on the tools: Lean engineer 2 finishes these before starting anything else on this project, and the dashboard waits until they are running. Fail on review times: review the contributions that other work depends on first, and ask the reviewers trained by the onboarding project to take on more."
-      },
-      {
-        "id": "M3",
-        "title": "Ready for trial",
-        "month": 30,
-        "requires": [
-          "D2.2",
-          "D3.1",
-          "D3.2"
-        ],
-        "shows_progress_on": [
-          "O1"
-        ],
-        "test": "90% of review rounds are reviewed within 3 days at up to 1,000 contributions a month. The five automatic checks, automatic reviewer assignment and the dashboard are all running.",
-        "decision": "Pass: wind down paid review and start the trial. Fail: paid reviewers keep covering the review burden while whatever is missing is got up and running, then wind down paid review as soon as possible. The trial must start by month 33 at the latest (at least three months of trial)."
+        "test": "The first tool is live and at least 100 people a month use it. The number of papers, posts and resources that cite or link to Physlib is up 50% on day one.",
+        "decision": "Pass: build at least two more tools from the plan. Fail on use: ask the people who tried the tool what stopped them using it, and fix that before building the next one. Fail on citations: ask physicists what stops them citing Physlib, and build the tools that would help with that next."
       },
       {
         "id": "M4",
-        "title": "Trial result",
+        "title": "Three tools in use",
         "month": 36,
         "requires": [
-          "D1.1",
-          "D3.2"
+          "D3.2",
+          "D3.3"
         ],
         "shows_progress_on": [
+          "O1",
           "O2"
         ],
-        "test": "During the trial, 90% of review rounds were reviewed within 5 days, with paid reviewers acting only as backup.",
-        "decision": "Pass: reviewing continues with volunteers and the tools, without paid reviewers. Fail: keep the checks, reviewer assignment and dashboard running, and publish where the trial fell short and why. Maintainers and volunteers review the contributions that other work depends on first, and the reviewers trained by the onboarding project are asked to cover more. Further funding is sought only for the part-time reviewing that is still missing."
+        "test": "At least three shared tools are live, each used by at least 100 people a month and listed in the guide to the tools. Three times as many papers, posts and resources cite or link to Physlib as on day one.",
+        "decision": "Pass: hand the tools to the maintainers named in the guide to the tools. Fail: publish how many people use each tool and the number of citations reached, keep the tools people use running, and close the ones they do not."
       }
     ],
     "assumptions": [
       {
         "id": "A1",
-        "statement": "The five people who share the reviewing are in post by month 1, including Lean engineer 2, who builds the automatic checks and tools.",
+        "statement": "Lean engineer 1 is hired and in post from day one.",
         "applies_to": [
           "WP1",
           "WP2",
           "WP3"
         ],
-        "if_false": "Review capacity is short at the start, and work on the automatic checks starts late, putting the month 6 report on them at risk.",
-        "fallback": "Reviewers already involved with Physlib take on extra hours until the others start. If Lean engineer 2 starts late, the month 6 milestone moves back by the length of the delay."
+        "if_false": "There is nobody to lead the work, so the project can't start.",
+        "fallback": "The whole project starts later: month 1 is the month Lean engineer 1 starts, and the rest of the plan moves with it."
+      },
+      {
+        "id": "A2",
+        "statement": "The network of physicists who know and support Physlib will try the experiments and give feedback.",
+        "applies_to": [
+          "WP2"
+        ],
+        "if_false": "There is too little feedback to tell which experiments work.",
+        "fallback": "Judge the experiments on real usage instead, such as user counts and page views."
       }
     ]
   }

@@ -9,9 +9,9 @@
 # as plain text, or as given / when / then when there is a setup and a trigger.
 
 project:
-  title: "Physlib reviews"
-  aim: "Give Physlib a sustainable future by making sure every contribution gets a timely review."
-  why: "A computer can check a proof, but only people can check that its definitions describe the real physics."
+  title: "Physlib maintenance"
+  aim: "Give Physlib a sustainable future by making sure every contribution gets a timely review, and by building the infrastructure that maintaining the library depends on."
+  why: "People can only trust and use a library that works and has been checked by someone who understands the physics."
   headline: "Three times as many contributions, with 90% of reviews still done within 3 days"
   start: "month 1"
   duration_months: 36
@@ -36,7 +36,7 @@ team:
     does: "Reviews contributions"
   - role: "Lean engineer 2"
     share: 0.75
-    does: "Builds the automatic checks and tools for half of their time, and reviews for a quarter"
+    does: "Builds the maintenance infrastructure (automatic checks and review tools) for half of their time, and reviews for a quarter"
 
 # What the project costs, in US dollars. Only the inputs go here, and the totals are worked
 # out from them. `post` is one full-time post for the length of the project, and is
@@ -79,7 +79,8 @@ work_packages:
         serves: [O1]
         test: "Six reports published, one at each of months 6, 12, 18, 24, 30 and 36, each giving rounds completed and turnaround times from GitHub data, on the Physlib website"
   - id: WP2
-    title: "Automatic checks on contributions"
+    title: "Maintenance infrastructure: automatic checks"
+    short_title: "Automatic checks"   # for charts, where the full title does not fit
     lead: "Lean engineer 2"
     people: ["Lean engineer 2"]
     start_month: 1          # assumes Lean engineer 2 is in post by month 1 (see A1)
@@ -102,7 +103,8 @@ work_packages:
         serves: [O1, O2]
         test: "The top five checks from the report run automatically on every contribution, visible in the public CI results on GitHub"
   - id: WP3
-    title: "Tools for coordinating reviews"
+    title: "Maintenance infrastructure: review tools"
+    short_title: "Review tools"
     lead: "Lean engineer 2"
     people: ["Lean engineer 2"]
     start_month: 1          # assumes Lean engineer 2 is in post by month 1 (see A1)

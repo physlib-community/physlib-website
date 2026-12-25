@@ -1,6 +1,6 @@
 # Project Priorities
 
-**Executive summary.** Physlib is the standard library for physics in Lean, a language in which a computer checks every mathematical statement for correctness and consistency. It is open source, guided by its contributors, and holds over 10,000 theorems and lemmas reviewed by people, from Maxwell's equations to the Standard Model Lagrangian. AI is producing formal physics quickly, but most of it is one-off, unreviewed and not reusable. Physlib aims to be the shared foundation that makes such work trustworthy, reusable and readable. The library is growing fast, with contributors more than doubling since May 2026 to over 120, but it is still built in people's spare time, and the few who review, mentor and maintain cannot keep pace. Four kinds of work need sustained effort: building foundations for areas of physics not yet covered, onboarding new contributors, maintaining and reviewing the library, and the infrastructure people use to find and learn from it. We are seeking funding for people to take on this work, from summer students to a three-year programme. [Our funding priorities](#priorities), with estimated costs, are set out below.
+**Executive summary.** Physlib is the standard library for physics in Lean, a language in which a computer checks every mathematical statement for correctness and consistency. It is open source, guided by its contributors, and holds over 10,000 theorems and lemmas reviewed by people, from Maxwell's equations to the Standard Model Lagrangian. AI is producing formal physics quickly, but most of it is one-off, unreviewed and not reusable. Physlib aims to be the shared foundation that makes such work trustworthy, reusable and readable. The library is growing fast, with contributors more than doubling since May 2026 to over 120, but it is still built in people's spare time, and the few who review, mentor and maintain cannot keep pace. Four kinds of work need sustained effort: building foundations for areas of physics not yet covered, onboarding new contributors, maintaining and reviewing the library, and the tools people use to find and learn from it. We are seeking funding for people to take on this work, from summer students to a three-year programme. [Our funding priorities](#priorities), with estimated costs, are set out below.
 
 ## Why a standard library matters
 
@@ -60,12 +60,12 @@ Contributors work on Physlib in their own time or alongside other research and t
 
 - **Foundations.** Working out the best way to bring an area of physics into Physlib, and covering it comprehensively. The aim is a base of results that other people can build on, more than any single headline result. Thermodynamics and statistical mechanics, among many other areas, do not yet have foundations that are reusable and easy to build on.
 - **Onboarding.** Helping new contributors learn the library's conventions and start making good contributions. A library like this only grows as fast as the community around it, yet getting each newcomer up to speed depends on maintainers who cannot give them as much time as they should, which slows progress in every other area.
-- **Maintenance.** Keeping the library correct and current: reviewing contributions, keeping pace with Mathlib, and building automated checks and tests. Review gets done, but our capacity for it is limited, and the rest is often not done as well as it could be, because contributors come for the physics.
-- **Infrastructure.** Everything people use to find, explore and learn from the library: dedicated search engines, the website, and its maps of the library. With more time we would link formal results to the published literature and build better systems for people to explore and read the project.
+- **Maintenance.** Keeping the library correct and current: reviewing contributions, keeping pace with Mathlib, and building the infrastructure behind that work, such as automated checks and tests and tools for coordinating reviews. Review gets done, but our capacity for it is limited, and the rest is often not done as well as it could be, because contributors come for the physics.
+- **User tools.** Everything people use to find, explore and learn from the library: dedicated search engines, the website, and its maps of the library. With more time we would link formal results to the published literature and build better systems for people to explore and read the project.
 
 ## Why traditional funding doesn't work
 
-The work Physlib most needs is hard to fund through research councils. Their grants are built around new research, judged by the papers and results it produces. Building foundations, reviewing contributions, onboarding newcomers and maintaining infrastructure are what make that research possible, but they produce few papers for the time they take, so they rarely fit what a research grant traditionally pays for.
+The work Physlib most needs is hard to fund through research councils. Their grants are built around new research, judged by the papers and results it produces. Building foundations, reviewing contributions, onboarding newcomers, maintaining the library and building tools for its users are what make that research possible, but they produce few papers for the time they take, so they rarely fit what a research grant traditionally pays for.
 
 Physlib also has to stay open and clearly run by the community, since that is what lets people trust it and build on it. For the same reason it could not be run by a single company, because that would change the incentives behind it. Decisions about what goes in, and how it is written, would follow one company's interests rather than what is best for the library and the wider community.
 
@@ -81,7 +81,7 @@ The costs below are estimates for positions at a UK university, in US dollars an
 |---|---|---:|
 | **People** | | |
 | Two or three summer students | Usable contributions from supervised summer projects | $7,000–17,000 |
-| A dedicated research or engineering post | Sustained work on foundations, onboarding, maintenance or infrastructure | $65,000–300,000 |
+| A dedicated research or engineering post | Sustained work on foundations, onboarding, maintenance or user tools | $65,000–300,000 |
 | A PhD studentship | A researcher trained in physics and Lean, and a new area of physics in Physlib | $125,000 |
 | **Equipment and events** | | |
 | A dedicated Physlib server | Hardware to host Physlib's online services, including a browser-based editor | $30,000 |
@@ -97,11 +97,11 @@ Most of what Physlib needs is someone's time over months or years, not evenings 
 
 Everyone who works on Physlib today does so in their spare time, alongside research and teaching, and most of them come for the physics. The work described in [What holds Physlib back](#what-holds-physlib-back) is left to whoever has time that week. A funded person would own that work. By the end of the post they would also know the library well, and could keep reviewing, mentoring and contributing afterwards.
 
-Any one of these areas is worth funding, so a post can follow whatever opportunity comes up: a physics postdoc at one university, an infrastructure post at another. Each task a funded person picks up is also one the maintainers no longer have to do. That leaves them more time for review and direction, and leaves volunteers more time for physics.
+Any one of these areas is worth funding, so a post can follow whatever opportunity comes up: a physics postdoc at one university, a user tools post at another. Each task a funded person picks up is also one the maintainers no longer have to do. That leaves them more time for review and direction, and leaves volunteers more time for physics.
 
 #### Summer students
 
-Two or three students in physics, mathematics or computer science would each spend a summer on a project, supervised by someone who knows the physics or infrastructure involved. The aim is a finished contribution that the community can review and use. Each student would receive about $440–560 a week for eight to ten weeks, in line with existing UK summer research bursaries.[^summer]
+Two or three students in physics, mathematics or computer science would each spend a summer on a project, supervised by someone who knows the physics or software involved. The aim is a finished contribution that the community can review and use. Each student would receive about $440–560 a week for eight to ten weeks, in line with existing UK summer research bursaries.[^summer]
 
 #### A dedicated research or engineering post
 
@@ -146,7 +146,7 @@ The largest option is one three-year programme of four projects, one for each ar
 It would pay for six full-time posts for three years, a hackathon, three review workshops and a school, at the costs above. Some of the team could work part-time alongside university jobs. The work would be split across four roles:
 
 - a team leader, responsible for the overall vision;
-- two Lean software engineers, working on infrastructure and maintenance;
+- two Lean software engineers, working on user tools and maintenance;
 - two physics experts, building foundations and reviewing contributions;
 - one person dedicated to onboarding.
 

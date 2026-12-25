@@ -42,7 +42,7 @@ test("text helpers", () => {
   assert.deepEqual(splitSentence("Triple by month 36."), ["Triple by month 36.", ""]);
   assert.deepEqual(splitText("The report (D2.1) [NEEDED: where]", { "D2.1": "Report" }), [{ text: "The report (" }, { ref: "D2.1" }, { text: ") " }, { needed: true }]);
   assert.deepEqual(splitText("Not in the plan: D9"), [{ text: "Not in the plan: " }, { text: "D9" }]);
-  assert.deepEqual(inOrder([{ slug: "new" }, { slug: "physlib-reviews" }, { slug: "physlib-foundations" }]).map((p) => p.slug), ["physlib-foundations", "physlib-reviews", "new"]);
+  assert.deepEqual(inOrder([{ slug: "new" }, { slug: "physlib-maintenance" }, { slug: "physlib-foundations" }]).map((p) => p.slug), ["physlib-foundations", "physlib-maintenance", "new"]);
 });
 
 test("a missed checkpoint says what happens next", () => {

@@ -10,8 +10,8 @@
 
 project:
   title: "Physlib foundations"
-  aim: "The core theories of modern physics, from colliders to gravity, sit in one connected, reusable formal library."
-  why: "Without shared foundations, everyone who checks physics by computer starts from scratch, and their results don't fit together."
+  aim: "Work out how the physics in textbooks and papers is best written in Lean, and build the definitions and theorems that new results need."
+  why: "With foundations they can trust, people can go straight to new results instead of starting from scratch."
   headline: "Reviewed maps of 75% of the topics in a physics degree, and 60% of the missing foundations built"
   start: "Month 1"   # relative on purpose: month 1 begins once the first experts are in place
   duration_months: 36

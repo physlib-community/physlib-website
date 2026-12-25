@@ -6,10 +6,12 @@
 # Agreed background (from the planning conversation, Dec 2026)
 #   Scope: everything people use to find, explore and learn from the library,
 #     such as dedicated search engines, websites and maps of the library.
-#     One of four strands: foundations, onboarding, maintenance, infrastructure.
-#   Current state: most existing infrastructure, the website and search
-#     included, was built for how people used to work. People now work with AI
-#     tools, so the infrastructure needs to catch up with that. Physlib already
+#     One of four strands: foundations, onboarding, maintenance, user tools.
+#     Tools for the people who run the library (CI, automatic checks, review
+#     tools) belong to maintenance.
+#   Current state: most existing tools, the website and search
+#     included, were built for how people used to work. People now work with AI
+#     tools, so the tools need to catch up with that. Physlib already
 #     has a website and dedicated search tools, which handle plain physics
 #     terms such as "Maxwell's equations".
 #   Approach: we don't yet know what physicists will use. So we start with
@@ -28,10 +30,10 @@
 #   Left out: what is and isn't accepted into the library.
 
 project:
-  title: "Physlib infrastructure"
-  aim: "Physicists can find, learn from and cite Physlib through the tools they already use, including AI."
-  why: "Physics that has been checked is only useful if people can find it, understand it and cite it."
-  headline: "Triple the papers, posts and resources citing Physlib"
+  title: "Physlib user tools"
+  aim: "Find out what people find hard to do with Physlib, and build shared tools that make it easier, including through AI."
+  why: "Good tools make it easier for people to use Physlib and take part, and open up ways of working that weren't possible before."
+  headline: "At least three shared tools, each used by 100 people a month"
   start: "month 1"
   duration_months: 36
 
@@ -46,7 +48,7 @@ team:
     does: "Leads the work, runs the experiments and builds the tools"
   - role: "Team leader"
     share: 0.25
-    does: "Helps map what exists, agrees the infrastructure plan with the community, and writes the landscape document"
+    does: "Helps map what exists, agrees the user tools plan with the community, and writes the guide to the tools"
 
 # What the project costs, in US dollars. Only the inputs go here, and the totals are worked
 # out from them. `post` is one full-time post for the length of the project, and is
@@ -56,6 +58,12 @@ budget:
 
 objectives:
   - id: O1
+    statement: "People who use Physlib have shared tools that many of them rely on."
+    indicator: "Number of shared tools built by this project that at least 100 people a month use."
+    baseline: "0, because the project has not built any tools yet."
+    target: "At least three by month 36, each used by at least 100 people a month."
+    verification: "A public page showing how many people use each tool every month."
+  - id: O2
     statement: "More people use Physlib as a default source of physics knowledge."
     indicator: "Number of papers, blog posts and other resources that cite or link to Physlib."
     baseline: "Not counted yet, as the first count is made on day one."
@@ -64,19 +72,19 @@ objectives:
 
 work_packages:
   - id: WP1
-    title: "Map the infrastructure areas"
-    short_title: "Map areas"   # for charts, where the full title does not fit
+    title: "Map what users need"
+    short_title: "Map needs"   # for charts, where the full title does not fit
     lead: "Lean engineer 1"
     people: ["Lean engineer 1", "Team leader"]
     start_month: 1
     duration_months: 6
     serves: [O1]
-    summary: "Listing the tools people could use to find, explore and learn from the library, such as search engines, websites and maps of the library, to find out which would help them most."
+    summary: "Listing the tools people could use to find, explore and cite the library, such as search engines, websites and maps of the library, to find out which would help them most."
     deliverables:
       - id: D1.1
-        title: "Infrastructure list"
+        title: "List of possible tools"
         who: "Lean engineer 1"
-        what: "A list of infrastructure that might be relevant to Physlib."
+        what: "A list of tools that might help people who use Physlib."
         type: report
         serves: [O1]
         test: "The list is public, and each item says who it would help and why."
@@ -98,40 +106,40 @@ work_packages:
         serves: [O1]
         test: "Every experiment has a public report saying what was tried, who used it and whether it worked."
       - id: D2.2
-        title: "Infrastructure plan"
+        title: "User tools plan"
         who: "Team leader"
-        what: "A long-term infrastructure plan for Physlib, based on the experiments."
+        what: "A long-term plan for Physlib's user tools, based on the experiments."
         type: report
         serves: [O1]
         test: "Each part of the plan points to an experiment showing people used it, or explains what didn't work, why, and what was changed as a result."
 
   - id: WP3
-    title: "Build the infrastructure"
+    title: "Build the tools"
     lead: "Lean engineer 1"
     people: ["Lean engineer 1", "Team leader"]
     starts_after: M2
     duration_months: 18
-    serves: [O1]
-    summary: "Building the tools that the experiments showed people will use, to make Physlib easier to find, learn from and cite."
+    serves: [O1, O2]
+    summary: "Building the tools that the experiments showed people will use, to make Physlib easier to find, explore and cite."
     deliverables:
       - id: D3.1
         title: "First tool"
         who: "Lean engineer 1"
         what: "The first tool from the plan, built and open to everyone."
         type: software
-        serves: [O1]
+        serves: [O1, O2]
         test: "The tool is live, and at least 100 people a month use it."
       - id: D3.2
-        title: "Infrastructure suite"
+        title: "Three tools in use"
         who: "Lean engineer 1"
-        what: "The infrastructure set out in the plan, built and running."
+        what: "At least three shared tools from the plan, counting the first, built and open to everyone."
         type: software
-        serves: [O1]
-        test: "Every part of the plan is live, and at least 100 people a month use each one."
+        serves: [O1, O2]
+        test: "At least three tools are live, and at least 100 people a month use each one."
       - id: D3.3
-        title: "Infrastructure landscape document"
+        title: "Guide to the tools"
         who: "Team leader"
-        what: "A document describing Physlib's whole infrastructure landscape."
+        what: "A document describing all of Physlib's user tools."
         type: report
         serves: [O1]
         test: "The document is public, and lists every tool, what it does and who maintains it."
@@ -141,30 +149,30 @@ milestones:
     title: "Mapping done"
     month: 6
     requires: [D1.1]
-    shows_progress_on: []   # comes before anything is built; M3 is the first check on O1
-    test: "The infrastructure list is public, and each item says who it would help and why."
+    shows_progress_on: []   # comes before anything is built; M3 is the first check on O1 and O2
+    test: "The list of possible tools is public, and each item says who it would help and why."
     decision: "Pass: choose about six experiments from the list, starting with the items that would help the most people. Fail: start the experiments on the items already listed, and finish the list alongside them."
   - id: M2
     title: "Plan discussed by the community"
     month: 18
     requires: [D2.1, D2.2]
-    shows_progress_on: []   # comes before anything is built; M3 is the first check on O1
-    test: "The infrastructure plan is written and the community has discussed it."
+    shows_progress_on: []   # comes before anything is built; M3 is the first check on O1 and O2
+    test: "The user tools plan is written and the community has discussed it."
     decision: "Pass: start the build. Fail: revise the plan once, using what the community said, then build only the parts people agree on."
   - id: M3
     title: "First tool in use"
     month: 27
     requires: [D3.1]
-    shows_progress_on: [O1]
+    shows_progress_on: [O1, O2]
     test: "The first tool is live and at least 100 people a month use it. The number of papers, posts and resources that cite or link to Physlib is up 50% on day one."
-    decision: "Pass: build the rest of the plan. Fail: ask the physicists who tried the tool what stopped them using or citing Physlib, fix that first, and drop the parts of the plan that would not help with it."
+    decision: "Pass: build at least two more tools from the plan. Fail on use: ask the people who tried the tool what stopped them using it, and fix that before building the next one. Fail on citations: ask physicists what stops them citing Physlib, and build the tools that would help with that next."
   - id: M4
-    title: "Citations tripled"
+    title: "Three tools in use"
     month: 36
     requires: [D3.2, D3.3]
-    shows_progress_on: [O1]
-    test: "Three times as many papers, posts and resources cite or link to Physlib as on day one, and every tool is live, in use and listed in the landscape document."
-    decision: "Pass: hand the tools to the maintainers named in the landscape document. Fail: publish the number reached and which tools brought in citations, keep those running, and close the ones people do not use."
+    shows_progress_on: [O1, O2]
+    test: "At least three shared tools are live, each used by at least 100 people a month and listed in the guide to the tools. Three times as many papers, posts and resources cite or link to Physlib as on day one."
+    decision: "Pass: hand the tools to the maintainers named in the guide to the tools. Fail: publish how many people use each tool and the number of citations reached, keep the tools people use running, and close the ones they do not."
 
 assumptions:
   - id: A1

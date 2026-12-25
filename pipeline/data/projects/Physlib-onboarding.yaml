@@ -10,8 +10,8 @@
 
 project:
   title: "Physlib onboarding"
-  aim: "Increase the number of capable contributors to Physlib who can both write high-quality code and review it."
-  why: "The library only grows as fast as the community around it."
+  aim: "Take people who are interested in Physlib, and give them the skills and confidence to contribute to it and review for it."
+  why: "The library only grows as fast as its community, and every other part of the work needs people who know how to contribute."
   headline: "Four times as many people able to review on their own, from fewer than 5 to at least 20"
   start: "month 1"   # no calendar date; month 1 is the month the onboarding lead and team leader are in post (see A1)
   duration_months: 36
