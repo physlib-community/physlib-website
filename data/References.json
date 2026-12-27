@@ -1,7 +1,7 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "generatedAt": "2026-12-26T10:55:21.164Z",
+  "generatedAt": "2026-12-27T11:03:54.197Z",
   "references": [
     {
       "key": "abramowitz_stegun_1964",
@@ -1070,9 +1070,9 @@
         },
         {
           "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Connection.lean",
-          "line": 74,
+          "line": 76,
           "subfolder": "PhyslibAlpha/ClassicalFieldTheory",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Connection.lean#L74"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Connection.lean#L76"
         },
         {
           "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeAction.lean",
@@ -1085,9 +1085,15 @@
           "line": 60,
           "subfolder": "PhyslibAlpha/ClassicalFieldTheory",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeTransform.lean#L60"
+        },
+        {
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Trivial.lean",
+          "line": 64,
+          "subfolder": "PhyslibAlpha/ClassicalFieldTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Trivial.lean#L64"
         }
       ],
-      "count": 6
+      "count": 7
     },
     {
       "key": "bloch_1929",
@@ -2499,9 +2505,9 @@
       "citations": [
         {
           "file": "Physlib/Mathematics/ForMathlib/Exponential.lean",
-          "line": 50,
+          "line": 47,
           "subfolder": "Physlib/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/Exponential.lean#L50"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/Exponential.lean#L47"
         },
         {
           "file": "Physlib/Mathematics/ForMathlib/LieProductFormula.lean",
@@ -5789,13 +5795,19 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Cosmology/FLRW/Solutions.lean#L90"
         },
         {
+          "file": "PhyslibAlpha/Cosmology/FLRW/HomogeneousScalarField/Basic.lean",
+          "line": 45,
+          "subfolder": "PhyslibAlpha/Cosmology",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/HomogeneousScalarField/Basic.lean#L45"
+        },
+        {
           "file": "PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean",
           "line": 70,
           "subfolder": "PhyslibAlpha/Cosmology",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L70"
         }
       ],
-      "count": 4
+      "count": 5
     },
     {
       "key": "tong_gauge_theory",
