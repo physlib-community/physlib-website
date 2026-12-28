@@ -1,7 +1,7 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "generatedAt": "2026-12-27T11:03:54.197Z",
+  "generatedAt": "2026-12-28T12:57:06.563Z",
   "references": [
     {
       "key": "abramowitz_stegun_1964",
@@ -1052,21 +1052,15 @@
       "citations": [
         {
           "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
-          "line": 60,
+          "line": 71,
           "subfolder": "PhyslibAlpha/ClassicalFieldTheory",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L60"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L71"
         },
         {
           "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetMap.lean",
-          "line": 62,
+          "line": 60,
           "subfolder": "PhyslibAlpha/ClassicalFieldTheory",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetMap.lean#L62"
-        },
-        {
-          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LocalGaugeTransform.lean",
-          "line": 58,
-          "subfolder": "PhyslibAlpha/ClassicalFieldTheory",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LocalGaugeTransform.lean#L58"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetMap.lean#L60"
         },
         {
           "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Connection.lean",
@@ -1093,7 +1087,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Trivial.lean#L64"
         }
       ],
-      "count": 7
+      "count": 6
     },
     {
       "key": "bloch_1929",
@@ -1183,9 +1177,9 @@
       "citations": [
         {
           "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
-          "line": 100,
+          "line": 102,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean#L100"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean#L102"
         }
       ],
       "count": 1
@@ -2053,6 +2047,26 @@
       "count": 0
     },
     {
+      "key": "friedli_velenik_ising",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "friedli_velenik_ising",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/CondensedMatter/IsingModel/CanonicalEnsemble.lean",
+          "line": 42,
+          "subfolder": "PhyslibAlpha/CondensedMatter",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/CondensedMatter/IsingModel/CanonicalEnsemble.lean#L42"
+        }
+      ],
+      "count": 1
+    },
+    {
       "key": "fujiwara_algoet_1999",
       "inBib": true,
       "type": "article",
@@ -2295,9 +2309,9 @@
       "citations": [
         {
           "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
-          "line": 96,
+          "line": 98,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean#L96"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean#L98"
         },
         {
           "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Solution.lean",
@@ -2563,6 +2577,26 @@
         }
       ],
       "count": 4
+    },
+    {
+      "key": "hall2015lie",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "hall2015lie",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Mathematics/Geometry/Manifold/LieGroup/MatrixClosedSubgroup.lean",
+          "line": 79,
+          "subfolder": "PhyslibAlpha/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Geometry/Manifold/LieGroup/MatrixClosedSubgroup.lean#L79"
+        }
+      ],
+      "count": 1
     },
     {
       "key": "Harrigan:2007wfc",
@@ -3120,9 +3154,9 @@
       "citations": [
         {
           "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
-          "line": 101,
+          "line": 103,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean#L101"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean#L103"
         }
       ],
       "count": 1
@@ -3267,9 +3301,9 @@
       "citations": [
         {
           "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
-          "line": 94,
+          "line": 96,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean#L94"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean#L96"
         },
         {
           "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Solution.lean",
@@ -3360,6 +3394,12 @@
           "line": 64,
           "subfolder": "Physlib/ClassicalMechanics",
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/OrbitalMechanics/VisViva.lean#L64"
+        },
+        {
+          "file": "Physlib/ClassicalMechanics/Pendulum/CoplanarDoublePendulum.lean",
+          "line": 34,
+          "subfolder": "Physlib/ClassicalMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Pendulum/CoplanarDoublePendulum.lean#L34"
         },
         {
           "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Basic.lean",
@@ -3482,7 +3522,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/VariationalCalculus/Interval.lean#L32"
         }
       ],
-      "count": 36
+      "count": 37
     },
     {
       "key": "landau_statphys1",
@@ -3506,9 +3546,9 @@
         },
         {
           "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean",
-          "line": 46,
+          "line": 48,
           "subfolder": "Physlib/StatisticalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean#L46"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean#L48"
         },
         {
           "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Lemmas.lean",
@@ -5908,9 +5948,9 @@
         },
         {
           "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean",
-          "line": 47,
+          "line": 49,
           "subfolder": "Physlib/StatisticalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean#L47"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean#L49"
         },
         {
           "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Lemmas.lean",
