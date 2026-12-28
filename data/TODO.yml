@@ -1,6 +1,6 @@
 Category:
 - name: Classical Mechanics
-  num: 46
+  num: 45
   emoji: ⚙️
 - name: Condensed Matter
   num: 0
@@ -52,8 +52,8 @@ Category:
   emoji: ❓
 TODOItem:
 - file: Physlib.ClassicalMechanics.DampedHarmonicOscillator.Basic
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean#L114
-  line: 114
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean#L116
+  line: 116
   isInformalDef: false
   isInformalLemma: false
   isSemiFormalResult: false
@@ -184,21 +184,6 @@ TODOItem:
   tag: 8867939243521609570
   content: "Add a constructor for `LagrangianSystem I M` from a point particle configuration\
     \ space and\n  a potential.\n"
-- file: Physlib.ClassicalMechanics.Pendulum.CoplanarDoublePendulum
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Pendulum/CoplanarDoublePendulum.lean#L72
-  line: 72
-  isInformalDef: true
-  isInformalLemma: false
-  isSemiFormalResult: false
-  category: Classical Mechanics
-  name: ClassicalMechanics.CoplanarDoublePendulum.ConfigurationSpace
-  tag: CM-DP-config
-  content: 'The configuration space of the coplaner double pendulum.
-
-
-    Formal type: Type
-
-    '
 - file: Physlib.ClassicalMechanics.Pendulum.SimplePendulum.PeriodFormula
   githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/PeriodFormula.lean#L140
   line: 140
@@ -2809,4 +2794,4 @@ TODOItem:
 
     Formal statement: [DecidableEq d₂] (Λ : CPTPMap d d₂) : fidelity (Λ ρ) (Λ σ) ≥
     fidelity ρ σ'
-generatedAt: '2026-12-27T08:08:59Z'
+generatedAt: '2026-12-28T09:19:09Z'
