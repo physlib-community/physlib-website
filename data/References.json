@@ -1,7 +1,7 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "generatedAt": "2026-12-28T12:57:06.563Z",
+  "generatedAt": "2026-12-29T12:16:05.341Z",
   "references": [
     {
       "key": "abramowitz_stegun_1964",
@@ -873,9 +873,21 @@
           "line": 44,
           "subfolder": "PhyslibAlpha/Mathematics",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GraphDivergence.lean#L44"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/Modified/Common/EinsteinResidual.lean",
+          "line": 43,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Common/EinsteinResidual.lean#L43"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/Modified/Common/RestAether.lean",
+          "line": 41,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Common/RestAether.lean#L41"
         }
       ],
-      "count": 3
+      "count": 5
     },
     {
       "key": "beresnyak_2023",
@@ -905,6 +917,24 @@
           "line": 44,
           "subfolder": "PhyslibAlpha/KineticTheory",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/ThermalSpeed.lean#L44"
+        },
+        {
+          "file": "PhyslibAlpha/Plasma/DebyeLength.lean",
+          "line": 57,
+          "subfolder": "PhyslibAlpha/Plasma",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Plasma/DebyeLength.lean#L57"
+        },
+        {
+          "file": "PhyslibAlpha/Plasma/InertialLength.lean",
+          "line": 41,
+          "subfolder": "PhyslibAlpha/Plasma",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Plasma/InertialLength.lean#L41"
+        },
+        {
+          "file": "PhyslibAlpha/Plasma/PlasmaFrequency.lean",
+          "line": 48,
+          "subfolder": "PhyslibAlpha/Plasma",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Plasma/PlasmaFrequency.lean#L48"
         },
         {
           "file": "PhyslibAlpha/Relativity/Special/ChargedParticle/Momentum.lean",
@@ -943,7 +973,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Thermodynamics/Temperature/OfEnergy.lean#L44"
         }
       ],
-      "count": 9
+      "count": 12
     },
     {
       "key": "berry1984",
@@ -1031,13 +1061,19 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Units/Constants.lean#L43"
         },
         {
+          "file": "PhyslibAlpha/Relativity/General/GravitationalConstant.lean",
+          "line": 59,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/GravitationalConstant.lean#L59"
+        },
+        {
           "file": "PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean",
           "line": 43,
           "subfolder": "PhyslibAlpha/SpaceAndTime",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L43"
         }
       ],
-      "count": 6
+      "count": 7
     },
     {
       "key": "bleecker_1981",
@@ -1776,6 +1812,26 @@
       "count": 1
     },
     {
+      "key": "CODATA2022",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "codata2022",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Relativity/General/GravitationalConstant.lean",
+          "line": 63,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/GravitationalConstant.lean#L63"
+        }
+      ],
+      "count": 1
+    },
+    {
       "key": "cortes_haupt_2016",
       "inBib": false,
       "type": null,
@@ -2500,9 +2556,27 @@
           "line": 65,
           "subfolder": "PhyslibAlpha/KineticTheory",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/VelocityDistribution/Moments.lean#L65"
+        },
+        {
+          "file": "PhyslibAlpha/Plasma/Basic.lean",
+          "line": 42,
+          "subfolder": "PhyslibAlpha/Plasma",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Plasma/Basic.lean#L42"
+        },
+        {
+          "file": "PhyslibAlpha/Plasma/DebyeLength.lean",
+          "line": 55,
+          "subfolder": "PhyslibAlpha/Plasma",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Plasma/DebyeLength.lean#L55"
+        },
+        {
+          "file": "PhyslibAlpha/Plasma/PlasmaFrequency.lean",
+          "line": 46,
+          "subfolder": "PhyslibAlpha/Plasma",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Plasma/PlasmaFrequency.lean#L46"
         }
       ],
-      "count": 11
+      "count": 14
     },
     {
       "key": "hall2000elementary",
@@ -2656,6 +2730,26 @@
           "line": 76,
           "subfolder": "PhyslibAlpha/Cosmology",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L76"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "key": "Hehl1976",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "hehl1976",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Relativity/Modified/Common/TorsionTrace.lean",
+          "line": 37,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Common/TorsionTrace.lean#L37"
         }
       ],
       "count": 1
@@ -3081,6 +3175,26 @@
         }
       ],
       "count": 6
+    },
+    {
+      "key": "JacobsonMattingly2001",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "jacobsonmattingly2001",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Relativity/Modified/Common/RestAether.lean",
+          "line": 38,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Common/RestAether.lean#L38"
+        }
+      ],
+      "count": 1
     },
     {
       "key": "jaffe_lorentz_notes",
@@ -3903,6 +4017,46 @@
       "count": 1
     },
     {
+      "key": "Milgrom1983a",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "milgrom1983a",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Relativity/Modified/Common/StandardMu.lean",
+          "line": 47,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Common/StandardMu.lean#L47"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "key": "Moffat2006STVG",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "moffat2006stvg",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Relativity/Modified/Common/EinsteinResidual.lean",
+          "line": 40,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Common/EinsteinResidual.lean#L40"
+        }
+      ],
+      "count": 1
+    },
+    {
       "key": "morse_feshbach_1953",
       "inBib": false,
       "type": null,
@@ -4585,6 +4739,12 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean#L47"
         },
         {
+          "file": "PhyslibAlpha/Relativity/Modified/Common/MinkowskiDiag.lean",
+          "line": 42,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Common/MinkowskiDiag.lean#L42"
+        },
+        {
           "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/MinkowskiDalembertian.lean",
           "line": 39,
           "subfolder": "PhyslibAlpha/SpaceAndTime",
@@ -4609,7 +4769,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSliceLinearMap.lean#L39"
         }
       ],
-      "count": 86
+      "count": 87
     },
     {
       "key": "Mukhanov2005",
@@ -5508,6 +5668,26 @@
       "count": 1
     },
     {
+      "key": "Shapiro2002torsion",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "shapiro2002torsion",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Relativity/Modified/Common/TorsionTrace.lean",
+          "line": 39,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Common/TorsionTrace.lean#L39"
+        }
+      ],
+      "count": 1
+    },
+    {
       "key": "simon1994quantum",
       "inBib": true,
       "type": "article",
@@ -5841,13 +6021,19 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/HomogeneousScalarField/Basic.lean#L45"
         },
         {
+          "file": "PhyslibAlpha/Cosmology/FLRW/HomogeneousScalarField/KleinGordon.lean",
+          "line": 40,
+          "subfolder": "PhyslibAlpha/Cosmology",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/HomogeneousScalarField/KleinGordon.lean#L40"
+        },
+        {
           "file": "PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean",
           "line": 70,
           "subfolder": "PhyslibAlpha/Cosmology",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L70"
         }
       ],
-      "count": 5
+      "count": 6
     },
     {
       "key": "tong_gauge_theory",
@@ -6416,6 +6602,12 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean#L41"
         },
         {
+          "file": "PhyslibAlpha/Relativity/General/GravitationalConstant.lean",
+          "line": 64,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/GravitationalConstant.lean#L64"
+        },
+        {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Basic.lean",
           "line": 78,
           "subfolder": "PhyslibAlpha/Relativity",
@@ -6920,6 +7112,12 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean#L45"
         },
         {
+          "file": "PhyslibAlpha/Relativity/Modified/Common/MinkowskiDiag.lean",
+          "line": 40,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Common/MinkowskiDiag.lean#L40"
+        },
+        {
           "file": "PhyslibAlpha/Relativity/Tensors/Reindexing.lean",
           "line": 43,
           "subfolder": "PhyslibAlpha/Relativity",
@@ -6956,7 +7154,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSliceLinearMap.lean#L37"
         }
       ],
-      "count": 111
+      "count": 113
     },
     {
       "key": "warwick_alpha_z_relative_entropies",
