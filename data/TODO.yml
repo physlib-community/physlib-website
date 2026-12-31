@@ -27,7 +27,7 @@ Category:
   num: 8
   emoji: 🌊
 - name: Quantum Mechanics
-  num: 47
+  num: 49
   emoji: ⚛️
 - name: Relativity
   num: 20
@@ -2149,6 +2149,30 @@ TODOItem:
     if/when available.
 
     '
+- file: Physlib.QuantumMechanics.Operators.SpectralTheory.SpectralMeasure
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/SpectralTheory/SpectralMeasure.lean#L226
+  line: 226
+  isInformalDef: false
+  isInformalLemma: false
+  isSemiFormalResult: false
+  category: Quantum Mechanics
+  name: Physlib.QuantumMechanics.Operators.SpectralTheory.SpectralMeasure
+  tag: 6477000342757625316
+  content: 'Construct the self-adjoint operator `∫ λ dμS(λ)` of a spectral measure
+    `μS` on `ℝ`.
+
+    '
+- file: Physlib.QuantumMechanics.Operators.SpectralTheory.SpectralMeasure
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/SpectralTheory/SpectralMeasure.lean#L228
+  line: 228
+  isInformalDef: false
+  isInformalLemma: false
+  isSemiFormalResult: false
+  category: Quantum Mechanics
+  name: Physlib.QuantumMechanics.Operators.SpectralTheory.SpectralMeasure
+  tag: 4602509744849918600
+  content: "Prove the spectral theorem: every self-adjoint operator is `∫ λ dμS(λ)`\
+    \ for exactly one\n  `SpectralMeasure` `μS` on `ℝ`.\n"
 - file: Physlib.QuantumMechanics.PoschlTeller.Basic
   githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/PoschlTeller/Basic.lean#L54
   line: 54
@@ -2572,8 +2596,8 @@ TODOItem:
   content: "Make SI : LTMCTUnitChoices computable, probably by\n  replacing the axioms\
     \ defining the units. See here:\n  https://leanprover.zulipchat.com/#narrow/channel/479953-Physlib/topic/physical.20units/near/534914807\n"
 - file: Physlib.Units.Constants
-  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/Units/Constants.lean#L83
-  line: 83
+  githubLink: https://github.com/leanprover-community/physlib/blob/master/Physlib/Units/Constants.lean#L96
+  line: 96
   isInformalDef: false
   isInformalLemma: false
   isSemiFormalResult: false
@@ -2794,4 +2818,4 @@ TODOItem:
 
     Formal statement: [DecidableEq d₂] (Λ : CPTPMap d d₂) : fidelity (Λ ρ) (Λ σ) ≥
     fidelity ρ σ'
-generatedAt: '2026-12-30T09:01:30Z'
+generatedAt: '2026-12-31T08:56:51Z'
