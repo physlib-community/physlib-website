@@ -1,7 +1,7 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "generatedAt": "2026-12-30T11:43:56.057Z",
+  "generatedAt": "2026-12-31T12:06:42.488Z",
   "references": [
     {
       "key": "abramowitz_stegun_1964",
@@ -1076,15 +1076,9 @@
         },
         {
           "file": "Physlib/Units/Constants.lean",
-          "line": 43,
+          "line": 49,
           "subfolder": "Physlib/Units",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Units/Constants.lean#L43"
-        },
-        {
-          "file": "PhyslibAlpha/Relativity/General/GravitationalConstant.lean",
-          "line": 59,
-          "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/GravitationalConstant.lean#L59"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Units/Constants.lean#L49"
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean",
@@ -1093,7 +1087,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L43"
         }
       ],
-      "count": 7
+      "count": 6
     },
     {
       "key": "bleecker_1981",
@@ -1863,23 +1857,34 @@
     },
     {
       "key": "CODATA2022",
-      "inBib": false,
-      "type": null,
-      "authors": [],
-      "authorSortKey": "codata2022",
-      "title": null,
-      "year": null,
-      "venue": "",
-      "url": null,
+      "inBib": true,
+      "type": "article",
+      "authors": [
+        "Peter J. Mohr",
+        "David B. Newell",
+        "Barry N. Taylor",
+        "Eite Tiesinga"
+      ],
+      "authorSortKey": "mohr",
+      "title": "CODATA Recommended Values of the Fundamental Physical Constants: 2022",
+      "year": "2025",
+      "venue": "Reviews of Modern Physics 97 no. 2 pp. 025002 (2025)",
+      "url": "https://arxiv.org/abs/2409.03787",
       "citations": [
         {
-          "file": "PhyslibAlpha/Relativity/General/GravitationalConstant.lean",
-          "line": 63,
-          "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/GravitationalConstant.lean#L63"
+          "file": "Physlib/ClassicalMechanics/NewtonianGravity/GravitationalConstant.lean",
+          "line": 49,
+          "subfolder": "Physlib/ClassicalMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/NewtonianGravity/GravitationalConstant.lean#L49"
+        },
+        {
+          "file": "Physlib/Units/Constants.lean",
+          "line": 53,
+          "subfolder": "Physlib/Units",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Units/Constants.lean#L53"
         }
       ],
-      "count": 1
+      "count": 2
     },
     {
       "key": "cortes_haupt_2016",
@@ -2529,9 +2534,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Relativity/KinematicalGroup/Basic.lean",
-          "line": 66,
+          "line": 67,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/KinematicalGroup/Basic.lean#L66"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/KinematicalGroup/Basic.lean#L67"
         },
         {
           "file": "PhyslibAlpha/Relativity/KinematicalGroup/Classification.lean",
@@ -2738,6 +2743,12 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/Covariance.lean#L32"
         },
         {
+          "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/SpectralMeasure.lean",
+          "line": 52,
+          "subfolder": "Physlib/QuantumMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/SpectralTheory/SpectralMeasure.lean#L52"
+        },
+        {
           "file": "Physlib/QuantumMechanics/Operators/StateObservables/ExpectedValue.lean",
           "line": 27,
           "subfolder": "Physlib/QuantumMechanics",
@@ -2756,7 +2767,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/Uncertainty.lean#L50"
         }
       ],
-      "count": 4
+      "count": 5
     },
     {
       "key": "hall2015lie",
@@ -6582,6 +6593,12 @@
       "url": null,
       "citations": [
         {
+          "file": "Physlib/ClassicalMechanics/NewtonianGravity/GravitationalConstant.lean",
+          "line": 50,
+          "subfolder": "Physlib/ClassicalMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/NewtonianGravity/GravitationalConstant.lean#L50"
+        },
+        {
           "file": "PhyslibAlpha/Cosmology/FLRW/Basic.lean",
           "line": 59,
           "subfolder": "PhyslibAlpha/Cosmology",
@@ -6706,12 +6723,6 @@
           "line": 41,
           "subfolder": "PhyslibAlpha/Relativity",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean#L41"
-        },
-        {
-          "file": "PhyslibAlpha/Relativity/General/GravitationalConstant.lean",
-          "line": 64,
-          "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/GravitationalConstant.lean#L64"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Basic.lean",
