@@ -1,7 +1,7 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "generatedAt": "2026-12-31T12:06:42.488Z",
+  "generatedAt": "2027-01-01T12:31:05.912Z",
   "references": [
     {
       "key": "abramowitz_stegun_1964",
@@ -964,9 +964,9 @@
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/Space/CrossProduct.lean",
-          "line": 54,
+          "line": 59,
           "subfolder": "PhyslibAlpha/SpaceAndTime",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Space/CrossProduct.lean#L54"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Space/CrossProduct.lean#L59"
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/Space/Cylindrical.lean",
@@ -1205,9 +1205,15 @@
         },
         {
           "file": "Physlib/Optics/Polarization/CoherencyMatrix.lean",
-          "line": 44,
+          "line": 46,
           "subfolder": "Physlib/Optics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/CoherencyMatrix.lean#L44"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/CoherencyMatrix.lean#L46"
+        },
+        {
+          "file": "Physlib/Optics/Polarization/CoherencyStokes.lean",
+          "line": 53,
+          "subfolder": "Physlib/Optics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/CoherencyStokes.lean#L53"
         },
         {
           "file": "Physlib/Optics/Polarization/Jones.lean",
@@ -1216,7 +1222,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Jones.lean#L47"
         }
       ],
-      "count": 5
+      "count": 6
     },
     {
       "key": "caldirola_1941",
@@ -2508,9 +2514,15 @@
         },
         {
           "file": "Physlib/Optics/Polarization/CoherencyMatrix.lean",
-          "line": 45,
+          "line": 47,
           "subfolder": "Physlib/Optics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/CoherencyMatrix.lean#L45"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/CoherencyMatrix.lean#L47"
+        },
+        {
+          "file": "Physlib/Optics/Polarization/CoherencyStokes.lean",
+          "line": 54,
+          "subfolder": "Physlib/Optics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/CoherencyStokes.lean#L54"
         },
         {
           "file": "Physlib/Optics/Polarization/Jones.lean",
@@ -2519,7 +2531,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Jones.lean#L48"
         }
       ],
-      "count": 4
+      "count": 5
     },
     {
       "key": "Gorini:1971",
@@ -2610,9 +2622,9 @@
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/ChargedParticle/EquationOfMotion.lean",
-          "line": 54,
+          "line": 63,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/ChargedParticle/EquationOfMotion.lean#L54"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/ChargedParticle/EquationOfMotion.lean#L63"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/ChargedParticle/KineticEnergy.lean",
@@ -2737,6 +2749,12 @@
       "url": null,
       "citations": [
         {
+          "file": "Physlib/QuantumMechanics/HilbertSpaces/NormalState.lean",
+          "line": 44,
+          "subfolder": "Physlib/QuantumMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HilbertSpaces/NormalState.lean#L44"
+        },
+        {
           "file": "Physlib/QuantumMechanics/Operators/Covariance.lean",
           "line": 32,
           "subfolder": "Physlib/QuantumMechanics",
@@ -2767,7 +2785,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/Uncertainty.lean#L50"
         }
       ],
-      "count": 5
+      "count": 6
     },
     {
       "key": "hall2015lie",
@@ -4857,9 +4875,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/Modified/Common/MinkowskiDiag.lean",
-          "line": 42,
+          "line": 41,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Common/MinkowskiDiag.lean#L42"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Common/MinkowskiDiag.lean#L41"
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/MinkowskiDalembertian.lean",
@@ -5041,9 +5059,9 @@
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/Space/CrossProduct.lean",
-          "line": 57,
+          "line": 62,
           "subfolder": "PhyslibAlpha/SpaceAndTime",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Space/CrossProduct.lean#L57"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Space/CrossProduct.lean#L62"
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Curl.lean",
@@ -5584,9 +5602,9 @@
         },
         {
           "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/RankOne.lean",
-          "line": 40,
+          "line": 42,
           "subfolder": "Physlib/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/RankOne.lean#L40"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/RankOne.lean#L42"
         },
         {
           "file": "Physlib/QuantumMechanics/HilbertSpaces/DensityOperator.lean",
@@ -7230,15 +7248,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/Modified/Common/MinkowskiDiag.lean",
-          "line": 40,
+          "line": 39,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Common/MinkowskiDiag.lean#L40"
-        },
-        {
-          "file": "PhyslibAlpha/Relativity/Tensors/Reindexing.lean",
-          "line": 43,
-          "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Tensors/Reindexing.lean#L43"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Common/MinkowskiDiag.lean#L39"
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/Derivatives.lean",
@@ -7271,7 +7283,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSliceLinearMap.lean#L37"
         }
       ],
-      "count": 113
+      "count": 112
     },
     {
       "key": "warwick_alpha_z_relative_entropies",
