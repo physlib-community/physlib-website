@@ -1,7 +1,7 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "generatedAt": "2027-01-01T12:31:05.912Z",
+  "generatedAt": "2027-01-02T11:16:52.226Z",
   "references": [
     {
       "key": "abramowitz_stegun_1964",
@@ -940,9 +940,9 @@
         },
         {
           "file": "PhyslibAlpha/Plasma/DebyeLength.lean",
-          "line": 57,
+          "line": 62,
           "subfolder": "PhyslibAlpha/Plasma",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Plasma/DebyeLength.lean#L57"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Plasma/DebyeLength.lean#L62"
         },
         {
           "file": "PhyslibAlpha/Plasma/InertialLength.lean",
@@ -994,6 +994,26 @@
         }
       ],
       "count": 12
+    },
+    {
+      "key": "bernstein_greene_kruskal_1957",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "bernstein_greene_kruskal_1957",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Plasma/PeriodicPotential.lean",
+          "line": 53,
+          "subfolder": "PhyslibAlpha/Plasma",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Plasma/PeriodicPotential.lean#L53"
+        }
+      ],
+      "count": 1
     },
     {
       "key": "berry1984",
@@ -2681,6 +2701,12 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/VelocityDistribution/Moments.lean#L65"
         },
         {
+          "file": "PhyslibAlpha/KineticTheory/VelocityDistributionOfEnergy.lean",
+          "line": 48,
+          "subfolder": "PhyslibAlpha/KineticTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/VelocityDistributionOfEnergy.lean#L48"
+        },
+        {
           "file": "PhyslibAlpha/Plasma/Basic.lean",
           "line": 42,
           "subfolder": "PhyslibAlpha/Plasma",
@@ -2688,9 +2714,9 @@
         },
         {
           "file": "PhyslibAlpha/Plasma/DebyeLength.lean",
-          "line": 55,
+          "line": 60,
           "subfolder": "PhyslibAlpha/Plasma",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Plasma/DebyeLength.lean#L55"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Plasma/DebyeLength.lean#L60"
         },
         {
           "file": "PhyslibAlpha/Plasma/PlasmaFrequency.lean",
@@ -2699,7 +2725,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Plasma/PlasmaFrequency.lean#L46"
         }
       ],
-      "count": 14
+      "count": 15
     },
     {
       "key": "hall2000elementary",

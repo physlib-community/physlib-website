@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "094cec0cf68e4eb3fa4b5c38148712a47e5964b5",
-  "generatedAt": "2027-01-01T12:29:12.550Z",
+  "commit": "40ede53a10312581876a9ae88b357597a551e17a",
+  "generatedAt": "2027-01-02T11:15:29.073Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -8670,7 +8670,7 @@
               "fullName": "Electromagnetism.ElectromagneticPotential.ofStaticPotentials",
               "kind": "def",
               "line": 226,
-              "doc": "The creation of of an electromagnetic potential from static potentials.",
+              "doc": "The creation of an electromagnetic potential from static potentials.",
               "signature": "noncomputable def ofStaticPotentials {d} (c : SpeedOfLight) (ϕ : Space d → ℝ)\n    (A : Space d → EuclideanSpace ℝ (Fin d)) : ElectromagneticPotential d"
             },
             {
@@ -11259,7 +11259,7 @@
               "fullName": "StandardModel.HiggsField.normSq",
               "kind": "def",
               "line": 858,
-              "doc": "Given an element `φ` of `HiggsField`, `normSq φ` is defined as the the function `SpaceTime → ℝ` obtained by taking the square norm of the pointwise Higgs vector. In other words, `normSq φ x = ‖φ x‖ ^ 2`.",
+              "doc": "Given an element `φ` of `HiggsField`, `normSq φ` is defined as the function `SpaceTime → ℝ` obtained by taking the square norm of the pointwise Higgs vector. In other words, `normSq φ x = ‖φ x‖ ^ 2`.",
               "signature": "def normSq (φ : HiggsField) : SpaceTime → ℝ"
             },
             {
@@ -24765,7 +24765,7 @@
               "text": "minkowskiProduct_eq_zero_forall_iff",
               "fullName": "Lorentz.Vector.minkowskiProduct_eq_zero_forall_iff",
               "kind": "lemma",
-              "line": 210,
+              "line": 218,
               "doc": null,
               "signature": "lemma minkowskiProduct_eq_zero_forall_iff {d : ℕ} (p : Vector d) :\n    (∀ q : Vector d, ⟪p, q⟫ₘ = 0) ↔ p = 0"
             },
@@ -24773,7 +24773,7 @@
               "text": "adjoint",
               "fullName": "Lorentz.Vector.adjoint",
               "kind": "def",
-              "line": 246,
+              "line": 254,
               "doc": "The adjoint of a linear map from `Vector d` to itself with respect to the `minkowskiProduct`.",
               "signature": "def adjoint {d : ℕ} (f : Vector d →ₗ[ℝ] Vector d) : Vector d →ₗ[ℝ] Vector d"
             },
@@ -24781,7 +24781,7 @@
               "text": "IsLorentz",
               "fullName": "Lorentz.Vector.IsLorentz",
               "kind": "def",
-              "line": 276,
+              "line": 284,
               "doc": "A linear map `Vector d →ₗ[ℝ] Vector d` satisfies `IsLorentz` if it preserves the minkowski product.",
               "signature": "def IsLorentz {d : ℕ} (f : Vector d →ₗ[ℝ] Vector d) :\n    Prop"
             },
@@ -24789,7 +24789,7 @@
               "text": "isLorentz_iff_toMatrix_mem_lorentzGroup",
               "fullName": "Lorentz.Vector.isLorentz_iff_toMatrix_mem_lorentzGroup",
               "kind": "lemma",
-              "line": 304,
+              "line": 312,
               "doc": null,
               "signature": "lemma isLorentz_iff_toMatrix_mem_lorentzGroup {d : ℕ} (f : Vector d →ₗ[ℝ] Vector d) :\n    IsLorentz f ↔ LinearMap.toMatrix Vector.basis Vector.basis f ∈ LorentzGroup d"
             }
@@ -27139,7 +27139,7 @@
               "fullName": "Space.homEuclideanSpaceSpace",
               "kind": "def",
               "line": 260,
-              "doc": "`Space d` is homoemorphic to d-dimensional euclidean space. This is used to define the `IsManifold` instance on `Space d`.",
+              "doc": "`Space d` is homeomorphic to d-dimensional euclidean space. This is used to define the `IsManifold` instance on `Space d`.",
               "signature": "noncomputable def homEuclideanSpaceSpace (d : ℕ) : EuclideanSpace ℝ (Fin d) ≃ₜ Space d where"
             },
             {
@@ -29579,7 +29579,7 @@
               "fullName": "CanonicalEnsemble.physicalProbability",
               "kind": "def",
               "line": 739,
-              "doc": "The dimensionless physical probability density. This is is the probability density w.r.t. the measure, obtained by dividing the phase space measure by the fundamental unit `h^dof`, making the probability density `ρ_phys = ρ_math * h^dof` dimensionless.",
+              "doc": "The dimensionless physical probability density. This is the probability density w.r.t. the measure, obtained by dividing the phase space measure by the fundamental unit `h^dof`, making the probability density `ρ_phys = ρ_math * h^dof` dimensionless.",
               "signature": "noncomputable def physicalProbability (T : Temperature) (i : ι) : ℝ"
             }
           ],
@@ -35631,7 +35631,7 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 1091,
+      "leanFiles": 1094,
       "hasApiMap": false
     },
     {
@@ -35941,7 +35941,7 @@
     },
     {
       "path": "PhyslibAlpha/KineticTheory",
-      "leanFiles": 11,
+      "leanFiles": 12,
       "hasApiMap": false
     },
     {
@@ -36521,7 +36521,7 @@
     },
     {
       "path": "PhyslibAlpha/Plasma",
-      "leanFiles": 4,
+      "leanFiles": 5,
       "hasApiMap": false
     },
     {
@@ -37031,7 +37031,7 @@
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime",
-      "leanFiles": 31,
+      "leanFiles": 32,
       "hasApiMap": false
     },
     {
@@ -37046,12 +37046,12 @@
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime/Space",
-      "leanFiles": 15,
+      "leanFiles": 16,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime/Space/Derivatives",
-      "leanFiles": 2,
+      "leanFiles": 3,
       "hasApiMap": false
     },
     {
